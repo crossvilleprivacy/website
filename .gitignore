@@ -77,3 +77,6 @@ reddit_tmp.json
 *.local
 *-personal*
 *_personal*
+
+# TPRA redaction word lists (local only)
+scripts/tpra/redact_data/*.txt
