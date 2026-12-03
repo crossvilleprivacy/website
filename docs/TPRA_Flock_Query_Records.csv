@@ -10850,3 +10850,112 @@ Row ID,officer_id,timestamp,reason,case_number_present,sha256_hash
 10849,Officer-21,10/2026,[redacted],yes,edc56191aac5597ba2574c5740a3076318c471c3a6de51acce23d19328dc516f
 10850,Officer-21,10/2026,[redacted],yes,452d4789298ab3ac94ad3774a9e26027d232c3b6c990cdb1e006672da5ae881f
 10851,Officer-21,10/2026,[redacted],yes,7025488613cb30085b77db4029c5c95591d3cc108252096a9da1d0d7a0916d09
+10852,Officer-31,12/01/2026,Hit and Run/Car Accident - Hit and Run // Fled the scene,yes,7ddabddc4500541f3e1561c28e62b6fc07cdd77a452c7e41f3e9e8d24b8348f1
+10853,Officer-31,12/01/2026,Hit and Run/Car Accident - Hit and Run // Fled the scene,yes,4eef50459ea8a637da301ea421a5586beb501927cfc63b7dcfffde8316454fe6
+10854,Officer-31,12/01/2026,Hit and Run/Car Accident - Hit and Run // Fled the scene,yes,6582f894727dfe1ed04dce055fa3cd903a4eb8536d759567d0592fce43419390
+10855,Officer-31,12/01/2026,Hit and Run/Car Accident - Hit and Run // Fled the scene,yes,84bd132c3e5dd0b4b56b4560c6ed0a4fc927236f527c7d80c5f3d37767b56232
+10856,Officer-31,12/01/2026,Hit and Run/Car Accident - Hit and Run // Fled the scene,yes,a24ff758ee243b5df51c339f173daeafc339648e6ccbd36b475feea60f808f38
+10857,Officer-21,11/30/2026,Larceny/Theft Offenses - stolen vehicle,yes,53ac428bd012dbc71e2f5a33562a3ff089317c279a4c12d5edd26e99c5fea9b2
+10858,Officer-21,11/30/2026,Larceny/Theft Offenses - stolen vehicle,yes,87cfb7b127e5cbfb9f6761876d9a182d657773707afbd7e959b7c646104b36b4
+10859,Officer-21,11/30/2026,Larceny/Theft Offenses - stolen vehicle,yes,55cae1e4e48f007e186e89fefe277004f5067bd8919f3ef737bb9e79d7936493
+10860,Officer-21,11/30/2026,Larceny/Theft Offenses - stolen vehicle,yes,83cf91a76597682f037049244fc20e730bcff3f06ab2c75c220873674dfb3d92
+10861,Officer-26,11/28/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant service,yes,0fce5442df64b008f0a0a40c0e42431b1ce8f544a3abc989c323c7a5ccb6d20f
+10862,Officer-26,11/28/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant service,yes,4afd3db064e0a5e66b4cd45148568f734cbaf3391dd34aaa2374c1ffed5f32c2
+10863,Officer-26,11/28/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant service,yes,df79a096d6f3275d29792508e10025bb2063478b0453f769e1d2f295def15ad9
+10864,Officer-26,11/28/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant service,yes,f919d94a7e9495e4c6afe63a0edde79dd0cc387f14204c9aedea784c63fa96d2
+10865,Officer-5,11/2026,[redacted],yes,df21b2f1a58886f4e6ff336536beef14b3656c36b8b23ebaf70bf3c27dd3b411
+10866,Officer-5,11/2026,[redacted],yes,cc978689162cf1578cc7ec98feb216ee39df0e20567da93c9c8e79b7def34462
+10867,Officer-5,11/2026,[redacted],yes,5c52ad6c7f991ac2d4b21290670f7d82e7a8383447677cea6bd684fa47400157
+10868,Officer-5,11/2026,[redacted],yes,158401489f03d92c4ef9efe4f42771794269c702442017ab1ab51d9c4f966b90
+10869,Officer-5,11/2026,[redacted],yes,e14faf7e626ef08e6dd1eec8b26039b96ac56e10f7e92794b839920bad092ac0
+10870,Officer-5,11/27/2026,Larceny/Theft Offenses - investigation,yes,02a8c3eca23a924c2cab682bec4befe115ab36d17f9d9c18d3f29649a5a0e674
+10871,Officer-26,11/2026,[redacted],yes,7b75baad91d360c112b5783d5751d5abb2caf71f31338b2e3c8ea1cd6669408f
+10872,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,f7ad8be291e68b6a3f902ac87879d511a43403dc87656e033bb098f0c784192e
+10873,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,b0b70ee272f220c08419cdbaa1e71bdc79d8fdbe21f8878a0d022c4be78020c5
+10874,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,275f2c39ab8e14dca9cc1c54aa6c012a2435edfbb62c8e511a4f0e2ff41a5bdb
+10875,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,36b15a7d8897ebb5db008c2b005ba584dc0f4c7374a91ef9ecf0c5d9a234e807
+10876,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,378bf7ccc399f77d15c89a7c66eacdfbe974e25e6c4d569209e91b7e7712a0cd
+10877,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,f74384485058250f6e08b1b48c8410a850d06811b22b35a40385235972564d9c
+10878,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,d32a1ddff05ff6edc13468efbed41a3a49358dfa8a1236f622a6442c63e8052a
+10879,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,cc5304579668b41599ce88596b46381b2c917df0f7cd6f9d497a2f9cb7383883
+10880,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,fd0d7c633852de9209a7816a62960ab877f78f42fca66aa83db5e39270af3201
+10881,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,4f1ec1276dfbf66afca98dfafe3a389c19a8664e3682051f617dcaa3d5779a04
+10882,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,d0fc1e7ad71d224f26cf2126df8fa2d5f41f5f1e6f627007a47343335d6f5f93
+10883,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,2b2cbf10d74fd340ecf7b56bf9d2c60abbb0eec6fb3e6bb51521de4ab0b2c654
+10884,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,a6bee9628f8ab6b5e505def84bfd4963b04d2a9debab4b7f0c2340a9930908b9
+10885,Officer-12,11/24/2026,Hit and Run/Car Accident - crash investigation,yes,c8dddf3d38ecbf13869c75ff3d1601fb927937b9d43ccba9e91be366133e1b0c
+10886,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,dae6fd7d2f5f5421494c4e956b26fdf6f8b0b8e6921f5eaa47ef6ab9ddd5b12a
+10887,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,fe5256f13e3b652fdd9853a30ad432105142d2e971b213b9a9b7032e57b44672
+10888,Officer-5,11/24/2026,"Driving Under the Influence (DUI/DWI/OWI/OVI), Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Racing wreck",yes,309be7e6e72e45a0a86a36fc32897c2473bb4b1c91e4d6602c819609c01015f4
+10889,Officer-5,11/24/2026,"Driving Under the Influence (DUI/DWI/OWI/OVI), Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Racing wreck",yes,53557e52143312d4a0113fc1a1ce47f04d196452492d296640ed486d237693d1
+10890,Officer-5,11/24/2026,"Driving Under the Influence (DUI/DWI/OWI/OVI), Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Racing wreck",yes,0654b4169b110d4102979947867f21f9adf55eab5a94be21771954f07ac29644
+10891,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,d2d8a310aedc58ba8483db509f4a7d7ce7f97ba29bf05398bf26216ebc3be0ef
+10892,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,766b18da546067bccd5eb1e9528bc5bf6463593445a57bcbe605793e1d010bb9
+10893,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,5db6ad35c86d178be8f9462dd919ab5d626e3ba012abf3bb693e23ae3639ae8a
+10894,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,bda1047176a8f851bacf4469d70a8c6da43aae7017a9fbb4fa34937037a9f246
+10895,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,024a62450863c5ee528806291ddb2092f52d318133b9690149740404e4efd0c9
+10896,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,154c6772667fc93d1fe951cd85694b44c9a0561b8d94b55049ed895a17be1a3f
+10897,Officer-23,11/24/2026,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless) - Criminal motor vehicle offense,yes,59686d6c78e07e25936c391591fff33c35a808646d7092125721a87030f28173
+10898,Officer-14,11/2026,[redacted],yes,4f7139256a030b3671452b9ce1ac590a9bfb6b10bfc017d8a3b3bba76af54d6c
+10899,Officer-14,11/2026,[redacted],yes,da2b522dc7c4bc91a3fe721be9aa52e33d15ace26dd42c43dee7fce021dd8f1b
+10900,Officer-14,11/2026,[redacted],yes,ff873289667520862cf5dd6199a15dd7b6193bc56f6b72bd0bc9dbcc5e210031
+10901,Officer-28,11/2026,[redacted],yes,0387147a2c5377a9a3e7eb392437dd442c54d63b8575599f68d7159a371bfee4
+10902,Officer-28,11/2026,[redacted],yes,bf29a54149265bfe197e5a24990379443e480f6753236998669bc747cc866b21
+10903,Officer-28,11/2026,[redacted],yes,56d61d9f8eb8f73c0a10767336b36df6db9dd00c57cb91245719c4d0d514a211
+10904,Officer-28,11/2026,[redacted],yes,4cb165652fff5ac84dc2a83486d2a916641aea17a1e639a7b815c47afab691e9
+10905,Officer-28,11/2026,[redacted],yes,a64ac7e7d6d224367df44bddf4f4977e95a80c172bef73d66d11f00cc0316c47
+10906,Officer-28,11/2026,[redacted],yes,513f55c546ad1868edfe0d721b5ebe0c1bcf80c68cf900188da118d48543d572
+10907,Officer-28,11/2026,[redacted],yes,9857c6b06976dcd6ef7cc19a0960557d6c531b8854fc8bf9033a69ba172473d7
+10908,Officer-28,11/2026,[redacted],yes,8b02eaee87803eb2e575eb86c09b8ec29def5ab9c6b6958e348cbf514859c589
+10909,Officer-28,11/2026,[redacted],yes,6c24fe8a9e046c8f19421680d59407697ec848134ec54b7dd6e382f295c7aa44
+10910,Officer-27,11/20/2026,Larceny/Theft Offenses - theft suspect,yes,c4ece3fc39c1e7983cf7e19f030a62a692c0b6ce74a6a0f9d8eef7066d364332
+10911,Officer-27,11/20/2026,Larceny/Theft Offenses - theft suspect,yes,d9ba40c842762dac21b3c9190d3fdcb4745072f58a00d3eb590314222ccdb392
+10912,Officer-27,11/20/2026,Larceny/Theft Offenses - theft suspect,yes,94a1dbd6ff35ef88fff7a45fff1964a8ded23b9a2569afd60870a811374271e3
+10913,Officer-27,11/20/2026,Larceny/Theft Offenses - theft suspect,yes,674e18ca8db283645b148d0d919e67a6cae965d577262bcf119680e10ef20d78
+10914,Officer-12,11/19/2026,Drugs/Narcotics - drug investigation,yes,e733bda29b202a5a479c70b37d240b61bfd007f99ec166d358aeb7ce64246e8b
+10915,Officer-12,11/19/2026,Drugs/Narcotics - drug investigation,yes,ca771ecfe0b3b17a837636f31caa5a8cea1c0d2b77144db54b6d40a0f3f136ae
+10916,Officer-34,11/19/2026,Financial Crime (Embezzlement/Fraud) - stolen credit card use,yes,0c6e14fcaaf7c5bebd75a62c84faff8345e3a34f8a1bd48c5292f4ce54ecb521
+10917,Officer-34,11/17/2026,Financial Crime (Embezzlement/Fraud) - stolen credit card use,yes,674419b479514c4d8c41794bc725d5147b4979a5d640f32581e96522f1d348c5
+10918,Officer-12,11/17/2026,Wanted Person (Arrest Warrant/Fugitive) - wanted inmate from Alabama,yes,595a62f78a7951a45817d5820d4c9164d23ec270095595b7cfd0ad38c03fbf33
+10919,Officer-22,11/2026,[redacted],yes,dd5d5b85811ce78c559a06d19f4aeb9b75fe891bba9a6521e1f82cfd63fdc458
+10920,Officer-22,11/2026,[redacted],yes,f2f4e64d9b7489bd46f6a8fc10432e1b423bd8db5d9e6d785bab891b0b332405
+10921,Officer-5,11/2026,[redacted],yes,d6433aa9224e979a5f7f5652cee6f9d0cbf63fd44c980b507dff907fd4afb3ef
+10922,Officer-5,11/2026,[redacted],yes,f52cda4f86fc9e345212a898827ed48752940cf80e7212d789c4a769899196b2
+10923,Officer-5,11/14/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant,yes,7db8a1b28177c55d39ca54e438288c90f2b76dcdca6f9ea5b0047088c3ba283d
+10924,Officer-5,11/14/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant,yes,bbeaf4b9f00ddcb1a3eb974c11cec2fca443f2cf6969bb4d944abc250884cf4d
+10925,Officer-12,11/13/2026,Drugs/Narcotics - drug investigation,yes,d4465a2ade2c389ee22cddd76d7276e45dafdd9072df180361b5d25b615a133f
+10926,Officer-12,11/13/2026,Drugs/Narcotics - drug investigation,yes,2c12c890a4145433e99c4cf012469726bd77a545cf1451fc98a685b664fb6c72
+10927,Officer-12,11/13/2026,Drugs/Narcotics - drug investigation,yes,4788490f62763f2ece611eff427dad7efdebab5849eed03cb2314ebc1a80ccfe
+10928,Officer-12,11/13/2026,Drugs/Narcotics - drug investigation,yes,6913a7c69b324140c5fc10c7c217c0000b6d39b26312f4cc00384af7f790f6b4
+10929,Officer-23,11/12/2026,Hit and Run/Car Accident - Hit and Run accident Vehicle accident,yes,9ebceda3a9c86e91ba1293cb931cacbcff96d5caa1eba0c14795d8aafcd92805
+10930,Officer-27,11/11/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant,yes,7c75ca110acfa8fea7a7208cd7dd213f61e3b2d31dbc816761a20a057a68252b
+10931,Officer-27,11/11/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant,yes,48fe3923ff0c9105b1b1ef52952e5bdccd0f1370a142a54631bd9d0926c4c0e3
+10932,Officer-27,11/11/2026,Wanted Person (Arrest Warrant/Fugitive) - warrant,yes,214901bb95fc7eea88f767aa43d6ff01b0950400785331b9f0415278485a007d
+10933,Officer-24,11/11/2026,Threats/Harassment - HARASSMENT,yes,00eb2f00bb732de236f3be282f70c71636fd23809eb8aa95f76b1f5661929d74
+10934,Officer-24,11/11/2026,Threats/Harassment - HARASSMENT,yes,847d0d302e8c28beb7c0a0ee8dee32d1eb1d6ec8e36ca58bdefcc0414d56d32c
+10935,Officer-24,11/11/2026,Threats/Harassment - HARASSMENT,yes,94f9731503f384f8bb3524f70c5d3bf5b2eea50b10eec720f8a88a49d5567ede
+10936,Officer-24,11/11/2026,Threats/Harassment - HARASSMENT,yes,f122f8df8d0aeac2591edddf89ce0a7e5891616b5c223d1daea6e2d09d9fbc9f
+10937,Officer-24,11/11/2026,Threats/Harassment - HARASSMENT,yes,b99d1d31e72d84ce4589a1244c5c772a7f49c6d6b1175f2a0c2f42cc69798c8a
+10938,Officer-24,11/11/2026,Assault/Battery Offenses - AGGRAVATED ASSAULT,yes,8d9e0b49a0f65d86e06771e10de4a1cfec3a3524981540c6c9ed4dda0f58eacb
+10939,Officer-24,11/11/2026,Assault/Battery Offenses - AGGRAVATED ASSAULT,yes,bd5d5f71413f05ed933921b635bf4a5b108a401be9a897c57f6c6dcad463cf16
+10940,Officer-24,11/11/2026,Assault/Battery Offenses - AGGRAVATED ASSAULT,yes,c7d377db624b36484534d24689df41a347b780fa524d6fc85048b0459ac840e9
+10941,Officer-23,11/10/2026,Hit and Run/Car Accident - Hit and Run accident Vehicle accident,yes,d220519c390198c68656dd2fe995f1655a159ecfd74a627e3828bf4311345f06
+10942,Officer-23,11/10/2026,Hit and Run/Car Accident - Hit and Run accident Vehicle accident,yes,84e24edb14b7104195ac9b514591338aa986ef2ce69a77f95f55a313cea95ab4
+10943,Officer-23,11/10/2026,Hit and Run/Car Accident - Hit and Run accident Vehicle accident,yes,57a9250baf302121742f998efda37a8f0b65263a16043ea5d26d235348d13a1c
+10944,Officer-27,11/08/2026,Larceny/Theft Offenses - theft suspect,yes,ce4e432df03c574d158e1b80d6f30229bd46b8b6652027c6460fd69634e2892e
+10945,Officer-27,11/08/2026,Larceny/Theft Offenses - theft suspect,yes,3889928736972704c136194a720d32512c185788965433e1fc659f70f8afe77f
+10946,Officer-27,11/08/2026,Larceny/Theft Offenses - theft suspect,yes,7f7b7da6b4da6f15ceb53260f2d2ebea640e1118457097dd1162443c0b26df47
+10947,Officer-27,11/06/2026,Hit and Run/Car Accident - hit and run,yes,313a5a979e9d20e7ed3894420caa4282553226c710a59152198c5d3497c6ca32
+10948,Officer-27,11/06/2026,Hit and Run/Car Accident - hit and run,yes,33ca1062429124dd23a81b16500f6ed6b7869445bc97304fe5deabed6615a7c1
+10949,Officer-27,11/06/2026,Hit and Run/Car Accident - hit and run,yes,e598523c4568374a4c82216539639606c87af97bfda63e8c3445524f59f9c406
+10950,Officer-27,11/06/2026,Hit and Run/Car Accident - hit and run,yes,6dd3854ab3f6562447529db11a1dbb74b61cf0323af4b779ab27b52075d8a1ab
+10951,Officer-21,11/06/2026,Wanted Person (Arrest Warrant/Fugitive) - warrants,yes,e1f598940120a6282482e031ab4b3b3dc8faac89a584eebf995e580a79113af8
+10952,Officer-21,11/06/2026,Wanted Person (Arrest Warrant/Fugitive) - warrants,yes,6b4858d1ce3912f5323a5b5589278675a0d06bf1c27d95749beef7ecd51a910c
+10953,Officer-21,11/06/2026,Wanted Person (Arrest Warrant/Fugitive) - warrants,yes,3333b92e9570be6d2f8abc4def10519a8b3498e52d409f3823bf21336ae8faa8
+10954,Officer-21,11/06/2026,Wanted Person (Arrest Warrant/Fugitive) - warrants,yes,a51dd09a75a6b02b1ee2d1d6c8c5956a69a1cc3f6c6fc160f54d12dfb1de4323
+10955,Officer-21,11/06/2026,Wanted Person (Arrest Warrant/Fugitive) - warrants,yes,1e595d4e9c574fff38e15d4dd3610e0f07332a8298244c3afbdea3935f2ea0f5
+10956,Officer-34,11/05/2026,Larceny/Theft Offenses - stolen equipment from ymca job site,yes,75302d251de5f359cbb4d247fc95f67a4f11062bee90473e1bcde78d88b1b5d0
+10957,Officer-34,11/04/2026,Larceny/Theft Offenses - stolen equipment from ymca job site,yes,d05f08a8b241befea72f38d1b134988215b414a35a6ffefe61ce78c5c1ecc481
+10958,Officer-34,11/04/2026,Larceny/Theft Offenses - stolen equipment from ymca job site,yes,952382b8f5ff0e15080304ca5ae6646d0b1a0a9ea4e0e7c3271f837ccd336e7e
+10959,Officer-34,11/04/2026,Larceny/Theft Offenses - stolen equipment from ymca job site,yes,19c517fc1eb08ba1b5d63a159d8cc9f00628a8b176c98415b37805e72ccac238
+10960,Officer-20,11/03/2026,Hit and Run/Car Accident - suspect veh.,yes,3ab577ec12f7d4bb6057e81acf75d4d649c635daa3cef43d8b54021d6c91ac38

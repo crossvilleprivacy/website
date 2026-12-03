@@ -567,7 +567,7 @@
   function injectIntoHtml(html, catalog) {
     var A_RE = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
     var protectedBlocks = [];
-    /* Home news cards: rewrite_news_card_cites.py owns Sources archives */
+    /* Home news cards: fill_structured_cite_archives.js owns Sources archives */
     var source = String(html || "").replace(
       /<ul\b[^>]*\bclass="[^"]*\brecent-news-list\b[^"]*"[^>]*>[\s\S]*?<\/ul>/i,
       function (block) {
