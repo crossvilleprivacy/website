@@ -1,9 +1,24 @@
 {
-  "as_of": "2026-11-17",
-  "as_of_long": "November 17, 2026",
-  "as_of_short": "Nov. 17, 2026",
-  "record_count": 21,
+  "as_of": "2026-12-03",
+  "as_of_long": "December 3, 2026",
+  "as_of_short": "Dec. 3, 2026",
+  "record_count": 22,
   "records": [
+    {
+      "Kind": "watch",
+      "Kind_Label": "Watch",
+      "Place": "Anderson County",
+      "State": "TN",
+      "What": "Commission ratifies SO Flock contract 9–6; keeps cameras",
+      "Date": "2026-11-16",
+      "Date_Label": "Nov. 16, 2026",
+      "ID": "—",
+      "Writeup": "#anderson-flock-hearing",
+      "Source_URL": "https://mycouriernews.com/articles/2026/11/11752/commission-votes-9-6-to-keep-flock-cameras",
+      "Source_URLs": [
+        "https://mycouriernews.com/articles/2026/11/11752/commission-votes-9-6-to-keep-flock-cameras"
+      ]
+    },
     {
       "Kind": "watch",
       "Kind_Label": "Watch",

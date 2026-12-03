@@ -1,8 +1,8 @@
 {
   "title": "Archive snapshots of cited sources (Wayback Machine and archive.today)",
-  "as_of": "2026-11-18",
-  "count": 1481,
-  "source_count": 1481,
+  "as_of": "2026-12-03",
+  "count": 1503,
+  "source_count": 1503,
   "archives": {
     "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823": {
       "url": "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823",
@@ -1662,6 +1662,13 @@
       "captured": "2026-11-17T22:51:10Z",
       "method": "save"
     },
+    "https://geneseecountyview.com/articles/archive/grand-blanc-twp-cancels-contract-with-flock-cameras-to-be-removed": {
+      "url": "https://geneseecountyview.com/articles/archive/grand-blanc-twp-cancels-contract-with-flock-cameras-to-be-removed/",
+      "wayback": "https://web.archive.org/web/20261202123613/https://geneseecountyview.com/articles/archive/grand-blanc-twp-cancels-contract-with-flock-cameras-to-be-removed/",
+      "timestamp": "20261202123613",
+      "captured": "2026-12-02T12:36:13Z",
+      "method": "existing"
+    },
     "https://getthecoast.com/okaloosa-county-sheriffs-office-to-remove-license-plate-reader-cameras-after-statewide-fdot-order": {
       "url": "https://getthecoast.com/okaloosa-county-sheriffs-office-to-remove-license-plate-reader-cameras-after-statewide-fdot-order/",
       "wayback": "https://web.archive.org/web/20260901144715/https://getthecoast.com/okaloosa-county-sheriffs-office-to-remove-license-plate-reader-cameras-after-statewide-fdot-order/",
@@ -1681,6 +1688,13 @@
       "wayback": "https://web.archive.org/web/20260811212941/https://gizmodo.com/wisconsin-cops-tracked-a-man-with-flock-cameras-to-arrest-him-for-weed-2000795424",
       "timestamp": "20260811212941",
       "captured": "2026-08-11T21:29:41Z",
+      "method": "existing"
+    },
+    "https://gvwire.com/2026/11/06/fresno-will-drop-flock-contract-over-data-sharing-privacy-concerns": {
+      "url": "https://gvwire.com/2026/11/06/fresno-will-drop-flock-contract-over-data-sharing-privacy-concerns/",
+      "wayback": "https://web.archive.org/web/20261113113251/https://gvwire.com/2026/11/06/fresno-will-drop-flock-contract-over-data-sharing-privacy-concerns/",
+      "timestamp": "20261113113251",
+      "captured": "2026-11-13T11:32:51Z",
       "method": "existing"
     },
     "https://haveibeenflocked.com/": {
@@ -1878,6 +1892,20 @@
       "timestamp": "20260922120307",
       "captured": "2026-09-22T12:03:07Z",
       "method": "existing"
+    },
+    "https://illinois-state-police.prezly.com/illinois-state-police-investigates-two-separate-incidents-of-misuse-of-flock-systems-in-winnebago-county": {
+      "url": "https://illinois-state-police.prezly.com/illinois-state-police-investigates-two-separate-incidents-of-misuse-of-flock-systems-in-winnebago-county",
+      "wayback": "https://web.archive.org/web/20261203231146/https://illinois-state-police.prezly.com/illinois-state-police-investigates-two-separate-incidents-of-misuse-of-flock-systems-in-winnebago-county",
+      "timestamp": "20261203231146",
+      "captured": "2026-12-03T23:11:46Z",
+      "method": "save"
+    },
+    "https://illinois-state-police.prezly.com/illinois-state-police-investigation-results-in-charges-against-former-deputy-for-misuse-of-flock": {
+      "url": "https://illinois-state-police.prezly.com/illinois-state-police-investigation-results-in-charges-against-former-deputy-for-misuse-of-flock",
+      "wayback": "https://web.archive.org/web/20261203231211/https://illinois-state-police.prezly.com/illinois-state-police-investigation-results-in-charges-against-former-deputy-for-misuse-of-flock",
+      "timestamp": "20261203231211",
+      "captured": "2026-12-03T23:12:11Z",
+      "method": "save"
     },
     "https://incidentdatabase.ai/entities/jason-killinger": {
       "url": "https://incidentdatabase.ai/entities/jason-killinger/",
@@ -2093,6 +2121,20 @@
       "wayback": "https://web.archive.org/web/20260815174635/https://ktar.com/arizona-news/flock-camera-system-goodyear-police-misuse",
       "timestamp": "20260815174635",
       "captured": "2026-08-15T17:46:35Z",
+      "method": "existing"
+    },
+    "https://ktar.com/arizona-news/scottsdale-flock-cameras-ordinance-vote": {
+      "url": "https://ktar.com/arizona-news/scottsdale-flock-cameras-ordinance-vote",
+      "wayback": "https://web.archive.org/web/20261203231111/https://ktar.com/arizona-news/scottsdale-flock-cameras-ordinance-vote",
+      "timestamp": "20261203231111",
+      "captured": "2026-12-03T23:11:11Z",
+      "method": "save"
+    },
+    "https://ktar.com/arizona-news/scottsdale-preparing-to-cut-ties-with-flock-safety-as-it-develops-new-alpr-regulations": {
+      "url": "https://ktar.com/arizona-news/scottsdale-preparing-to-cut-ties-with-flock-safety-as-it-develops-new-alpr-regulations",
+      "wayback": "https://web.archive.org/web/20261013171143/https://ktar.com/arizona-news/scottsdale-preparing-to-cut-ties-with-flock-safety-as-it-develops-new-alpr-regulations",
+      "timestamp": "20261013171143",
+      "captured": "2026-10-13T17:11:43Z",
       "method": "existing"
     },
     "https://ktul.com/news/local/coweta-police-announce-removal-of-citys-2-flock-cameras-cites-citizens-privacy-concerns-08-11-2026": {
@@ -2331,6 +2373,13 @@
       "wayback": "https://web.archive.org/web/20261007181823/https://murphymonitor.com/2026/10/06/murphy-to-discontinue-flock-cameras/",
       "timestamp": "20261007181823",
       "captured": "2026-10-07T18:18:23Z",
+      "method": "existing"
+    },
+    "https://mycouriernews.com/articles/2026/11/11752/commission-votes-9-6-to-keep-flock-cameras": {
+      "url": "https://mycouriernews.com/articles/2026/11/11752/commission-votes-9-6-to-keep-flock-cameras",
+      "wayback": "https://web.archive.org/web/20261202223037/https://www.mycouriernews.com/articles/2026/11/11752/commission-votes-9-6-to-keep-flock-cameras",
+      "timestamp": "20261202223037",
+      "captured": "2026-12-02T22:30:37Z",
       "method": "existing"
     },
     "https://mygeeni.com/products/geeni-halo-2k-doorbell-camera-with-chime": {
@@ -3355,6 +3404,13 @@
       "captured": "2026-04-21T08:14:13Z",
       "method": "existing"
     },
+    "https://wgme.com/news/local/york-voters-approve-ban-on-flock-license-plate-cameras-maine-crime-ai-artificial-intelligence-privacy-concerns": {
+      "url": "https://wgme.com/news/local/york-voters-approve-ban-on-flock-license-plate-cameras-maine-crime-ai-artificial-intelligence-privacy-concerns",
+      "wayback": "https://web.archive.org/web/20261120055752/https://wgme.com/news/local/york-voters-approve-ban-on-flock-license-plate-cameras-maine-crime-ai-artificial-intelligence-privacy-concerns",
+      "timestamp": "20261120055752",
+      "captured": "2026-11-20T05:57:52Z",
+      "method": "existing"
+    },
     "https://wgxa.tv/news/local/3-bibb-county-sheriff-deputies-arrested-charged-with-flock-camera-misuse-and-stalking-patrol-k-9-deputies-stalk-personal-relationships-with-flock-cameras-privacy-rights-violations-of-oath-of-peach-officer-true-crime-flock-safety-auidits": {
       "url": "https://wgxa.tv/news/local/3-bibb-county-sheriff-deputies-arrested-charged-with-flock-camera-misuse-and-stalking-patrol-k-9-deputies-stalk-personal-relationships-with-flock-cameras-privacy-rights-violations-of-oath-of-peach-officer-true-crime-flock-safety-auidits",
       "wayback": "https://web.archive.org/web/20260811155746/https://wgxa.tv/news/local/3-bibb-county-sheriff-deputies-arrested-charged-with-flock-camera-misuse-and-stalking-patrol-k-9-deputies-stalk-personal-relationships-with-flock-cameras-privacy-rights-violations-of-oath-of-peach-officer-true-crime-flock-safety-auidits",
@@ -3543,6 +3599,13 @@
       "timestamp": "20260920200914",
       "captured": "2026-09-20T20:09:14Z",
       "method": "existing"
+    },
+    "https://wtop.com/national/2026/12/flock-safety-cuts-28-of-workforce-vows-new-safeguards-amid-most-challenging-year": {
+      "url": "https://wtop.com/national/2026/12/flock-safety-cuts-28-of-workforce-vows-new-safeguards-amid-most-challenging-year",
+      "wayback": "https://web.archive.org/web/20261203231357/https://wtop.com/national/2026/12/flock-safety-cuts-28-of-workforce-vows-new-safeguards-amid-most-challenging-year",
+      "timestamp": "20261203231357",
+      "captured": "2026-12-03T23:13:57Z",
+      "method": "save"
     },
     "https://wtop.com/virginia/2026/09/dumfries-pumps-the-brakes-on-flock-cameras-rollout": {
       "url": "https://wtop.com/virginia/2026/09/dumfries-pumps-the-brakes-on-flock-cameras-rollout/",
@@ -4676,6 +4739,13 @@
       "captured": "2026-09-12T22:48:36Z",
       "method": "existing"
     },
+    "https://www.boston25news.com/news/local/lynn-police-officer-resigns-following-investigation-into-flock-camera-system/C7OYOPXFCZAOFGE7GQDW73HZ6A": {
+      "url": "https://www.boston25news.com/news/local/lynn-police-officer-resigns-following-investigation-into-flock-camera-system/C7OYOPXFCZAOFGE7GQDW73HZ6A/",
+      "wayback": "https://web.archive.org/web/20261124171038/https://www.boston25news.com/news/local/lynn-police-officer-resigns-following-investigation-into-flock-camera-system/c7oyopxfczaofge7gqdw73hz6a/",
+      "timestamp": "20261124171038",
+      "captured": "2026-11-24T17:10:38Z",
+      "method": "existing"
+    },
     "https://www.bostonglobe.com/2026/08/04/metro/narragansett-town-council-ends-flock-safety-contract-ri": {
       "url": "https://www.bostonglobe.com/2026/08/04/metro/narragansett-town-council-ends-flock-safety-contract-ri/",
       "wayback": "https://web.archive.org/web/20260815174553/https://www.bostonglobe.com/2026/08/04/metro/narragansett-town-council-ends-flock-safety-contract-ri/",
@@ -4709,6 +4779,13 @@
       "wayback": "https://web.archive.org/web/20260822084454/https://www.bostonglobe.com/2026/08/20/metro/lynn-police-flock-surveillance-cameras/",
       "timestamp": "20260822084454",
       "captured": "2026-08-22T08:44:54Z",
+      "method": "existing"
+    },
+    "https://www.bostonglobe.com/2026/11/20/metro/former-swampscott-police-officer-indicted-flock": {
+      "url": "https://www.bostonglobe.com/2026/11/20/metro/former-swampscott-police-officer-indicted-flock/",
+      "wayback": "https://web.archive.org/web/20261125203438/https://www.bostonglobe.com/2026/11/20/metro/former-swampscott-police-officer-indicted-flock/",
+      "timestamp": "20261125203438",
+      "captured": "2026-11-25T20:34:38Z",
       "method": "existing"
     },
     "https://www.bpr.org/politics-government/2026-08-21/asheville-considers-early-termination-of-flock-but-leaves-door-open-for-other-license-plate-readers": {
@@ -5207,6 +5284,13 @@
       "captured": "2026-07-21T01:58:36Z",
       "method": "existing"
     },
+    "https://www.cltampa.com/news/state-attorneys-wont-prosecute-st-pete-officer-accused-of-searching-flock-database-for-partner": {
+      "url": "https://www.cltampa.com/news/state-attorneys-wont-prosecute-st-pete-officer-accused-of-searching-flock-database-for-partner/",
+      "wayback": "https://web.archive.org/web/20261127110330/https://www.cltampa.com/news/state-attorneys-wont-prosecute-st-pete-officer-accused-of-searching-flock-database-for-partner/",
+      "timestamp": "20261127110330",
+      "captured": "2026-11-27T11:03:30Z",
+      "method": "existing"
+    },
     "https://www.cnet.com/news/privacy/los-angeles-lapd-flock-safety-surveillance-cameras-privacy": {
       "url": "https://www.cnet.com/news/privacy/los-angeles-lapd-flock-safety-surveillance-cameras-privacy/",
       "wayback": "https://web.archive.org/web/20260726061101/https://www.cnet.com/news/privacy/los-angeles-lapd-flock-safety-surveillance-cameras-privacy/",
@@ -5269,6 +5353,13 @@
       "timestamp": "20260723224145",
       "captured": "2026-07-23T22:41:45Z",
       "method": "archive.today"
+    },
+    "https://www.coloradoboulevard.net/pasadena-city-council-votes-against-renewing-flock-camera-contract": {
+      "url": "https://www.coloradoboulevard.net/pasadena-city-council-votes-against-renewing-flock-camera-contract",
+      "wayback": "https://web.archive.org/web/20261203230743/https://www.coloradoboulevard.net/pasadena-city-council-votes-against-renewing-flock-camera-contract",
+      "timestamp": "20261203230743",
+      "captured": "2026-12-03T23:07:43Z",
+      "method": "save"
     },
     "https://www.commondreams.org/news/police-abusing-flock-cameras": {
       "url": "https://www.commondreams.org/news/police-abusing-flock-cameras",
@@ -6465,6 +6556,13 @@
       "captured": "2026-08-15T08:17:49Z",
       "method": "existing"
     },
+    "https://www.houstonpublicmedia.org/articles/galveston-county/2026/11/05/566420/league-city-covers-more-than-50-flock-cameras-after-election-results": {
+      "url": "https://www.houstonpublicmedia.org/articles/galveston-county/2026/11/05/566420/league-city-covers-more-than-50-flock-cameras-after-election-results/",
+      "wayback": "https://web.archive.org/web/20261115154604/https://www.houstonpublicmedia.org/articles/galveston-county/2026/11/05/566420/league-city-covers-more-than-50-flock-cameras-after-election-results/",
+      "timestamp": "20261115154604",
+      "captured": "2026-11-15T15:46:04Z",
+      "method": "existing"
+    },
     "https://www.houstonpublicmedia.org/articles/news/harris-county/2026/10/08/563919/more-than-60-flock-cameras-to-be-decommissioned-in-harris-county-commissioner-says": {
       "url": "https://www.houstonpublicmedia.org/articles/news/harris-county/2026/10/08/563919/more-than-60-flock-cameras-to-be-decommissioned-in-harris-county-commissioner-says/",
       "wayback": "https://web.archive.org/web/20261009144804/https://www.houstonpublicmedia.org/articles/news/harris-county/2026/10/08/563919/more-than-60-flock-cameras-to-be-decommissioned-in-harris-county-commissioner-says/",
@@ -6778,6 +6876,13 @@
       "wayback": "https://web.archive.org/web/20251118085516/https://www.king5.com/article/news/local/license-plate-camera-error-police-arrest-washington-father-instead/281-6fa1842c-ca72-4150-a8ff-b076e456fbff",
       "timestamp": "20251118085516",
       "captured": "2025-11-18T08:55:16Z",
+      "method": "existing"
+    },
+    "https://www.kiro7.com/news/local/sunnyside-officer-charged-resigns-after-allegedly-using-flock-cameras-stalk-woman/RZUXFNLVTNAANEWDWU4QYPGCDU": {
+      "url": "https://www.kiro7.com/news/local/sunnyside-officer-charged-resigns-after-allegedly-using-flock-cameras-stalk-woman/RZUXFNLVTNAANEWDWU4QYPGCDU/",
+      "wayback": "https://web.archive.org/web/20261125221427/https://www.kiro7.com/news/local/sunnyside-officer-charged-resigns-after-allegedly-using-flock-cameras-stalk-woman/rzuxfnlvtnaanewdwu4qypgcdu/",
+      "timestamp": "20261125221427",
+      "captured": "2026-11-25T22:14:27Z",
       "method": "existing"
     },
     "https://www.kivitv.com/jerome/jerome-county-names-gary-taylor-as-new-sheriff-after-oppedyke-resigns-over-flock-camera-data-misuse": {
@@ -7099,6 +7204,13 @@
       "timestamp": "20261021133357",
       "captured": "2026-10-21T13:33:57Z",
       "method": "save"
+    },
+    "https://www.kxii.com/2026/11/18/howe-city-leaders-vote-remove-all-flock-cameras": {
+      "url": "https://www.kxii.com/2026/11/18/howe-city-leaders-vote-remove-all-flock-cameras/",
+      "wayback": "https://web.archive.org/web/20261119042330/https://www.kxii.com/2026/11/18/howe-city-leaders-vote-remove-all-flock-cameras/",
+      "timestamp": "20261119042330",
+      "captured": "2026-11-19T04:23:30Z",
+      "method": "existing"
     },
     "https://www.kxxv.com/news/local-news/robinson-city-council-votes-to-end-flock-camera-contract-amid-privacy-concerns": {
       "url": "https://www.kxxv.com/news/local-news/robinson-city-council-votes-to-end-flock-camera-contract-amid-privacy-concerns",
@@ -7695,6 +7807,13 @@
       "captured": "2026-08-15T14:21:20Z",
       "method": "existing"
     },
+    "https://www.newspress.com/2026/11/13/ventura-terminates-contract-with-flock-looks-to-ban-future-installation-of-alprs": {
+      "url": "https://www.newspress.com/2026/11/13/ventura-terminates-contract-with-flock-looks-to-ban-future-installation-of-alprs/",
+      "wayback": "https://web.archive.org/web/20261120110000/https://www.newspress.com/2026/11/13/ventura-terminates-contract-with-flock-looks-to-ban-future-installation-of-alprs/",
+      "timestamp": "20261120110000",
+      "captured": "2026-11-20T11:00:00Z",
+      "method": "existing"
+    },
     "https://www.newsradioklbj.com/headline/lago-vista-votes-to-remove-flock-cameras": {
       "url": "https://www.newsradioklbj.com/headline/lago-vista-votes-to-remove-flock-cameras/",
       "wayback": "https://web.archive.org/web/20260811195912/https://www.newsradioklbj.com/headline/lago-vista-votes-to-remove-flock-cameras/",
@@ -8085,6 +8204,13 @@
       "wayback": "https://web.archive.org/web/20250906163323/https://www.rotherham.gov.uk/downloads/file/279/independent-inquiry-into-child-sexual-exploitation-in-rotherham-1997-2013",
       "timestamp": "20250906163323",
       "captured": "2025-09-06T16:33:23Z",
+      "method": "existing"
+    },
+    "https://www.roundrocktexas.gov/news/round-rock-police-department-discontinues-use-of-flock-safety-technology": {
+      "url": "https://www.roundrocktexas.gov/news/round-rock-police-department-discontinues-use-of-flock-safety-technology/",
+      "wayback": "https://web.archive.org/web/20261203230856/https://www.roundrocktexas.gov/news/round-rock-police-department-discontinues-use-of-flock-safety-technology/",
+      "timestamp": "20261203230856",
+      "captured": "2026-12-03T23:08:56Z",
       "method": "existing"
     },
     "https://www.rwcpulse.com/redwood-city/2026/08/01/redwood-city-seeks-license-plate-reader-proposals-amid-renewed-public-opposition": {
@@ -9225,6 +9351,13 @@
       "captured": "2026-06-11T16:23:52Z",
       "method": "existing"
     },
+    "https://www.whio.com/news/local/2nd-police-officer-same-department-under-investigation-alleged-misuse-flock-cameras/TTL2IF5OW5CDXFTK6VNHUB2XZQ": {
+      "url": "https://www.whio.com/news/local/2nd-police-officer-same-department-under-investigation-alleged-misuse-flock-cameras/TTL2IF5OW5CDXFTK6VNHUB2XZQ/",
+      "wayback": "https://web.archive.org/web/20261003092242/https://www.whio.com/news/local/2nd-police-officer-same-department-under-investigation-alleged-misuse-flock-cameras/TTL2IF5OW5CDXFTK6VNHUB2XZQ/",
+      "timestamp": "20261003092242",
+      "captured": "2026-10-03T09:22:42Z",
+      "method": "existing"
+    },
     "https://www.whsv.com/2026/01/10/city-stauntons-contract-with-flock-safety-officially-terminated": {
       "url": "https://www.whsv.com/2026/01/10/city-stauntons-contract-with-flock-safety-officially-terminated/",
       "wayback": "https://web.archive.org/web/20260814225112/https://www.whsv.com/2026/01/10/city-stauntons-contract-with-flock-safety-officially-terminated/",
@@ -9447,6 +9580,13 @@
       "wayback": "https://web.archive.org/web/20260829135557/https://www.wnem.com/2026/08/27/officer-accused-using-flock-cameras-search-ex-girlfriends-plate-more-than-10000-times/",
       "timestamp": "20260829135557",
       "captured": "2026-08-29T13:55:57Z",
+      "method": "existing"
+    },
+    "https://www.wnem.com/2026/11/25/grand-blanc-township-board-votes-end-flock-camera-contract": {
+      "url": "https://www.wnem.com/2026/11/25/grand-blanc-township-board-votes-end-flock-camera-contract/",
+      "wayback": "https://web.archive.org/web/20261126100805/https://www.wnem.com/2026/11/25/grand-blanc-township-board-votes-end-flock-camera-contract/",
+      "timestamp": "20261126100805",
+      "captured": "2026-11-26T10:08:05Z",
       "method": "existing"
     },
     "https://www.wosu.org/politics-government/2026-08-11/columbus-city-council-public-hearing-on-flock-cameras-voices-concerns-with-technology": {
@@ -10072,6 +10212,13 @@
       "captured": "2026-08-11T12:42:56Z",
       "method": "existing"
     },
+    "https://www.yahoo.com/news/politics/articles/ohios-biggest-city-dropping-flock-193011843.html": {
+      "url": "https://www.yahoo.com/news/politics/articles/ohios-biggest-city-dropping-flock-193011843.html",
+      "wayback": "https://web.archive.org/web/20261203231010/https://www.yahoo.com/news/politics/articles/ohios-biggest-city-dropping-flock-193011843.html",
+      "timestamp": "20261203231010",
+      "captured": "2026-12-03T23:10:10Z",
+      "method": "save"
+    },
     "https://www.yahoo.com/news/politics/articles/robinson-strikes-down-flock-cameras-172807717.html": {
       "url": "https://www.yahoo.com/news/politics/articles/robinson-strikes-down-flock-cameras-172807717.html",
       "wayback": "https://web.archive.org/web/20260903133534/https://www.yahoo.com/news/politics/articles/robinson-strikes-down-flock-cameras-172807717.html",
@@ -10085,6 +10232,13 @@
       "timestamp": "20260821115155",
       "captured": "2026-08-21T11:51:55Z",
       "method": "save"
+    },
+    "https://www.yahoo.com/news/us/articles/florida-cop-charged-flock-misuse-191228771.html": {
+      "url": "https://www.yahoo.com/news/us/articles/florida-cop-charged-flock-misuse-191228771.html",
+      "wayback": "https://web.archive.org/web/20261203231331/https://www.yahoo.com/news/us/articles/florida-cop-charged-flock-misuse-191228771.html",
+      "timestamp": "20261203231331",
+      "captured": "2026-12-03T23:13:31Z",
+      "method": "existing"
     },
     "https://www.yahoo.com/news/us/articles/twin-falls-idaho-falls-facing-231218395.html": {
       "url": "https://www.yahoo.com/news/us/articles/twin-falls-idaho-falls-facing-231218395.html",
