@@ -1,7 +1,7 @@
 {
   "title": "Flock municipal cancellations & non-renewals catalog",
   "subtitle": "Cities and agencies that terminated, did not renew, let expire, suspended, or rescinded Flock Safety ALPR contracts",
-  "compiled": "2026-12-03",
+  "compiled": "2026-12-07",
   "scope_note": "Index of catalogued municipal/agency actions for the on-site lookup table. Full writeups live on national.html. Not a complete national census. Older aggregator tallies (for example a May 2026 82-contract count) can be smaller than this list.",
   "records": [
     {
@@ -4635,9 +4635,9 @@
       "Primary_Reasons": "Network accountability; other agencies lack comparable oversight policies",
       "Summary": "WEAU and WXOW reported Oct. 23, 2026 that the La Crosse Police Department is ending its Flock Safety camera contract. Chief Shawn Kudron cited concern that other agencies on the shared network lack the same accountability and oversight. Mayor Shaundel Washington-Spivey supported the decision. No end date for the cameras was published in that coverage.",
       "Primary_Source_URL": "https://www.weau.com/2026/10/23/la-crosse-police-department-ending-flock-safety-camera-contract/",
-      "Secondary_Source_URL": "https://www.wxow.com/news/la-crosse/we-cannot-compromise-on-accountability-la-crosse-cuts-ties-with-flock-safety-network/article_134b9bd2-d38e-4a0b-a9d4-c6ffb744b135.html",
+      "Secondary_Source_URL": "https://www.wxow.com/news/top-stories/la-crosse-committee-advances-resolution-to-terminate-flock-safety-contract/article_feaa6fd9-110a-40b0-9ffa-96423a6e5ce2.html",
       "Verification_Status": "Verified local TV",
-      "Incomplete_Exit_Notes": "PD announced ending the contract Oct. 23, 2026. Camera end date and removal timeline not published."
+      "Incomplete_Exit_Notes": "PD announced ending the contract Oct. 23, 2026. WXOW reported the Finance and Personnel Committee voted unanimously Dec. 3 to advance a resolution ending the contract and removing the cameras within 30 days; full council vote pending."
     },
     {
       "Case_ID": "CAN-2026-315",
@@ -5099,6 +5099,34 @@
       "Primary_Source_URL": "https://gvwire.com/2026/11/06/fresno-will-drop-flock-contract-over-data-sharing-privacy-concerns/",
       "Verification_Status": "Verified local press",
       "Incomplete_Exit_Notes": "Flock runs until February 2027. City is weighing a new plate-reader vendor."
+    },
+    {
+      "Case_ID": "CAN-2026-345",
+      "Jurisdiction": "Saline County Sheriff's Office",
+      "State": "IL",
+      "Action_Type": "Suspended",
+      "Action_Date": "2026-12-03",
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "N",
+      "Primary_Reasons": "Former deputy charged with Flock misuse; policy review and added audits",
+      "Summary": "Capitol News Illinois reported the Saline County Sheriff's Office said Dec. 3, 2026 that it is suspending use of its Flock cameras to review policies, add audits and safeguards, three days after a former deputy was charged (FLK-2026-156). Illinois Saline County.",
+      "Primary_Source_URL": "https://capitolnewsillinois.com/news/saline-county-sheriffs-office-suspends-use-of-flock-system-after-deputy-charged-with-alleged-misuse/",
+      "Verification_Status": "Verified state press",
+      "Incomplete_Exit_Notes": "Suspension length not stated; cameras not reported removed."
+    },
+    {
+      "Case_ID": "CAN-2026-346",
+      "Jurisdiction": "Panola County",
+      "State": "TX",
+      "Action_Type": "Terminated",
+      "Action_Date": "2026-12-01",
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Unpaid contract payment; bipartisan opposition; searches logged without case numbers",
+      "Summary": "The Panola Watchman reported that on Dec. 1, 2026, Panola County commissioners voted unanimously to cancel the sheriff's office Flock agreement and authorized County Judge Rodger McLane to send a 30-day notice. The county had not received a required payment for the past year. Texas Panola County.",
+      "Primary_Source_URL": "https://panolawatchman.com/2026/12/04/panola-county-commissioners-vote-unanimously-to-cancel-flock-camera-agreement/",
+      "Verification_Status": "Verified local press",
+      "Incomplete_Exit_Notes": "30-day notice authorized; removal date and camera count not reported."
     }
   ]
 }

@@ -2793,6 +2793,67 @@ th {
   border: 1px solid var(--line);
 }
 
+.media-break--map img {
+  max-width: 960px;
+  max-height: none;
+  height: auto;
+  margin-inline: auto;
+  object-fit: contain;
+  background: #fff;
+}
+
+.media-break--map .network-map svg {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin-inline: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.network-map .borders,
+.network-map .separator1,
+.network-map text {
+  pointer-events: none;
+}
+
+.network-map-state {
+  cursor: pointer;
+  transition: opacity 0.12s ease;
+}
+
+.network-map-state.is-hover {
+  stroke: #111;
+  stroke-width: 2.5;
+  paint-order: stroke;
+}
+
+.network-map-tip {
+  position: fixed;
+  z-index: 1000;
+  display: grid;
+  gap: 0.15rem;
+  min-width: 11rem;
+  max-width: 18rem;
+  padding: 0.55rem 0.75rem;
+  background: #111;
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+}
+
+.network-map-tip strong {
+  font-size: 0.95rem;
+}
+
+.network-map-tip span {
+  color: #e8e8e8;
+}
+
 .media-break figcaption {
   margin-top: 0.55rem;
   font-size: 0.88rem;
@@ -5606,3 +5667,13 @@ html[data-theme="dark"] .search-result-speech .search-result-icon { background: 
     --gap-ink: #9a3412;
   }
 }
+
+/* records.html#network-misuse: agencies with misuse cases in the network audit */
+.network-misuse-wrap { max-height: 34rem; overflow: auto; margin-top: 1rem; }
+.network-misuse-table th[scope="row"] { font-weight: 600; white-space: nowrap; }
+.network-misuse-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.network-misuse-table thead th { position: sticky; top: 0; z-index: 1; background: var(--panel, #f4f4f4); }
+.network-misuse-cases { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
+.network-misuse-id { color: var(--muted, #666); font-size: 0.8em; white-space: nowrap; }
+.network-misuse-flag { display: inline-block; margin-left: 0.35rem; padding: 0 0.35rem; border: 1px solid var(--line, #ccc); border-radius: 4px; font-size: 0.75em; font-weight: 400; color: var(--muted, #666); }
+@media (max-width: 640px) { .network-misuse-table th[scope="row"] { white-space: normal; } }

@@ -1,0 +1,53 @@
+State,Agencies,Times Searched
+Georgia,365,3549244
+Texas,497,3289026
+Florida,229,2104021
+Illinois,469,1741323
+Ohio,418,1430751
+Tennessee,189,1351375
+Indiana,279,1339501
+North Carolina,224,918207
+Michigan,184,864092
+Missouri,212,850426
+Kentucky,122,716160
+South Carolina,120,668179
+Alabama,182,605892
+Virginia,141,524560
+Wisconsin,241,374144
+Mississippi,78,317052
+California,165,309711
+Louisiana,79,279960
+Colorado,103,258346
+Oklahoma,80,254791
+Kansas,130,242692
+Arkansas,85,209595
+Arizona,71,155226
+New York,139,117412
+Pennsylvania,98,103271
+Massachusetts,118,94493
+Iowa,63,77230
+Washington,87,60878
+Nebraska,41,47172
+District of Columbia,1,44447
+Rhode Island,28,40237
+Connecticut,59,38822
+Nevada,17,38224
+Delaware,17,35473
+New Jersey,85,35192
+New Mexico,33,33630
+Utah,42,19193
+Oregon,27,13997
+Minnesota,50,12382
+West Virginia,14,9266
+New Hampshire,8,8207
+Idaho,16,7539
+South Dakota,13,6851
+Maryland,12,5487
+North Dakota,4,2813
+Maine,11,2593
+Wyoming,3,2180
+Vermont,1,114
+Alaska,0,0
+Hawaii,0,0
+Montana,0,0
+"No state in agency name (federal, multi-state, or unclear)",54,348067

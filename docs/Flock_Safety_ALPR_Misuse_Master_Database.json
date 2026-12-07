@@ -1,9 +1,9 @@
 {
   "title": "Flock Safety & ALPR Misuse catalog",
-  "compiled": "2026-12-03",
+  "compiled": "2026-12-07",
   "scope_note": "Index of catalogued incidents for the on-site lookup table and tallies. Full writeups live on national.html. Not a complete national census.",
   "meta": {
-    "generated_on": "2026-12-03"
+    "generated_on": "2026-12-07"
   },
   "verified_incidents": [
     {
@@ -618,7 +618,7 @@
       "Year": 2026,
       "State": "SC",
       "Agency_Jurisdiction": "Colleton County Sheriff's Office",
-      "Subject_Officer_Involved": "Unnamed lieutenant (terminated)",
+      "Subject_Officer_Involved": "former lieutenant",
       "System_Vendor": "Flock Safety",
       "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
       "Documented_Search_Count_Frequency": "More than 2,700 alleged unauthorized searches involving 14 people over about one year",
@@ -626,10 +626,12 @@
       "Verification_Status": "Verified",
       "Incident_Year": 2026,
       "Resolution_Year": 2026,
-      "Year_Note": "Audit Assist activated Aug. 12, 2026; alleged misuse identified Aug. 13; a lieutenant was fired Aug. 20, 2026. Sheriff’s office said individual deputies no longer have direct Flock access.",
-      "Outcome_Bucket": "1 Terminated",
+      "Year_Note": "Audit Assist activated Aug. 12, 2026; alleged misuse identified Aug. 13; a lieutenant was fired Aug. 20, 2026. Sheriff’s office said individual deputies no longer have direct Flock access. WLTX reported SLED arrested the former lieutenant Dec. 4, 2026 and charged him with misconduct in office over alleged unauthorized Flock use from September 2025 to July 2026. Lieutenant not named on this site. A charge is not a finding of guilt.",
+      "Outcome_Bucket": "1 Terminated and Criminally Charged",
       "Personal_Lookup_Count": 2700,
-      "Personnel_Terminated": 1
+      "Personnel_Terminated": 1,
+      "Personnel_Charged": 1,
+      "Secondary_Source_URL": "https://www.wltx.com/article/news/crime/former-colleton-county-lieutenant-charged-audit-2700-unauthorized-flock-searches/101-c2982e11-de25-4f0d-94bb-2a42d3a395cf"
     },
     {
       "Case_ID": "FLK-2026-056",
@@ -2410,6 +2412,57 @@
       "Resolution_Year": 2026,
       "Year_Note": "WHIO reported Sept. 26, 2026 that Columbus police relieved a second officer of duty pending an investigation into possible Flock misuse, after a first officer was relieved earlier in September. The Columbus Dispatch reported the investigation was still open when the city let its Flock contract lapse (CAN-2026-187). No charges reported. Officers not named on this site.",
       "Outcome_Bucket": "2 Suspended (relieved of duty)"
+    },
+    {
+      "Case_ID": "FLK-2026-161",
+      "Year": 2026,
+      "State": "IL",
+      "Agency_Jurisdiction": "Anna Police Department",
+      "Subject_Officer_Involved": "officer",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Romantic Stalking / Unauthorized Personal Lookup",
+      "Documented_Search_Count_Frequency": "Not published by ISP",
+      "Source_URL": "https://illinois-state-police.prezly.com/illinois-state-police-investigation-results-in-charges-against-officer-for-misuse-of-flock",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2026,
+      "Resolution_Year": 2026,
+      "Year_Note": "Illinois State Police reported Dec. 4, 2026 that an Anna Police officer was arrested Dec. 3, 2026 and charged with official misconduct, stalking, and computer tampering after the Union County Sheriff's Department asked ISP on Dec. 2 to investigate misuse of its Flock system found in an internal audit. Officer not named on this site. A charge is not a finding of guilt.",
+      "Outcome_Bucket": "1 Criminally Charged",
+      "Personnel_Charged": 1
+    },
+    {
+      "Case_ID": "FLK-2026-162",
+      "Year": 2026,
+      "State": "MA",
+      "Agency_Jurisdiction": "Taunton Police Department",
+      "Subject_Officer_Involved": "officer",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
+      "Documented_Search_Count_Frequency": "Nearly 300 searches (per Sun Chronicle)",
+      "Source_URL": "https://www.thesunchronicle.com/news/local_news/taunto-fires-officer-over-alleged-license-plate-reader-misuse/article_8c5db8f8-ac68-4b2a-a4f2-3d61f46a0978.html",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2026,
+      "Resolution_Year": 2026,
+      "Year_Note": "The Sun Chronicle reported Dec. 7, 2026 that Taunton City Council fired a Taunton police officer accused of using Flock and a state criminal-justice database for searches unrelated to police work. The Massachusetts POST Commission suspended the officer's certification Nov. 19, 2026. No charges reported. Officer not named on this site.",
+      "Outcome_Bucket": "1 Terminated",
+      "Personnel_Terminated": 1
+    },
+    {
+      "Case_ID": "FLK-2026-163",
+      "Year": 2026,
+      "State": "SC",
+      "Agency_Jurisdiction": "Colleton County Sheriff's Office",
+      "Subject_Officer_Involved": "lieutenant",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
+      "Documented_Search_Count_Frequency": "62 searches (per sheriff's office)",
+      "Source_URL": "https://www.foxcarolina.com/2026/08/31/another-colleton-county-lieutenant-fired-over-flock-camera-misuse/",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2026,
+      "Resolution_Year": 2026,
+      "Year_Note": "FOX Carolina reported Aug. 31, 2026 that the Colleton County Sheriff's Office fired a second lieutenant after it said he ran 62 unauthorized Flock searches, and asked SLED to investigate. No charges reported. Separate from FLK-2026-054. Lieutenant not named on this site.",
+      "Outcome_Bucket": "1 Terminated",
+      "Personnel_Terminated": 1
     }
   ]
 }

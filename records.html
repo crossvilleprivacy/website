@@ -30,7 +30,7 @@
   <meta name="twitter:title" content="Records &amp; TPRA templates · CrossvillePrivacy.org" />
   <meta name="twitter:description" content="Public records, Crossville PD Flock search log, the signed Flock services agreement, Quote Q-00234, and copy/paste Tennessee Public Records Act templates." />
   <meta name="twitter:image" content="https://crossvilleprivacy.org/assets/hero-main-street.jpg" />
-  <link rel="stylesheet" href="styles.css?v=20261005-election-banner" />
+  <link rel="stylesheet" href="styles.css?v=20261207-map-uncrop" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -89,7 +89,7 @@
           <div class="hero-copy">
             <div class="hero-kicker">Archive · Documents &amp; requests</div>
             <h1>Crossville<span>Privacy</span></h1>
-            <p class="lede">Primary files on this site, including Crossville’s signed Flock services agreement, a searchable Crossville PD Flock lookup log, and copy/paste TPRA templates for contract, policy, and audit requests.</p>
+            <p class="lede">Primary files on this site, including Crossville’s signed Flock services agreement, a searchable Crossville PD Flock lookup log, a list of every outside agency that searched Crossville’s cameras, and copy/paste TPRA templates for contract, policy, and audit requests.</p>
             <div class="cta-row">
               <a class="btn btn-primary" href="#signed-contract">Signed contract</a>
               <a class="btn btn-ghost" href="#foia">TPRA templates</a>
@@ -99,6 +99,7 @@
               <a href="#toc">On this page</a>
               <a href="#signed-contract">Signed contract</a>
               <a href="#search-log">Search log</a>
+              <a href="#network-sharing">Network sharing</a>
               <a href="#records">Documents</a>
               <a href="#foia">TPRA templates</a>
               <a href="council.html">City Council</a>
@@ -120,6 +121,7 @@
           <ol class="toc-list">
             <li><a href="#signed-contract">Signed Flock contract</a></li>
             <li><a href="#search-log">Flock search log</a></li>
+            <li><a href="#network-sharing">Network sharing</a></li>
             <li><a href="#records">Public records &amp; source files</a></li>
             <li><a href="#foia">TPRA templates</a></li>
             <li><a href="council.html">City Council</a> · <a href="sources.html">Full bibliography</a> · <a href="index.html#action">Email leaders</a></li>
@@ -261,6 +263,683 @@
       </div>
     </section>
 
+<section aria-labelledby="network-sharing">
+      <div class="wrap">
+        <span class="section-label">TPRA network audit</span>
+        <h2 id="network-sharing">Who searches Crossville’s Flock cameras</h2>
+        <p>Crossville PD does not keep its Flock cameras to itself. Its network settings, produced under the Tennessee Public Records Act, show the network set to <strong>nationwide</strong> discoverability. On October 29, 2026, Crossville was sharing its cameras with <strong>1,984 agencies</strong>.</p>
+        <p>Crossville’s Flock network audit lists every search that reached Crossville’s cameras. From April 2023 through October 29, 2026, <strong>5,704 agencies</strong> ran <strong>23,559,444 searches</strong> that included them. Houston, Texas PD ran 1,795,932 of those searches by itself. That is more than every Tennessee agency put together (1,351,375). More than nine in ten searches came from agencies outside Tennessee. Federal agencies show up too, among them the FBI (123,610 searches), the U.S. Postal Inspection Service (84,577), ATF offices in Nashville and Louisville (22,080), and U.S. Border Patrol (3,760).</p>
+        <p>Most of these searches swept thousands of agencies’ networks at once, and Crossville’s cameras were one of them. A search in this list means Crossville’s cameras were included. It does not mean the agency was after a Crossville driver or that it got a match. It does mean Crossville’s cameras were open to agencies from 47 states and Washington, D.C.</p> 
+        <p><strong>Among those searchers:</strong> <a href="#network-misuse">115 agencies with an employee fired, charged, or investigated over plate-reader use</a>.</p>
+        <figure class="media-break media-break--map" data-network-map data-csv-url="docs/Crossville_Network_Searches_by_State.csv">
+          <img src="assets/network-search-heatmap.svg" alt="U.S. map shaded by how many searches each state’s agencies ran on Crossville’s Flock cameras. Georgia, Texas, Florida, and Illinois are darkest, each with more than 1.5 million searches. Montana, Alaska, and Hawaii had none." width="959" height="801" loading="lazy" />
+          <figcaption>Searches that included Crossville’s cameras, by the searching agency’s state, April 2023 through Oct. 29, 2026. Georgia agencies ran the most (3,549,244). Agencies in 47 states and Washington, D.C. searched. <a href="assets/network-search-heatmap.png" download>Download the map (PNG)</a> · <a href="docs/Crossville_Network_Searches_by_State.csv" download>state totals (CSV)</a></figcaption>
+        </figure>
+        <p>The table below has one row per agency, with each agency’s search count. Plates, search reasons, case numbers, officer names, and the time of each search are left out.</p>
+        <p>
+          <a class="btn btn-primary" href="docs/Crossville_Network_Searches_by_Agency.csv" download="Crossville_Network_Searches_by_Agency.csv">Download the agency CSV</a>
+        </p>
+        <div
+          class="audit-log-widget"
+          data-network-lookup
+          data-csv-url="docs/Crossville_Network_Searches_by_Agency.csv"
+        >
+          <div class="audit-log-controls search-log-controls">
+            <label class="speech-field">
+              <span>Search</span>
+              <input
+                type="search"
+                data-network-search
+                placeholder="Agency, city, or state code (TN, GA, Federal)"
+                autocomplete="off"
+                spellcheck="false"
+              />
+            </label>
+            <div class="speech-field">
+              <span>Sort</span>
+              <select data-network-sort aria-label="Sort">
+                <option value="count-desc" selected>Most searches</option>
+                <option value="count-asc">Fewest searches</option>
+                <option value="name-asc">Agency (A → Z)</option>
+              </select>
+            </div>
+            <div class="speech-field">
+              <span>Rows</span>
+              <select data-network-page-size aria-label="Rows">
+                <option value="15" selected>15</option>
+                <option value="25">25</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-ghost" data-network-clear>Clear</button>
+          </div>
+          <p class="audit-log-status" data-network-status aria-live="polite">Loading agencies…</p>
+          <div class="audit-log-table-wrap">
+            <table class="data-table audit-log-table">
+              <caption class="visually-hidden">Agencies whose Flock searches included Crossville PD’s cameras</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Rank</th>
+                  <th scope="col">Agency</th>
+                  <th scope="col">Searches</th>
+                  <th scope="col">Share of all searches</th>
+                </tr>
+              </thead>
+              <tbody data-network-body>
+                <tr>
+                  <td colspan="4">Loading agencies…</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="audit-log-pager">
+            <button type="button" class="btn btn-ghost" data-network-prev>Previous</button>
+            <button type="button" class="btn btn-ghost" data-network-next>Next</button>
+          </div>
+        </div>
+        <p class="note" style="margin-top:1rem;">Source: Crossville PD Flock network audit and network settings, produced under TPRA (Oct. 29, 2026). Agency names are as Flock lists them. States come from the state named in each agency’s name, and 348,067 searches by federal, multi-state, or unclear agencies are not on the map. This is not legal advice.</p>
+        <noscript>
+          <p>Turn on JavaScript to search this table, or download the agency CSV above. Houston, Texas PD ran the most searches (1,795,932).</p>
+        </noscript>
+        <!-- network-misuse:start -->
+        <h3 id="network-misuse">Agencies with misuse cases that searched Crossville’s cameras</h3>
+        <p><strong>115 agencies</strong> with a documented plate-reader misuse case (an employee fired, charged, resigned, suspended, disciplined, or under investigation) also ran searches that included Crossville’s cameras: <strong>2,918,287 searches</strong>, about 12.4% of the total. Their 122 cases span Washington, D.C., and 22 states. The most searches came from Gwinnett County GA PD (428,187), Louisville Metro KY PD (214,735), and Coweta County GA SO (134,534). In Tennessee, that includes Shelby County TN SO (97,255 searches) and Oak Ridge TN PD (31,833 searches).</p>
+        <p>The search counts cover every user at each agency, not the employee in the case. Nothing in the audit shows that any of those cases involved Crossville’s cameras. It does show that agencies with an employee fired, charged, or investigated over plate-reader use kept the same access to Crossville’s cameras as every other agency on the network.</p>
+        <div class="audit-log-table-wrap network-misuse-wrap">
+          <table class="data-table network-misuse-table">
+            <caption class="visually-hidden">Agencies with documented plate-reader misuse cases and their searches that included Crossville’s Flock cameras</caption>
+            <thead>
+              <tr>
+                <th scope="col">Agency (Flock name)</th>
+                <th scope="col" class="num">Searches that included Crossville</th>
+                <th scope="col">Misuse case, as reported</th>
+              </tr>
+            </thead>
+            <tbody>
+                <tr>
+                  <th scope="row">Gwinnett County GA PD</th>
+                  <td class="num">428,187</td>
+                  <td><ul class="network-misuse-cases"><li>3 fired and charged (2026) · <a href="https://www.fox5atlanta.com/news/inside-gwinnett-county-police-audit-exposed-license-plate-data-abuse" target="_blank" rel="noopener">fox5atlanta.com</a> <a class="source-archive" href="https://web.archive.org/web/20260906124858/https://www.fox5atlanta.com/news/inside-gwinnett-county-police-audit-exposed-license-plate-data-abuse" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-06T12:48:58Z">archived Sept. 6, 2026</time></a> · <a href="national.html#gwinnett-flock">writeup</a> <span class="network-misuse-id">FLK-2026-065</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Louisville Metro KY PD</th>
+                  <td class="num">214,735</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2025) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-089</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Coweta County GA SO</th>
+                  <td class="num">134,534</td>
+                  <td><ul class="network-misuse-cases"><li>3 resigned (2026) · <a href="https://www.atlantanewsfirst.com/2026/08/04/3-coweta-county-sheriffs-office-employees-resign-after-flock-audit/" target="_blank" rel="noopener">atlantanewsfirst.com</a> <a class="source-archive" href="https://web.archive.org/web/20260806014553/https://www.atlantanewsfirst.com/2026/08/04/3-coweta-county-sheriffs-office-employees-resign-after-flock-audit/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-06T01:45:53Z">archived Aug. 6, 2026</time></a> · <a href="national.html#coweta-flock">writeup</a> <span class="network-misuse-id">FLK-2026-030</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Richmond County GA SO</th>
+                  <td class="num">119,940</td>
+                  <td><ul class="network-misuse-cases"><li>7 fired and charged (2026) · <a href="https://theaugustapress.com/richmond-county-flock-scandal-grows-with-three-high-profile-arrests/" target="_blank" rel="noopener">theaugustapress.com</a> <a class="source-archive" href="https://web.archive.org/web/20260812035911/https://theaugustapress.com/richmond-county-flock-scandal-grows-with-three-high-profile-arrests/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-12T03:59:11Z">archived Aug. 12, 2026</time></a> · <a href="national.html#richmond-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-082</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Cherokee County GA SO</th>
+                  <td class="num">117,564</td>
+                  <td><ul class="network-misuse-cases"><li>4 fired and charged (2026) · <a href="https://www.cbsnews.com/atlanta/news/cherokee-county-deputy-fired-arrested-for-allegedly-misusing-flock-cameras-sheriff-says/" target="_blank" rel="noopener">cbsnews.com</a> <a class="source-archive" href="https://web.archive.org/web/20260821154847/https://www.cbsnews.com/atlanta/news/cherokee-county-deputy-fired-arrested-for-allegedly-misusing-flock-cameras-sheriff-says/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-21T15:48:47Z">archived Aug. 21, 2026</time></a> · <a href="national.html#cherokee-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-076</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Indianapolis Metro PD IN</th>
+                  <td class="num">110,152</td>
+                  <td><ul class="network-misuse-cases"><li>5 charged (1 resigned) (2026) · <a href="https://abcnews.com/US/5-indianapolis-police-officers-charged-misusing-license-plate/story?id=136696856" target="_blank" rel="noopener">abcnews.com</a> <a class="source-archive" href="https://web.archive.org/web/20260924154402/https://abcnews.com/US/5-indianapolis-police-officers-charged-misusing-license-plate/story?id=136696856" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-24T15:44:02Z">archived Sept. 24, 2026</time></a> · <a href="national.html#hancock-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-110</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Shelby County TN SO</th>
+                  <td class="num">97,255</td>
+                  <td><ul class="network-misuse-cases"><li>1 relieved of duty (2024) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="tennessee.html#shelby-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-091</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Greenville County SC SO</th>
+                  <td class="num">93,759</td>
+                  <td><ul class="network-misuse-cases"><li>2 fired (1 deputy, 1 civilian employee) (2026) · <a href="https://www.postandcourier.com/greenville/news/greenville-county-sheriff-flock-cameras-misused/article_be22023b-01f0-4d84-9c1b-e9eda39fbfb2.html" target="_blank" rel="noopener">postandcourier.com</a> <a class="source-archive" href="https://web.archive.org/web/20260826095619/https://www.postandcourier.com/greenville/news/greenville-county-sheriff-flock-cameras-misused/article_be22023b-01f0-4d84-9c1b-e9eda39fbfb2.html" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-26T09:56:19Z">archived Aug. 26, 2026</time></a> · <a href="national.html#upstate-sc-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-107</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Sandy Springs GA PD</th>
+                  <td class="num">69,467</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2025) · <a href="https://www.appenmedia.com/news/sandy-springs-officer-resigns-amid-flock-misuse-investigation/article_b2aa4213-4acc-4098-9f94-2ec986165bac.html" target="_blank" rel="noopener">appenmedia.com</a> <a class="source-archive" href="https://web.archive.org/web/20260825122335/https://www.appenmedia.com/news/sandy-springs-officer-resigns-amid-flock-misuse-investigation/article_b2aa4213-4acc-4098-9f94-2ec986165bac.html" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-25T12:23:35Z">archived Aug. 25, 2026</time></a> · <a href="national.html#georgia-gbi-aug">writeup</a> <span class="network-misuse-id">FLK-2026-106</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Richland County SC SO</th>
+                  <td class="num">66,293</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.southcarolinapublicradio.org/sc-news/2026-07-30/flock-camera-controversy-another-law-enforcement-officer-accused-of-misuse" target="_blank" rel="noopener">southcarolinapublicradio.org</a> <a class="source-archive" href="https://web.archive.org/web/20260803093800/https://www.southcarolinapublicradio.org/sc-news/2026-07-30/flock-camera-controversy-another-law-enforcement-officer-accused-of-misuse" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-03T09:38:00Z">archived Aug. 3, 2026</time></a> · <a href="national.html#upstate-sc-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-108</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Winnebago County IL SO</th>
+                  <td class="num">65,263</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://illinois-state-police.prezly.com/illinois-state-police-investigates-two-separate-incidents-of-misuse-of-flock-systems-in-winnebago-county" target="_blank" rel="noopener">illinois-state-police.prezly.com</a> <a class="source-archive" href="https://web.archive.org/web/20261203231146/https://illinois-state-police.prezly.com/illinois-state-police-investigates-two-separate-incidents-of-misuse-of-flock-systems-in-winnebago-county" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-12-03T23:11:46Z">archived Dec. 3, 2026</time></a> · <a href="national.html#rockford-winnebago-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-155</span></li><li>1 charged (2025) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-093</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Pinellas County FL SO</th>
+                  <td class="num">58,418</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned and charged (2026) · <a href="https://www.pinellassheriff.gov/Contents/ContentItems/4x4ahx0dz7baq2r38qatxafkx3" target="_blank" rel="noopener">pinellassheriff.gov</a> <a class="source-archive" href="https://web.archive.org/web/20261001190114/https://www.pinellassheriff.gov/Contents/ContentItems/4x4ahx0dz7baq2r38qatxafkx3" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-01T19:01:14Z">archived Oct. 1, 2026</time></a> · <a href="national.html#pinellas-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-128</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Columbus OH PD</th>
+                  <td class="num">57,964</td>
+                  <td><ul class="network-misuse-cases"><li>2 suspended (relieved of duty) (2026) · <a href="https://www.whio.com/news/local/2nd-police-officer-same-department-under-investigation-alleged-misuse-flock-cameras/TTL2IF5OW5CDXFTK6VNHUB2XZQ/" target="_blank" rel="noopener">whio.com</a> <a class="source-archive" href="https://web.archive.org/web/20261003092242/https://www.whio.com/news/local/2nd-police-officer-same-department-under-investigation-alleged-misuse-flock-cameras/TTL2IF5OW5CDXFTK6VNHUB2XZQ/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-03T09:22:42Z">archived Oct. 3, 2026</time></a> · <a href="national.html#columbus-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-160</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Athens-Clarke County GA PD</th>
+                  <td class="num">53,176</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.atlantanewsfirst.com/2026/08/28/athens-police-employee-fired-facing-criminal-investigation-allegedly-misusing-flock-cameras/" target="_blank" rel="noopener">atlantanewsfirst.com</a> <a class="source-archive" href="https://web.archive.org/web/20260830034424/https://www.atlantanewsfirst.com/2026/08/28/athens-police-employee-fired-facing-criminal-investigation-allegedly-misusing-flock-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-30T03:44:24Z">archived Aug. 30, 2026</time></a> · <a href="national.html#athens-clarke-officer-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-069</span></li><li>1 fired (2026) · <a href="https://www.fox5atlanta.com/news/athens-police-officer-fired-allegedly-using-flock-system-track-ex" target="_blank" rel="noopener">fox5atlanta.com</a> <a class="source-archive" href="https://web.archive.org/web/20261009143135/https://www.fox5atlanta.com/news/athens-police-officer-fired-allegedly-using-flock-system-track-ex" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-09T14:31:35Z">archived Oct. 9, 2026</time></a> · <a href="national.html#athens-clarke-officer-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-129</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Riverside County CA SO</th>
+                  <td class="num">50,143</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired, charged, and sentenced (2025) · <a href="https://ij.org/police-have-reportedly-used-license-plate-readers-to-stalk/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260816171621/https://ij.org/police-have-reportedly-used-license-plate-readers-to-stalk/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-16T17:16:21Z">archived Aug. 16, 2026</time></a> <span class="network-misuse-id">FLK-2024-029</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Georgia Dept. of Corrections Intelligence Unit (GA)</th>
+                  <td class="num">49,440</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-09-01/gbi-arrests-gdc-special-agent-charge-misuse-license-plate-reader-system" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260902203045/https://gbi.georgia.gov/press-releases/2026-09-01/gbi-arrests-gdc-special-agent-charge-misuse-license-plate-reader-system" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-02T20:30:45Z">archived Sept. 2, 2026</time></a> · <a href="national.html#gdc-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-085</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">DeKalb County GA PD</th>
+                  <td class="num">46,030</td>
+                  <td><ul class="network-misuse-cases"><li>8 suspended (no criminal charges filed) (2026) · <a href="https://www.wsbtv.com/news/local/dekalb-county/flock-misuse-8-metro-atlanta-officers-suspended-over-policy-violations/GNWFLJLWSJGM7MGDWBMD3VJJIM/" target="_blank" rel="noopener">wsbtv.com</a> <a class="source-archive" href="https://web.archive.org/web/20260808134051/https://www.wsbtv.com/news/local/dekalb-county/flock-misuse-8-metro-atlanta-officers-suspended-over-policy-violations/GNWFLJLWSJGM7MGDWBMD3VJJIM/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-08T13:40:51Z">archived Aug. 8, 2026</time></a> · <a href="national.html#dekalb-pd-suspend">writeup</a> <span class="network-misuse-id">FLK-2026-036</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">West Chester OH PD</th>
+                  <td class="num">44,931</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired, charged, and sentenced (2024) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-099</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Metropolitan Washington DC PD</th>
+                  <td class="num">44,447</td>
+                  <td><ul class="network-misuse-cases"><li>2 under investigation (2026) · <a href="https://wtop.com/dc/2026/09/dc-police-investigate-2-cases-of-potential-misuse-of-flock-cameras-letter-says/" target="_blank" rel="noopener">wtop.com</a> <a class="source-archive" href="https://web.archive.org/web/20260921004503/https://wtop.com/dc/2026/09/dc-police-investigate-2-cases-of-potential-misuse-of-flock-cameras-letter-says/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-21T00:45:03Z">archived Sept. 21, 2026</time></a> · <a href="national.html#dc-mpd-flock">writeup</a> <span class="network-misuse-id">FLK-2026-124</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Peachtree City GA PD</th>
+                  <td class="num">41,324</td>
+                  <td><ul class="network-misuse-cases"><li>2 fired or resigned (2026) · <a href="https://thecitizen.com/2026/09/10/two-peachtree-city-officers-gone-after-flock-misuse-reform-is-needed/" target="_blank" rel="noopener">thecitizen.com</a> <a class="source-archive" href="https://web.archive.org/web/20260911114531/https://thecitizen.com/2026/09/10/two-peachtree-city-officers-gone-after-flock-misuse-reform-is-needed/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-11T11:45:31Z">archived Sept. 11, 2026</time></a> · <a href="national.html#peachtree-city-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-115</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Joliet IL PD</th>
+                  <td class="num">41,272</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://chicago.suntimes.com/crime/2026/10/07/former-joliet-police-officer-charged-over-alleged-flock-camera-misuse" target="_blank" rel="noopener">chicago.suntimes.com</a> <a class="source-archive" href="https://web.archive.org/web/20261009144237/https://chicago.suntimes.com/crime/2026/10/07/former-joliet-police-officer-charged-over-alleged-flock-camera-misuse" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-09T14:42:37Z">archived Oct. 9, 2026</time></a> · <a href="national.html#joliet-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-132</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Jefferson Parish LA SO</th>
+                  <td class="num">38,674</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.theadvocate.com/baton_rouge/news/crime_police/jpso-deputy-flock-camera-abuse/article_a41e70f5-fb70-57df-b609-de401722c5a6.html" target="_blank" rel="noopener">theadvocate.com</a> <a class="source-archive" href="https://web.archive.org/web/20260819231208/https://www.theadvocate.com/auth0-redirect?returnUrl=https%3A%2F%2Fwww.theadvocate.com%2Fbaton_rouge%2Fnews%2Fcrime_police%2Fjpso-deputy-flock-camera-abuse%2Farticle_a41e70f5-fb70-57df-b609-de401722c5a6.html&amp;error=login_required&amp;error_description=Login%20required&amp;state=bnpiOTVHQkxoZGhsLkdLOERuUmJSZjdVZmZ0SE9adE5qMVAud1o3U2RwdQ%3D%3D" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-19T23:12:08Z">archived Aug. 19, 2026</time></a> · <a href="national.html#jpso-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-049</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Brevard County FL SO</th>
+                  <td class="num">37,643</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.clickorlando.com/news/investigators/2026/08/20/brevard-deputy-of-the-year-quits-after-egregious-misconduct-exposed/" target="_blank" rel="noopener">clickorlando.com</a> <a class="source-archive" href="https://web.archive.org/web/20261005012840/https://www.clickorlando.com/news/investigators/2026/08/20/brevard-deputy-of-the-year-quits-after-egregious-misconduct-exposed/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-05T01:28:40Z">archived Oct. 5, 2026</time></a> · <a href="national.html#brevard-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-135</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">York County SC SO</th>
+                  <td class="num">36,269</td>
+                  <td><ul class="network-misuse-cases"><li>disciplined (2024) · <a href="https://ij.org/dozens-of-innocent-motorists-have-been-pulled-over-detained-at-gunpoint-or-jailed-due-to-ai-license-plate-camera-errors/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815101927/https://ij.org/dozens-of-innocent-motorists-have-been-pulled-over-detained-at-gunpoint-or-jailed-due-to-ai-license-plate-camera-errors/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T10:19:27Z">archived Aug. 15, 2026</time></a> <span class="network-misuse-id">FLK-2024-032</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Savannah PD - GA</th>
+                  <td class="num">34,481</td>
+                  <td><ul class="network-misuse-cases"><li>6 fired (4 officers, 2 civilian employees) (2026) · <a href="https://savannahpd.org/savannah-police-department-terminates-six-employees-following-investigation-into-misuse-of-flock-safety-system/" target="_blank" rel="noopener">savannahpd.org</a> <a class="source-archive" href="https://web.archive.org/web/20260810203250/https://savannahpd.org/savannah-police-department-terminates-six-employees-following-investigation-into-misuse-of-flock-safety-system/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-10T20:32:50Z">archived Aug. 10, 2026</time></a> · <a href="national.html#savannah-flock-leave">writeup</a> <span class="network-misuse-id">FLK-2026-026</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Covington GA PD</th>
+                  <td class="num">32,533</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-08-27/gbi-arrests-former-covington-police-department-officer-misuse-license" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260831203148/https://gbi.georgia.gov/press-releases/2026-08-27/gbi-arrests-former-covington-police-department-officer-misuse-license" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-31T20:31:48Z">archived Aug. 31, 2026</time></a> · <a href="national.html#covington-ga-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-123</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Oak Ridge TN PD</th>
+                  <td class="num">31,833</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired, charged, and sentenced (2026) · <a href="https://www.wbir.com/article/news/crime/da-former-oak-ridge-officer-pleads-guilty-23-counts-of-misconduct/51-c7b250d6-0843-4407-a0e2-2ecc68c2809a" target="_blank" rel="noopener">wbir.com</a> <a class="source-archive" href="https://web.archive.org/web/20261207204645/https://www.wbir.com/article/news/crime/da-former-oak-ridge-officer-pleads-guilty-23-counts-of-misconduct/51-c7b250d6-0843-4407-a0e2-2ecc68c2809a" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-12-07T20:46:45Z">archived Dec. 7, 2026</time></a> · <a href="tennessee.html#oak-ridge-misuse">writeup</a> <span class="network-misuse-id">FLK-2025-027</span></li><li>1 suspended (2024) · <a href="https://www.wate.com/news/top-stories/oak-ridge-officer-alpr-misuse/" target="_blank" rel="noopener">wate.com</a> <a class="source-archive" href="https://web.archive.org/web/20261028041908/https://www.wate.com/news/top-stories/oak-ridge-officer-alpr-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-28T04:19:08Z">archived Oct. 28, 2026</time></a> · <a href="tennessee.html#oak-ridge-alpr-suspension">writeup</a> <span class="network-misuse-id">FLK-2026-146</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">St. Charles County MO PD</th>
+                  <td class="num">31,489</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.stlpr.org/news-briefs/2026-08-20/st-charles-county-police-ditch-flock-cameras-employee-abused-system" target="_blank" rel="noopener">stlpr.org</a> <a class="source-archive" href="https://web.archive.org/web/20260822055011/https://www.stlpr.org/news-briefs/2026-08-20/st-charles-county-police-ditch-flock-cameras-employee-abused-system" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-22T05:50:11Z">archived Aug. 22, 2026</time></a> · <a href="national.html#st-charles-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-056</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Chesterton IN PD</th>
+                  <td class="num">29,710</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.audacy.com/wbbm780/news/chesterton-discontinues-the-use-of-flock-technology" target="_blank" rel="noopener">audacy.com</a> <a class="source-archive" href="https://web.archive.org/web/20260915235719/https://www.audacy.com/wbbm780/news/chesterton-discontinues-the-use-of-flock-technology" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-15T23:57:19Z">archived Sept. 15, 2026</time></a> · <a href="national.html#chesterton-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-118</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Norcross GA PD</th>
+                  <td class="num">29,004</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-11-16/gbi-arrests-former-norcross-police-department-officer-misuse-license" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20261116203203/https://gbi.georgia.gov/press-releases/2026-11-16/gbi-arrests-former-norcross-police-department-officer-misuse-license" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-11-16T20:32:03Z">archived Nov. 16, 2026</time></a> · <a href="national.html#norcross-forest-park-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-149</span></li><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-11-17/gbi-arrests-former-norcross-police-department-officer-misuse-license" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20261117225110/https://gbi.georgia.gov/press-releases/2026-11-17/gbi-arrests-former-norcross-police-department-officer-misuse-license" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-11-17T22:51:10Z">archived Nov. 17, 2026</time></a> · <a href="national.html#norcross-forest-park-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-150</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Charlotte Mecklenburg NC PD</th>
+                  <td class="num">28,719</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.charlotteobserver.com/news/local/crime/article316774997.html" target="_blank" rel="noopener">charlotteobserver.com</a> <a class="source-archive" href="https://archive.today/20260806132759/https://www.charlotteobserver.com/news/local/crime/article316774997.html" target="_blank" rel="noopener" title="archive.today snapshot"><time datetime="2026-08-06T13:27:59Z">archived Aug. 6, 2026</time></a> · <a href="national.html#charlotte-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-073</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Hall County GA SO</th>
+                  <td class="num">25,676</td>
+                  <td><ul class="network-misuse-cases"><li>6 fired or resigned (1 investigator charged) (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-09-30/gbi-arrests-former-hall-county-sheriffs-office-investigator-misuse" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20261001190127/https://gbi.georgia.gov/press-releases/2026-09-30/gbi-arrests-former-hall-county-sheriffs-office-investigator-misuse" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-01T19:01:27Z">archived Oct. 1, 2026</time></a> · <a href="national.html#hall-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-062</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Fort Bend County TX SO</th>
+                  <td class="num">23,047</td>
+                  <td><ul class="network-misuse-cases"><li>1 disciplined (suspended) (2026) · <a href="https://abc13.com/post/fort-bend-county-sheriffs-office-lieutenant-admits-improper-use-flock-cameras-docs/19528986/" target="_blank" rel="noopener">abc13.com</a> <a class="source-archive" href="https://web.archive.org/web/20260815081750/https://abc13.com/post/fort-bend-county-sheriffs-office-lieutenant-admits-improper-use-flock-cameras-docs/19528986/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T08:17:50Z">archived Aug. 15, 2026</time></a> · <a href="national.html#fort-bend-flock">writeup</a> <span class="network-misuse-id">FLK-2026-025</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Amarillo TX PD</th>
+                  <td class="num">22,501</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.newschannel10.com/2026/09/02/court-records-former-amarillo-police-officer-facing-78-charges/" target="_blank" rel="noopener">newschannel10.com</a> <a class="source-archive" href="https://web.archive.org/web/20260909081445/https://www.newschannel10.com/2026/09/02/court-records-former-amarillo-police-officer-facing-78-charges/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-09T08:14:45Z">archived Sept. 9, 2026</time></a> · <a href="national.html#amarillo-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-114</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Brunswick County NC SO</th>
+                  <td class="num">22,257</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned and charged (2026) · <a href="https://www.wect.com/2026/10/09/wect-investigates-after-arrest-county-commissioner-raises-questions-about-flock-policy-flagged-records/" target="_blank" rel="noopener">wect.com</a> <a class="source-archive" href="https://web.archive.org/web/20261009144428/https://www.wect.com/2026/10/09/wect-investigates-after-arrest-county-commissioner-raises-questions-about-flock-policy-flagged-records/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-09T14:44:28Z">archived Oct. 9, 2026</time></a> · <a href="national.html#brunswick-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-071</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">West Chicago IL PD</th>
+                  <td class="num">20,704</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.shawlocal.com/my-suburban-life/2026/10/06/former-itasca-west-chicago-cops-accused-of-misusing-flock-license-plate-cameras/" target="_blank" rel="noopener">shawlocal.com</a> <a class="source-archive" href="https://web.archive.org/web/20261009144027/https://www.shawlocal.com/my-suburban-life/2026/10/06/former-itasca-west-chicago-cops-accused-of-misusing-flock-license-plate-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-09T14:40:27Z">archived Oct. 9, 2026</time></a> · <a href="national.html#itasca-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-131</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Bibb County SO GA</th>
+                  <td class="num">19,842</td>
+                  <td><ul class="network-misuse-cases"><li>3 resigned and charged (2026) · <a href="https://www.cbsnews.com/atlanta/news/3-georgia-deputies-arrested-after-allegedly-using-flock-cameras-to-stalk-people-they-knew/" target="_blank" rel="noopener">cbsnews.com</a> <a class="source-archive" href="https://web.archive.org/web/20260814141109/https://www.cbsnews.com/atlanta/news/3-georgia-deputies-arrested-after-allegedly-using-flock-cameras-to-stalk-people-they-knew/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-14T14:11:09Z">archived Aug. 14, 2026</time></a> · <a href="national.html#bibb-flock">writeup</a> <span class="network-misuse-id">FLK-2026-086</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Oakland County MI SO</th>
+                  <td class="num">19,721</td>
+                  <td><ul class="network-misuse-cases"><li>1 under investigation (2026) · <a href="https://www.mlive.com/news/detroit/2026/10/oakland-county-sheriffs-officials-investigate-possible-misuse-of-flock-data.html" target="_blank" rel="noopener">mlive.com</a> <a class="source-archive" href="https://web.archive.org/web/20261007071029/https://www.mlive.com/news/detroit/2026/10/oakland-county-sheriffs-officials-investigate-possible-misuse-of-flock-data.html" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-07T07:10:29Z">archived Oct. 7, 2026</time></a> · <a href="national.html#oakland-county-ice-probe">writeup</a> <span class="network-misuse-id">FLK-2026-137</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Colquitt County GA SO</th>
+                  <td class="num">19,128</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-09-14/gbi-arrests-former-colquitt-county-deputy-misuse-license-plate-reader" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260918203042/https://gbi.georgia.gov/press-releases/2026-09-14/gbi-arrests-former-colquitt-county-deputy-misuse-license-plate-reader" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-18T20:30:42Z">archived Sept. 18, 2026</time></a> · <a href="national.html#colquitt-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-120</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Fayetteville GA PD</th>
+                  <td class="num">18,507</td>
+                  <td><ul class="network-misuse-cases"><li>3 fired (no criminal charges filed) (2026) · <a href="https://www.atlantanewsfirst.com/2026/07/17/3-fayetteville-police-officers-fired-accused-misusing-flock-camera-system/" target="_blank" rel="noopener">atlantanewsfirst.com</a> <a class="source-archive" href="https://web.archive.org/web/20260727105147/https://www.atlantanewsfirst.com/2026/07/17/3-fayetteville-police-officers-fired-accused-misusing-flock-camera-system/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-07-27T10:51:47Z">archived July 27, 2026</time></a> <span class="network-misuse-id">FLK-2026-021</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Indian River County FL SO</th>
+                  <td class="num">17,961</td>
+                  <td><ul class="network-misuse-cases"><li>2 fired or resigned and charged (2026) · <a href="http://veronews.com/2026/11/02/two-irc-deputies-arrested-after-flock-misuse/" target="_blank" rel="noopener">veronews.com</a> <a class="source-archive" href="https://web.archive.org/web/20261104135148/http://veronews.com/2026/11/02/two-irc-deputies-arrested-after-flock-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-11-04T13:51:48Z">archived Nov. 4, 2026</time></a> · <a href="national.html#indian-river-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-147</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Acworth GA PD</th>
+                  <td class="num">17,697</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-09-14/gbi-arrests-former-emerson-police-department-officer-misuse-license-plate" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260915203043/https://gbi.georgia.gov/press-releases/2026-09-14/gbi-arrests-former-emerson-police-department-officer-misuse-license-plate" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-15T20:30:43Z">archived Sept. 15, 2026</time></a> · <a href="national.html#emerson-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-119</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Pasadena TX PD</th>
+                  <td class="num">16,445</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.click2houston.com/news/local/2026/07/10/pasadena-police-sergeant-resigns-while-under-internal-investigation-council-member-cites-alleged-misuse-of-flock-camer/" target="_blank" rel="noopener">click2houston.com</a> <a class="source-archive" href="https://web.archive.org/web/20260811013320/https://www.click2houston.com/news/local/2026/07/10/pasadena-police-sergeant-resigns-while-under-internal-investigation-council-member-cites-alleged-misuse-of-flock-camer/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-11T01:33:20Z">archived Aug. 11, 2026</time></a> · <a href="national.html#pasadena-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-001</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Kenosha County WI SO</th>
+                  <td class="num">16,112</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2025) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-090</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Houston County GA SO</th>
+                  <td class="num">13,554</td>
+                  <td><ul class="network-misuse-cases"><li>1 suspended pending firing (2026) · <a href="https://www.41nbc.com/houston-county-sro-suspended-flock-data-misuse/" target="_blank" rel="noopener">41nbc.com</a> <a class="source-archive" href="https://web.archive.org/web/20260819162831/https://www.41nbc.com/houston-county-sro-suspended-flock-data-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-19T16:28:31Z">archived Aug. 19, 2026</time></a> · <a href="national.html#georgia-gbi-aug">writeup</a> <span class="network-misuse-id">FLK-2026-104</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Clayton County GA SO</th>
+                  <td class="num">12,249</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-09-02/gbi-arrests-clayton-county-sheriffs-office-deputy-misuse-license-plate" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260906010423/https://gbi.georgia.gov/press-releases/2026-09-02/gbi-arrests-clayton-county-sheriffs-office-deputy-misuse-license-plate" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-06T01:04:23Z">archived Sept. 6, 2026</time></a> · <a href="national.html#clayton-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-067</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Milton GA PD</th>
+                  <td class="num">11,853</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.wsbtv.com/news/local/fulton-county/milton-officer-year-fired-over-use-flock-cameras-attorney-says/7TDQGECAQZDAVCXQF3XZ334C2Y/" target="_blank" rel="noopener">wsbtv.com</a> <a class="source-archive" href="https://web.archive.org/web/20261020044452/https://www.wsbtv.com/news/local/fulton-county/milton-officer-year-fired-over-use-flock-cameras-attorney-says/7tdqgecaqzdavcxqf3xz334c2y/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-20T04:44:52Z">archived Oct. 20, 2026</time></a> · <a href="national.html#milton-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-136</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Lufkin TX PD</th>
+                  <td class="num">11,803</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged and sentenced (2026) · <a href="https://www.wnem.com/2026/08/27/officer-accused-using-flock-cameras-search-ex-girlfriends-plate-more-than-10000-times/" target="_blank" rel="noopener">wnem.com</a> <a class="source-archive" href="https://web.archive.org/web/20260829135557/https://www.wnem.com/2026/08/27/officer-accused-using-flock-cameras-search-ex-girlfriends-plate-more-than-10000-times/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-29T13:55:57Z">archived Aug. 29, 2026</time></a> · <a href="national.html#lufkin-cancel">writeup</a> <span class="network-misuse-id">FLK-2026-063</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Albany GA PD</th>
+                  <td class="num">11,709</td>
+                  <td><ul class="network-misuse-cases"><li>5 fired and charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-07-06/gbi-arrests-five-former-albany-police-department-officers-misuse-license" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260810203407/https://gbi.georgia.gov/press-releases/2026-07-06/gbi-arrests-five-former-albany-police-department-officers-misuse-license" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-10T20:34:07Z">archived Aug. 10, 2026</time></a> · <a href="national.html#georgia-flock-wave">writeup</a> <span class="network-misuse-id">FLK-2026-075</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Sharonville OH PD</th>
+                  <td class="num">11,189</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned and charged (2026) · <a href="https://www.wvxu.org/local-news/2026-10-13/sharonville-police-officer-charged-felony-misusing-flock-safety-license-plate-reader" target="_blank" rel="noopener">wvxu.org</a> <a class="source-archive" href="https://web.archive.org/web/20261016194030/https://www.wvxu.org/local-news/2026-10-13/sharonville-police-officer-charged-felony-misusing-flock-safety-license-plate-reader" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-16T19:40:30Z">archived Oct. 16, 2026</time></a> · <a href="national.html#sharonville-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-138</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Harnett County NC SO</th>
+                  <td class="num">10,919</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://jocoreport.com/former-harnett-detective-fired-indicted-following-flock-camera-investigation/" target="_blank" rel="noopener">jocoreport.com</a> <a class="source-archive" href="https://web.archive.org/web/20261104140218/https://jocoreport.com/former-harnett-detective-fired-indicted-following-flock-camera-investigation/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-11-04T14:02:18Z">archived Nov. 4, 2026</time></a> · <a href="national.html#harnett-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-148</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Macon County NC SO <span class="network-misuse-flag">no longer active</span></th>
+                  <td class="num">9,931</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.foxcarolina.com/2026/10/20/sheriff-macon-co-sheriffs-office-employee-terminated-flock-camera-misuse/" target="_blank" rel="noopener">foxcarolina.com</a> <a class="source-archive" href="https://web.archive.org/web/20261021133159/https://www.foxcarolina.com/2026/10/20/sheriff-macon-co-sheriffs-office-employee-terminated-flock-camera-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-21T13:31:59Z">archived Oct. 21, 2026</time></a> · <a href="national.html#macon-county-nc-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-143</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Greer SC PD</th>
+                  <td class="num">9,867</td>
+                  <td><ul class="network-misuse-cases"><li>2 fired (2026) · <a href="https://www.greenvilleonline.com/story/news/crime/2026/07/24/greer-pd-flock-scandal-upstate-police-oversight/90994284007/" target="_blank" rel="noopener">greenvilleonline.com</a> <a class="source-archive" href="https://archive.today/20260724130455/https://www.greenvilleonline.com/story/news/crime/2026/07/24/greer-pd-flock-scandal-upstate-police-oversight/90994284007/" target="_blank" rel="noopener" title="archive.today snapshot"><time datetime="2026-07-24T13:04:55Z">archived July 24, 2026</time></a> · <a href="national.html#greer-flock">writeup</a> <span class="network-misuse-id">FLK-2026-019</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Greene County MO SO</th>
+                  <td class="num">9,395</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.ky3.com/2026/10/19/former-greene-county-lieutenant-charged-with-misusing-flock-cameras/" target="_blank" rel="noopener">ky3.com</a> <a class="source-archive" href="https://web.archive.org/web/20261021132931/https://www.ky3.com/2026/10/19/former-greene-county-lieutenant-charged-with-misusing-flock-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-21T13:29:31Z">archived Oct. 21, 2026</time></a> · <a href="national.html#greene-county-mo-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-140</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Matteson IL PD</th>
+                  <td class="num">9,150</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2024) · <a href="https://ij.org/police-have-reportedly-used-license-plate-readers-to-stalk/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260816171621/https://ij.org/police-have-reportedly-used-license-plate-readers-to-stalk/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-16T17:16:21Z">archived Aug. 16, 2026</time></a> <span class="network-misuse-id">FLK-2024-027</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Emerson GA PD</th>
+                  <td class="num">8,838</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-09-14/gbi-arrests-former-emerson-police-department-officer-misuse-license-plate" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260915203043/https://gbi.georgia.gov/press-releases/2026-09-14/gbi-arrests-former-emerson-police-department-officer-misuse-license-plate" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-15T20:30:43Z">archived Sept. 15, 2026</time></a> · <a href="national.html#emerson-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-119</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Henry County GA PD</th>
+                  <td class="num">8,830</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.ajc.com/news/2026/07/3-more-georgia-police-officers-fired-over-alleged-flock-camera-misuse/" target="_blank" rel="noopener">ajc.com</a> <a class="source-archive" href="https://web.archive.org/web/20260721152650/https://www.ajc.com/news/2026/07/3-more-georgia-police-officers-fired-over-alleged-flock-camera-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-07-21T15:26:50Z">archived July 21, 2026</time></a> · <a href="national.html#georgia-gbi-aug">writeup</a> <span class="network-misuse-id">FLK-2026-103</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Haines City FL PD</th>
+                  <td class="num">8,475</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-098</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Polk County GA PD</th>
+                  <td class="num">8,455</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-08-07/gbi-arrests-former-polk-county-police-officer-misuse-license-plate-reader" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260904124736/https://gbi.georgia.gov/press-releases/2026-08-07/gbi-arrests-former-polk-county-police-officer-misuse-license-plate-reader" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-04T12:47:36Z">archived Sept. 4, 2026</time></a> · <a href="national.html#georgia-gbi-aug">writeup</a> <span class="network-misuse-id">FLK-2026-100</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Coffee County GA SO</th>
+                  <td class="num">8,264</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.coffeesheriffga.gov/press/chris-ahsley-rozar" target="_blank" rel="noopener">coffeesheriffga.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260527194334/https://www.coffeesheriffga.gov/press/chris-ahsley-rozar" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-05-27T19:43:34Z">archived May 27, 2026</time></a> · <a href="national.html#georgia-flock-wave">writeup</a> <span class="network-misuse-id">FLK-2026-081</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Mooresville NC PD</th>
+                  <td class="num">8,210</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.wbtv.com/2026/08/05/mooresville-police-officer-accused-using-flock-cameras-track-boyfriends-ex-wife/" target="_blank" rel="noopener">wbtv.com</a> <a class="source-archive" href="https://web.archive.org/web/20260826102606/https://www.wbtv.com/2026/08/05/mooresville-police-officer-accused-using-flock-cameras-track-boyfriends-ex-wife/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-26T10:26:06Z">archived Aug. 26, 2026</time></a> · <a href="national.html#mooresville-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-074</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Colleton County SO (SC)</th>
+                  <td class="num">7,678</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.wjcl.com/article/colleton-county-deputy-fired-flock-camera-misuse/73494362" target="_blank" rel="noopener">wjcl.com</a> <a class="source-archive" href="https://web.archive.org/web/20260822072315/https://www.wjcl.com/article/colleton-county-deputy-fired-flock-camera-misuse/73494362" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-22T07:23:15Z">archived Aug. 22, 2026</time></a> · <a href="national.html#colleton-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-054</span></li><li>1 fired (2026) · <a href="https://www.foxcarolina.com/2026/08/31/another-colleton-county-lieutenant-fired-over-flock-camera-misuse/" target="_blank" rel="noopener">foxcarolina.com</a> <a class="source-archive" href="https://web.archive.org/web/20260902185310/https://www.foxcarolina.com/2026/08/31/another-colleton-county-lieutenant-fired-over-flock-camera-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-02T18:53:10Z">archived Sept. 2, 2026</time></a> · <a href="national.html#colleton-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-163</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Conyers GA PD</th>
+                  <td class="num">7,580</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-07-23/gbi-arrests-conyers-police-department-employee-misuse-license-plate" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260730193518/https://gbi.georgia.gov/press-releases/2026-07-23/gbi-arrests-conyers-police-department-employee-misuse-license-plate" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-07-30T19:35:18Z">archived July 30, 2026</time></a> · <a href="national.html#georgia-flock-wave">writeup</a> <span class="network-misuse-id">FLK-2026-079</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Baldwin County GA SO</th>
+                  <td class="num">7,367</td>
+                  <td><ul class="network-misuse-cases"><li>2 fired (2026) · <a href="https://www.41nbc.com/baldwin-county-license-plate-data-charges-officers-terminated/" target="_blank" rel="noopener">41nbc.com</a> <a class="source-archive" href="https://web.archive.org/web/20261013121306/https://www.41nbc.com/baldwin-county-license-plate-data-charges-officers-terminated/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-13T12:13:06Z">archived Oct. 13, 2026</time></a> · <a href="national.html#baldwin-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-134</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Katy TX PD</th>
+                  <td class="num">7,277</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://abc13.com/post/former-katy-police-officer-terminated-misusing-flock-cameras-track-ex-wife-months-pd-says/19735902/" target="_blank" rel="noopener">abc13.com</a> <a class="source-archive" href="https://web.archive.org/web/20260907141004/https://abc13.com/post/former-katy-police-officer-terminated-misusing-flock-cameras-track-ex-wife-months-pd-says/19735902/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-07T14:10:04Z">archived Sept. 7, 2026</time></a> · <a href="national.html#katy-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-111</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Fort Pierce FL PD</th>
+                  <td class="num">7,052</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned and charged (2026) · <a href="https://www.wqcs.org/wqcs-news/2026-09-09/former-fort-pierce-officer-arrested-after-alleged-misuse-of-license-plate-reader-system" target="_blank" rel="noopener">wqcs.org</a> <a class="source-archive" href="https://web.archive.org/web/20260909133600/https://www.wqcs.org/wqcs-news/2026-09-09/former-fort-pierce-officer-arrested-after-alleged-misuse-of-license-plate-reader-system" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-09T13:36:00Z">archived Sept. 9, 2026</time></a> · <a href="national.html#fort-pierce-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-072</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Chesterfield County VA PD</th>
+                  <td class="num">6,670</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.vpm.org/news/2026-10-02/chesterfield-police-flock-safety-cameras-alprs-carpenter-jones-sturtevant-schmidt/" target="_blank" rel="noopener">vpm.org</a> <a class="source-archive" href="https://web.archive.org/web/20261007215343/https://www.vpm.org/news/2026-10-02/chesterfield-police-flock-safety-cameras-alprs-carpenter-jones-sturtevant-schmidt/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-07T21:53:43Z">archived Oct. 7, 2026</time></a> · <a href="national.html#chesterfield-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-133</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">San Francisco CA PD</th>
+                  <td class="num">6,488</td>
+                  <td><ul class="network-misuse-cases"><li>1 disciplined (2026) · <a href="https://www.themarshallproject.org/2026/03/07/police-camera-wisconsin-california-colorado" target="_blank" rel="noopener">themarshallproject.org</a> <a class="source-archive" href="https://web.archive.org/web/20260812193534/https://www.themarshallproject.org/2026/03/07/police-camera-wisconsin-california-colorado" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-12T19:35:34Z">archived Aug. 12, 2026</time></a> <span class="network-misuse-id">FLK-2026-009</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Eastpointe MI PD</th>
+                  <td class="num">6,032</td>
+                  <td><ul class="network-misuse-cases"><li>1 disciplined, 1 under investigation (2026) · <a href="https://www.cbsnews.com/detroit/news/easpointe-flock-cameras-contract-termination-misuse/" target="_blank" rel="noopener">cbsnews.com</a> <a class="source-archive" href="https://web.archive.org/web/20260918164500/https://www.cbsnews.com/detroit/news/easpointe-flock-cameras-contract-termination-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-18T16:45:00Z">archived Sept. 18, 2026</time></a> · <a href="national.html#eastpointe-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-125</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Milwaukee WI PD</th>
+                  <td class="num">5,687</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#milwaukee-detective-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-088</span></li><li>1 resigned, charged, and sentenced (2025) · <a href="https://www.jsonline.com/story/news/crime/2026/07/15/ex-milwaukee-cop-gets-probation-fine-for-misusing-flock-camera-system/90920378007/" target="_blank" rel="noopener">jsonline.com</a> <a class="source-archive" href="https://web.archive.org/web/20260814055321/https://www.jsonline.com/story/news/crime/2026/07/15/ex-milwaukee-cop-gets-probation-fine-for-misusing-flock-camera-system/90920378007/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-14T05:53:21Z">archived Aug. 14, 2026</time></a> · <a href="national.html#milwaukee-misuse">writeup</a> <span class="network-misuse-id">FLK-2025-018</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Moody AL PD</th>
+                  <td class="num">5,496</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://abc3340.com/news/local/moody-officer-terminated-springville-officer-resigns-after-flock-investigations-alea" target="_blank" rel="noopener">abc3340.com</a> <a class="source-archive" href="https://web.archive.org/web/20260803004632/https://abc3340.com/news/local/moody-officer-terminated-springville-officer-resigns-after-flock-investigations-alea" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-03T00:46:32Z">archived Aug. 3, 2026</time></a> · <a href="national.html#moody-springville-flock">writeup</a> <span class="network-misuse-id">FLK-2026-040</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Kokomo IN PD</th>
+                  <td class="num">5,455</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.indystar.com/story/news/crime/2026/10/08/kokomo-police-officer-charged-for-tracking-ex-wife-flock-license-plate-cameras/92150789007/" target="_blank" rel="noopener">indystar.com</a> <a class="source-archive" href="https://web.archive.org/web/20261011004711/https://www.indystar.com/story/news/crime/2026/10/08/kokomo-police-officer-charged-for-tracking-ex-wife-flock-license-plate-cameras/92150789007/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-11T00:47:11Z">archived Oct. 11, 2026</time></a> · <a href="national.html#kokomo-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-139</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Niceville FL PD</th>
+                  <td class="num">5,433</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired, charged, and sentenced (2026) · <a href="https://midbaynews.com/post/former-niceville-cop-no-contest-in-flock-stalking-case" target="_blank" rel="noopener">midbaynews.com</a> <a class="source-archive" href="https://web.archive.org/web/20260812031450/https://midbaynews.com/post/former-niceville-cop-no-contest-in-flock-stalking-case" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-12T03:14:50Z">archived Aug. 12, 2026</time></a> · <a href="national.html#niceville-hall">writeup</a> <span class="network-misuse-id">FLK-2024-033</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">St. Petersburg FL PD</th>
+                  <td class="num">5,215</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.cltampa.com/news/state-attorneys-wont-prosecute-st-pete-officer-accused-of-searching-flock-database-for-partner/" target="_blank" rel="noopener">cltampa.com</a> <a class="source-archive" href="https://web.archive.org/web/20261127110330/https://www.cltampa.com/news/state-attorneys-wont-prosecute-st-pete-officer-accused-of-searching-flock-database-for-partner/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-11-27T11:03:30Z">archived Nov. 27, 2026</time></a> · <a href="national.html#st-petersburg-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-159</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Franklin County NC SO</th>
+                  <td class="num">4,946</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://abc11.com/story/flock-cameras-alleged-misuse-leads-nc-deputy-being-fired-suspension-system-franklin-county/19870977/" target="_blank" rel="noopener">abc11.com</a> <a class="source-archive" href="https://web.archive.org/web/20260926125349/https://abc11.com/story/flock-cameras-alleged-misuse-leads-nc-deputy-being-fired-suspension-system-franklin-county/19870977/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-26T12:53:49Z">archived Sept. 26, 2026</time></a> · <a href="national.html#franklin-county-nc-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-127</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Temple TX PD</th>
+                  <td class="num">4,799</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://city-of-temple.prowly.com/468830-temple-police-department-identifies-unauthorized-alpr-search-through-enhanced-audit-process" target="_blank" rel="noopener">city-of-temple.prowly.com</a> <a class="source-archive" href="https://web.archive.org/web/20260913132123/https://city-of-temple.prowly.com/468830-temple-police-department-identifies-unauthorized-alpr-search-through-enhanced-audit-process" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-13T13:21:23Z">archived Sept. 13, 2026</time></a> · <a href="national.html#temple-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-117</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Hancock County IN SO</th>
+                  <td class="num">4,727</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.wbiw.com/2026/09/24/indiana-state-police-investigation-leads-to-charges-against-hancock-county-deputy-for-intimidation-and-license-plate-reader-misuse/" target="_blank" rel="noopener">wbiw.com</a> <a class="source-archive" href="https://web.archive.org/web/20260926125712/https://www.wbiw.com/2026/09/24/indiana-state-police-investigation-leads-to-charges-against-hancock-county-deputy-for-intimidation-and-license-plate-reader-misuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-26T12:57:12Z">archived Sept. 26, 2026</time></a> · <a href="national.html#hancock-county-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-126</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Baytown TX PD</th>
+                  <td class="num">4,379</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.click2houston.com/news/local/2026/07/30/baytown-officer-resigns-as-investigations-continue-into-alleged-misuse-of-flock-license-plate-reader-system/" target="_blank" rel="noopener">click2houston.com</a> <a class="source-archive" href="https://web.archive.org/web/20260904091304/https://www.click2houston.com/news/local/2026/07/30/baytown-officer-resigns-as-investigations-continue-into-alleged-misuse-of-flock-license-plate-reader-system/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-04T09:13:04Z">archived Sept. 4, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-109</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Joplin MO PD</th>
+                  <td class="num">4,287</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired or resigned (2026) · <a href="https://www.kcur.org/news/2026-06-29/automated-license-plate-readers-alpr-kansas-city-lenexa-weston-police" target="_blank" rel="noopener">kcur.org</a> <a class="source-archive" href="https://web.archive.org/web/20260720133232/https://www.kcur.org/news/2026-06-29/automated-license-plate-readers-alpr-kansas-city-lenexa-weston-police" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-07-20T13:32:32Z">archived July 20, 2026</time></a> <span class="network-misuse-id">FLK-2026-010</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Dunwoody GA PD</th>
+                  <td class="num">4,173</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.appenmedia.com/city_council/dunwoody-defers-vote-on-controversial-flock-contract/article_a860e304-7566-4d25-a6ff-0faf2c1fb234.html" target="_blank" rel="noopener">appenmedia.com</a> <a class="source-archive" href="https://web.archive.org/web/20260825085029/https://www.appenmedia.com/city_council/dunwoody-defers-vote-on-controversial-flock-contract/article_a860e304-7566-4d25-a6ff-0faf2c1fb234.html" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-25T08:50:29Z">archived Aug. 25, 2026</time></a> · <a href="national.html#georgia-gbi-aug">writeup</a> <span class="network-misuse-id">FLK-2026-112</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Taunton MA PD</th>
+                  <td class="num">3,218</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.thesunchronicle.com/news/local_news/taunto-fires-officer-over-alleged-license-plate-reader-misuse/article_8c5db8f8-ac68-4b2a-a4f2-3d61f46a0978.html" target="_blank" rel="noopener">thesunchronicle.com</a> <a class="source-archive" href="https://web.archive.org/web/20261207203804/https://www.thesunchronicle.com/news/local_news/taunto-fires-officer-over-alleged-license-plate-reader-misuse/article_8c5db8f8-ac68-4b2a-a4f2-3d61f46a0978.html" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-12-07T20:38:04Z">archived Dec. 7, 2026</time></a> · <a href="national.html#taunton-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-162</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Braselton GA PD</th>
+                  <td class="num">2,900</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.fox5atlanta.com/news/braselton-officer-ousted-after-internal-audit-uncovers-flock-camera-misuse" target="_blank" rel="noopener">fox5atlanta.com</a> <a class="source-archive" href="https://web.archive.org/web/20260913023914/https://www.fox5atlanta.com/news/braselton-officer-ousted-after-internal-audit-uncovers-flock-camera-misuse" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-13T02:39:14Z">archived Sept. 13, 2026</time></a> · <a href="national.html#braselton-officer-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-121</span></li><li>1 fired and charged (2025) · <a href="https://www.investigatetv.com/2026/08/10/flock-alters-system-tracking-transparency-while-shadow-alleged-misuse-cases-expands/" target="_blank" rel="noopener">investigatetv.com</a> <a class="source-archive" href="https://web.archive.org/web/20260825214949/https://www.investigatetv.com/2026/08/10/flock-alters-system-tracking-transparency-while-shadow-alleged-misuse-cases-expands/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-25T21:49:49Z">archived Aug. 25, 2026</time></a> · <a href="national.html#georgia-flock-wave">writeup</a> <span class="network-misuse-id">FLK-2026-080</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Rockford IL PD</th>
+                  <td class="num">2,833</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://illinois-state-police.prezly.com/illinois-state-police-investigates-two-separate-incidents-of-misuse-of-flock-systems-in-winnebago-county" target="_blank" rel="noopener">illinois-state-police.prezly.com</a> <a class="source-archive" href="https://web.archive.org/web/20261203231146/https://illinois-state-police.prezly.com/illinois-state-police-investigates-two-separate-incidents-of-misuse-of-flock-systems-in-winnebago-county" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-12-03T23:11:46Z">archived Dec. 3, 2026</time></a> · <a href="national.html#rockford-winnebago-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-154</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Vidalia GA PD</th>
+                  <td class="num">2,532</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-10-19/gbi-arrests-former-vidalia-police-department-sergeant-misuse-license" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20261021132949/https://gbi.georgia.gov/press-releases/2026-10-19/gbi-arrests-former-vidalia-police-department-sergeant-misuse-license" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-21T13:29:49Z">archived Oct. 21, 2026</time></a> · <a href="national.html#vidalia-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-141</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Alpharetta GA PD</th>
+                  <td class="num">2,469</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.wired.com/story/a-georgia-cop-used-flock-to-track-2-other-cops-his-ex-and-her-friend/" target="_blank" rel="noopener">wired.com</a> <a class="source-archive" href="https://web.archive.org/web/20260909015946/https://www.wired.com/story/a-georgia-cop-used-flock-to-track-2-other-cops-his-ex-and-her-friend/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-09T01:59:46Z">archived Sept. 9, 2026</time></a> · <a href="national.html#alpharetta-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-105</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">James City County VA PD</th>
+                  <td class="num">2,293</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned and charged (2026) · <a href="https://wydaily.com/latest/2026/09/30/former-james-city-county-officer-charged-in-state-police-investigation/" target="_blank" rel="noopener">wydaily.com</a> <a class="source-archive" href="https://web.archive.org/web/20261003221547/https://wydaily.com/latest/2026/09/30/former-james-city-county-officer-charged-in-state-police-investigation/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-03T22:15:47Z">archived Oct. 3, 2026</time></a> · <a href="national.html#james-city-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-142</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Village of Bloomingdale IL PD</th>
+                  <td class="num">2,273</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.shawlocal.com/my-suburban-life/2026/11/14/former-bloomingdale-police-officer-charged-with-misusing-flock-license-plate-cameras/" target="_blank" rel="noopener">shawlocal.com</a> <a class="source-archive" href="https://web.archive.org/web/20261115020229/https://www.shawlocal.com/my-suburban-life/2026/11/14/former-bloomingdale-police-officer-charged-with-misusing-flock-license-plate-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-11-15T02:02:29Z">archived Nov. 15, 2026</time></a> · <a href="national.html#bloomingdale-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-152</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Effingham County GA SO</th>
+                  <td class="num">2,197</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.washingtonpost.com/technology/2026/10/21/their-police-jobs-ended-they-kept-using-flocks-vast-surveillance-network/" target="_blank" rel="noopener">washingtonpost.com</a> <a class="source-archive" href="https://web.archive.org/web/20261021180749/https://www.washingtonpost.com/technology/2026/10/21/their-police-jobs-ended-they-kept-using-flocks-vast-surveillance-network/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-21T18:07:49Z">archived Oct. 21, 2026</time></a> · <a href="national.html#effingham-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-145</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">University of Georgia GA PD</th>
+                  <td class="num">2,039</td>
+                  <td><ul class="network-misuse-cases"><li>1 suspended (2026) · <a href="https://news.uga.edu/uga-police-department-disciplines-it-employee-for-unauthorized-flock-use/" target="_blank" rel="noopener">news.uga.edu</a> <a class="source-archive" href="https://web.archive.org/web/20260915212618/https://news.uga.edu/uga-police-department-disciplines-it-employee-for-unauthorized-flock-use/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-15T21:26:18Z">archived Sept. 15, 2026</time></a> · <a href="national.html#uga-pd-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-122</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Chandler AZ PD <span class="network-misuse-flag">no longer active</span></th>
+                  <td class="num">1,860</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.azfamily.com/2026/08/13/chandler-police-officer-resigns-admits-misusing-flock-cameras/" target="_blank" rel="noopener">azfamily.com</a> <a class="source-archive" href="https://web.archive.org/web/20260815035551/https://www.azfamily.com/2026/08/13/chandler-police-officer-resigns-admits-misusing-flock-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T03:55:51Z">archived Aug. 15, 2026</time></a> · <a href="national.html#chandler-flock-delay">writeup</a> <span class="network-misuse-id">FLK-2026-034</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Mauldin SC PD</th>
+                  <td class="num">1,814</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired (2026) · <a href="https://www.foxcarolina.com/2026/08/14/mauldin-officer-accused-using-flock-cameras-over-160-times-track-ex/" target="_blank" rel="noopener">foxcarolina.com</a> <a class="source-archive" href="https://web.archive.org/web/20260815070445/https://www.foxcarolina.com/2026/08/14/mauldin-officer-accused-using-flock-cameras-over-160-times-track-ex/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T07:04:45Z">archived Aug. 15, 2026</time></a> · <a href="national.html#mauldin-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-045</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Shively KY PD</th>
+                  <td class="num">1,712</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.courier-journal.com/story/news/local/public-safety/2026/08/26/shively-police-officer-accused-of-using-flock-cameras-to-harass-woman/91471283007/" target="_blank" rel="noopener">courier-journal.com</a> <a class="source-archive" href="https://web.archive.org/web/20260827150025/https://www.courier-journal.com/story/news/local/public-safety/2026/08/26/shively-police-officer-accused-of-using-flock-cameras-to-harass-woman/91471283007/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-27T15:00:25Z">archived Aug. 27, 2026</time></a> · <a href="national.html#shively-flock">writeup</a> <span class="network-misuse-id">FLK-2026-064</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Deer Park TX PD</th>
+                  <td class="num">1,671</td>
+                  <td><ul class="network-misuse-cases"><li>1 disciplined (suspended) (2026) · <a href="https://www.houstonpublicmedia.org/articles/police/2026/08/20/559941/deer-park-police-officer-suspended-after-admitting-to-the-misuse-of-flock-cameras/" target="_blank" rel="noopener">houstonpublicmedia.org</a> <a class="source-archive" href="https://web.archive.org/web/20260821090048/https://www.houstonpublicmedia.org/articles/police/2026/08/20/559941/deer-park-police-officer-suspended-after-admitting-to-the-misuse-of-flock-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-21T09:00:48Z">archived Aug. 21, 2026</time></a> · <a href="national.html#deer-park-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-060</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Georgetown IN PD</th>
+                  <td class="num">1,652</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.wlky.com/article/georgetown-police-officer-misuse-flock-cameras/74223096" target="_blank" rel="noopener">wlky.com</a> <a class="source-archive" href="https://web.archive.org/web/20261023122555/https://www.wlky.com/article/georgetown-police-officer-misuse-flock-cameras/74223096" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-23T12:25:55Z">archived Oct. 23, 2026</time></a> · <a href="national.html#georgetown-in-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-144</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Greene County GA SO</th>
+                  <td class="num">1,199</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.atlantanewsfirst.com/2026/07/08/greene-county-deputy-arrested-fired-after-allegedly-misusing-flock-cameras/" target="_blank" rel="noopener">atlantanewsfirst.com</a> <a class="source-archive" href="https://web.archive.org/web/20260718192914/https://www.atlantanewsfirst.com/2026/07/08/greene-county-deputy-arrested-fired-after-allegedly-misusing-flock-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-07-18T19:29:14Z">archived July 18, 2026</time></a> · <a href="national.html#georgia-flock-wave">writeup</a> <span class="network-misuse-id">FLK-2026-077</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Habersham County GA SO</th>
+                  <td class="num">1,057</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired and charged (2026) · <a href="https://www.fox5atlanta.com/news/habersham-county-deputy-fired-arrested-misuse-license-plate-data" target="_blank" rel="noopener">fox5atlanta.com</a> <a class="source-archive" href="https://web.archive.org/web/20260827215730/https://www.fox5atlanta.com/news/habersham-county-deputy-fired-arrested-misuse-license-plate-data" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-27T21:57:30Z">archived Aug. 27, 2026</time></a> · <a href="national.html#georgia-flock-wave">writeup</a> <span class="network-misuse-id">FLK-2026-078</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Echols County GA SO</th>
+                  <td class="num">869</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-01-07/former-echols-county-sheriffs-office-employee-arrested-multiple-charges" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260615133511/https://gbi.georgia.gov/press-releases/2026-01-07/former-echols-county-sheriffs-office-employee-arrested-multiple-charges" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-06-15T13:35:11Z">archived June 15, 2026</time></a> · <a href="national.html#georgia-flock-wave">writeup</a> <span class="network-misuse-id">FLK-2026-084</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Apache Junction AZ PD</th>
+                  <td class="num">837</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://ktar.com/arizona-news/apache-junction-officer-resigns-misusing-flock-cameras" target="_blank" rel="noopener">ktar.com</a> <a class="source-archive" href="https://web.archive.org/web/20260812042518/https://ktar.com/arizona-news/apache-junction-officer-resigns-misusing-flock-cameras" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-12T04:25:18Z">archived Aug. 12, 2026</time></a> · <a href="national.html#apache-junction-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-038</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Dallas GA PD</th>
+                  <td class="num">797</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://gbi.georgia.gov/press-releases/2026-08-12/gbi-arrests-former-911-director-paulding-county-misuse-license-plate" target="_blank" rel="noopener">gbi.georgia.gov</a> <a class="source-archive" href="https://web.archive.org/web/20260904125909/https://gbi.georgia.gov/press-releases/2026-08-12/gbi-arrests-former-911-director-paulding-county-misuse-license-plate" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-04T12:59:09Z">archived Sept. 4, 2026</time></a> · <a href="national.html#georgia-gbi-aug">writeup</a> <span class="network-misuse-id">FLK-2026-101</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">New Bedford MA PD</th>
+                  <td class="num">750</td>
+                  <td><ul class="network-misuse-cases"><li>2 fired (2026) · <a href="https://newbedfordlight.org/police-chief-recommends-termination-of-2-officers-found-to-use-flock-to-track-romantic-partners/" target="_blank" rel="noopener">newbedfordlight.org</a> <a class="source-archive" href="https://web.archive.org/web/20260905151002/https://newbedfordlight.org/police-chief-recommends-termination-of-2-officers-found-to-use-flock-to-track-romantic-partners/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-09-05T15:10:02Z">archived Sept. 5, 2026</time></a> · <a href="national.html#new-bedford-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-066</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Reynoldsburg OH PD</th>
+                  <td class="num">718</td>
+                  <td><ul class="network-misuse-cases"><li>2 resigned (2026) · <a href="https://www.nbc4i.com/news/local-news/reynoldsburg/reynoldsburg-officer-may-have-misused-flock-cameras-records-show/" target="_blank" rel="noopener">nbc4i.com</a> <a class="source-archive" href="https://web.archive.org/web/20260805191004/https://www.nbc4i.com/news/local-news/reynoldsburg/reynoldsburg-officer-may-have-misused-flock-cameras-records-show/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-05T19:10:04Z">archived Aug. 5, 2026</time></a> · <a href="national.html#reynoldsburg-flock">writeup</a> <span class="network-misuse-id">FLK-2026-028</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Buford City Schools GA</th>
+                  <td class="num">645</td>
+                  <td><ul class="network-misuse-cases"><li>disciplined (2025) · <a href="https://www.eff.org/deeplinks/2026/05/more-license-plate-reader-mission-creep-school-residency-verification-background" target="_blank" rel="noopener">eff.org</a> <a class="source-archive" href="https://web.archive.org/web/20260814045713/https://www.eff.org/deeplinks/2026/05/more-license-plate-reader-mission-creep-school-residency-verification-background" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-14T04:57:13Z">archived Aug. 14, 2026</time></a> <span class="network-misuse-id">FLK-2025-026</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Itasca IL PD</th>
+                  <td class="num">533</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://www.shawlocal.com/my-suburban-life/2026/10/06/former-itasca-west-chicago-cops-accused-of-misusing-flock-license-plate-cameras/" target="_blank" rel="noopener">shawlocal.com</a> <a class="source-archive" href="https://web.archive.org/web/20261009144027/https://www.shawlocal.com/my-suburban-life/2026/10/06/former-itasca-west-chicago-cops-accused-of-misusing-flock-license-plate-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-10-09T14:40:27Z">archived Oct. 9, 2026</time></a> · <a href="national.html#itasca-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-130</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Sunnyside WA PD</th>
+                  <td class="num">489</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned and charged (2026) · <a href="https://www.kiro7.com/news/local/sunnyside-officer-charged-resigns-after-allegedly-using-flock-cameras-stalk-woman/RZUXFNLVTNAANEWDWU4QYPGCDU/" target="_blank" rel="noopener">kiro7.com</a> <a class="source-archive" href="https://web.archive.org/web/20261125221427/https://www.kiro7.com/news/local/sunnyside-officer-charged-resigns-after-allegedly-using-flock-cameras-stalk-woman/rzuxfnlvtnaanewdwu4qypgcdu/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-11-25T22:14:27Z">archived Nov. 25, 2026</time></a> · <a href="national.html#sunnyside-wa-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-158</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Vero Beach FL PD</th>
+                  <td class="num">399</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned and charged (2026) · <a href="https://www.yahoo.com/news/us/articles/florida-cop-charged-flock-misuse-191228771.html" target="_blank" rel="noopener">yahoo.com</a> <a class="source-archive" href="https://web.archive.org/web/20261203231331/https://www.yahoo.com/news/us/articles/florida-cop-charged-flock-misuse-191228771.html" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-12-03T23:13:31Z">archived Dec. 3, 2026</time></a> · <a href="national.html#vero-beach-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-157</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Springville AL PD</th>
+                  <td class="num">192</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2026) · <a href="https://www.al.com/news/2026/07/2-alabama-police-officers-out-following-alleged-flock-camera-violations-in-2-cities.html" target="_blank" rel="noopener">al.com</a> <a class="source-archive" href="https://web.archive.org/web/20260813190204/https://www.al.com/news/2026/07/2-alabama-police-officers-out-following-alleged-flock-camera-violations-in-2-cities.html" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-13T19:02:04Z">archived Aug. 13, 2026</time></a> · <a href="national.html#moody-springville-flock">writeup</a> <span class="network-misuse-id">FLK-2026-042</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Jerome County ID SO</th>
+                  <td class="num">168</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2025) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-096</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Saline County IL SO</th>
+                  <td class="num">155</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://illinois-state-police.prezly.com/illinois-state-police-investigation-results-in-charges-against-former-deputy-for-misuse-of-flock" target="_blank" rel="noopener">illinois-state-police.prezly.com</a> <a class="source-archive" href="https://web.archive.org/web/20261203231211/https://illinois-state-police.prezly.com/illinois-state-police-investigation-results-in-charges-against-former-deputy-for-misuse-of-flock" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-12-03T23:12:11Z">archived Dec. 3, 2026</time></a> · <a href="national.html#saline-county-il-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-156</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Menasha WI PD</th>
+                  <td class="num">86</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned, charged, and sentenced (2026) · <a href="https://www.nbc26.com/news/local-news/in-your-neighborhood/menasha/former-menasha-officer-jailed-after-flock-misuse-conviction" target="_blank" rel="noopener">nbc26.com</a> <a class="source-archive" href="https://web.archive.org/web/20260819231627/https://www.nbc26.com/news/local-news/in-your-neighborhood/menasha/former-menasha-officer-jailed-after-flock-misuse-conviction" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-19T23:16:27Z">archived Aug. 19, 2026</time></a> · <a href="national.html#menasha-misuse">writeup</a> <span class="network-misuse-id">FLK-2026-050</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Lynn MA PD</th>
+                  <td class="num">72</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned; 2 disciplined (2026) · <a href="https://www.bostonglobe.com/2026/08/20/metro/lynn-police-flock-surveillance-cameras/" target="_blank" rel="noopener">bostonglobe.com</a> <a class="source-archive" href="https://web.archive.org/web/20260822084454/https://www.bostonglobe.com/2026/08/20/metro/lynn-police-flock-surveillance-cameras/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-22T08:44:54Z">archived Aug. 22, 2026</time></a> · <a href="national.html#lynn-flock-leave">writeup</a> <span class="network-misuse-id">FLK-2026-097</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Monroe County FL SO</th>
+                  <td class="num">69</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2025) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-095</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Orange City FL PD</th>
+                  <td class="num">68</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2025) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-087</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Kechi KS PD</th>
+                  <td class="num">36</td>
+                  <td><ul class="network-misuse-cases"><li>1 fired, charged, and sentenced (2023) · <a href="https://www.kcur.org/news/2026-06-29/automated-license-plate-readers-alpr-kansas-city-lenexa-weston-police" target="_blank" rel="noopener">kcur.org</a> <a class="source-archive" href="https://web.archive.org/web/20260720133232/https://www.kcur.org/news/2026-06-29/automated-license-plate-readers-alpr-kansas-city-lenexa-weston-police" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-07-20T13:32:32Z">archived July 20, 2026</time></a> <span class="network-misuse-id">FLK-2022-036</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Bonner Springs KS PD</th>
+                  <td class="num">5</td>
+                  <td><ul class="network-misuse-cases"><li>1 charged (2026) · <a href="https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener">ij.org</a> <a class="source-archive" href="https://web.archive.org/web/20260815024616/https://ij.org/the-ij-database-of-alpr-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-08-15T02:46:16Z">archived Aug. 15, 2026</time></a> · <a href="national.html#other-alpr-personnel">writeup</a> <span class="network-misuse-id">FLK-2026-092</span></li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Sedgwick KS PD</th>
+                  <td class="num">1</td>
+                  <td><ul class="network-misuse-cases"><li>1 resigned (2023) · <a href="https://www.aclu-wi.org/news/what-the-flock-police-surveillance-is-ripe-for-abuse/" target="_blank" rel="noopener">aclu-wi.org</a> <a class="source-archive" href="https://web.archive.org/web/20260707195022/https://www.aclu-wi.org/news/what-the-flock-police-surveillance-is-ripe-for-abuse/" target="_blank" rel="noopener" title="Wayback Machine snapshot"><time datetime="2026-07-07T19:50:22Z">archived July 7, 2026</time></a> <span class="network-misuse-id">FLK-2023-035</span></li></ul></td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Searches: Crossville PD network audit, April 2023 through Oct. 29, 2026. Cases: the <a href="national.html#misuse-lookup">misuse table</a>. Counts are for the agency’s whole Flock account. A charge or investigation is not a finding of guilt.</p>
+        <!-- network-misuse:end -->
+      </div>
+    </section>
+
     <section aria-labelledby="signed-contract">
       <div class="wrap">
         <span class="section-label">City-held agreement · DocuSigned Feb. 14, 2023</span>
@@ -289,6 +968,7 @@
         </figure>
         <ul class="doc-list">
           <li><a href="#search-log">Crossville PD Flock search log</a> (searchable table) · <a href="docs/TPRA_Flock_Query_Records.csv">redacted CSV</a> · <a href="index.html#tpra-search-log">Home spotlight</a></li>
+          <li><a href="#network-sharing">Outside-agency searches of Crossville’s Flock cameras</a> (searchable table) · <a href="docs/Crossville_Network_Searches_by_Agency.csv">agency CSV</a> · <a href="docs/Crossville_Network_Searches_by_State.csv">state CSV</a> · <a href="assets/network-search-heatmap.png">state map</a> · <a href="#network-misuse">agencies with misuse cases</a></li>
           <li><a href="#foia">TPRA request templates</a> · <a href="docs/TPRA_Request_Templates.json">JSON</a></li>
           <li>City of Crossville TPRA production (June 22, 2023 Engineering email; 2023 Flock 10-site list; 2024 relocation list for cameras #02, #05, #07). City-held records. Transcribed at <a href="index.html#city-locations">home: 10 planned camera sites</a>. Request copies via <a href="#foia">TPRA templates</a>.</li>
           <li>City of Crossville TPRA production (Flock invoices and checks). City-held records. Transcribed at <a href="index.html#cost">home: taxpayer cost</a>. Check 162776 (March 24, 2023): $28,500. INV-41778 / Check 168502 (June 21, 2024): $25,000. INV-72526 / Check 173897 (Sept. 11, 2025): list $30,000; $5,000 credit; city paid $25,000. Request copies via <a href="#foia">TPRA templates</a>.</li>
@@ -378,6 +1058,8 @@
   <script src="assets/campaign-ux.js?v=20261005-election-banner"></script>
   <script src="assets/site-search.js?v=20260910-resources"></script>
   <script src="assets/flock-search-log.js?v=20260902-select2"></script>
+  <script src="assets/network-search-lookup.js?v=20261207"></script>
+  <script src="assets/network-map.js?v=20261207"></script>
   <script>
     (function () {
       if (window.CrossvilleCampaign) {
@@ -385,6 +1067,9 @@
       }
       if (window.FlockSearchLog) {
         window.FlockSearchLog.initSearchLog();
+      }
+      if (window.NetworkSearchLookup) {
+        window.NetworkSearchLookup.initNetworkLookup();
       }
     })();
   </script>
