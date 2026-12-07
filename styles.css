@@ -2846,6 +2846,7 @@ th {
   pointer-events: none;
 }
 
+.network-map-tip[hidden] { display: none; }
 .network-map-tip strong {
   font-size: 0.95rem;
 }

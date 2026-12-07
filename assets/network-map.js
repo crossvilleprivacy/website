@@ -206,8 +206,18 @@
       }
     });
     mapSvg.addEventListener("pointerleave", function (e) {
-      if (e.pointerType === "mouse") hide();
+      if (e.pointerType !== "touch") hide();
     });
+    // Belt and braces: any pointer movement outside the map hides the popup,
+    // even if the browser skipped pointerleave (fast exits, re-ordered paths).
+    document.addEventListener("pointermove", function (e) {
+      if (current && !mapSvg.contains(e.target)) hide();
+    }, { passive: true });
+    // Pointer left the window entirely.
+    document.addEventListener("pointerout", function (e) {
+      if (!e.relatedTarget) hide();
+    });
+    window.addEventListener("blur", hide);
     mapSvg.addEventListener("pointerdown", function (e) {
       var el = e.target.closest ? e.target.closest(".network-map-state") : null;
       if (el) {
@@ -218,7 +228,7 @@
       if (!wrap.contains(e.target)) hide();
     });
     window.addEventListener("scroll", function () {
-      if (!tip.hidden && current && current.matches && !current.matches(":hover")) hide();
+      if (!tip.hidden && !(mapSvg.matches && mapSvg.matches(":hover"))) hide();
     }, { passive: true });
   }
 
