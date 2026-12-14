@@ -5678,3 +5678,51 @@ html[data-theme="dark"] .search-result-speech .search-result-icon { background: 
 .network-misuse-id { color: var(--muted, #666); font-size: 0.8em; white-space: nowrap; }
 .network-misuse-flag { display: inline-block; margin-left: 0.35rem; padding: 0 0.35rem; border: 1px solid var(--line, #ccc); border-radius: 4px; font-size: 0.75em; font-weight: 400; color: var(--muted, #666); }
 @media (max-width: 640px) { .network-misuse-table th[scope="row"] { white-space: normal; } }
+
+/* Long bare URLs in body copy wrap instead of running off narrow screens */
+main p a {
+  overflow-wrap: anywhere;
+}
+
+/* Site-wide petition bar under the header */
+.petition-bar {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-bottom: 1px solid var(--accent-dark);
+}
+
+.petition-bar a {
+  display: block;
+  padding: 0.55rem 0;
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.petition-bar a:hover .petition-bar-cta,
+.petition-bar a:focus-visible .petition-bar-cta {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.petition-bar a:focus-visible {
+  outline: 2px solid var(--on-accent);
+  outline-offset: -3px;
+}
+
+.petition-bar-cta {
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .petition-bar a {
+    font-size: 0.88rem;
+    padding: 0.5rem 0;
+  }
+  .petition-bar-long {
+    display: none;
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "crossville-petition",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://crossvilleprivacy.org,https://www.crossvilleprivacy.org"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "crossville-petition", "database_id": "6ac32599-c3ba-4a78-a5d0-4d064c839e04" }
+  ]
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("crossville-theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.style.colorScheme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Petition: Let the Flock contract end · CrossvillePrivacy.org</title>
+  <meta name="description" content="Crossville's Flock Safety camera contract runs out in February 2027. Sign the petition asking the Crossville City Council to let it end and remove the cameras." />
+  <link rel="canonical" href="https://crossvilleprivacy.org/petition.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CrossvillePrivacy.org" />
+  <meta property="og:url" content="https://crossvilleprivacy.org/petition.html" />
+  <meta property="og:title" content="Petition: Let the Flock contract end" />
+  <meta property="og:description" content="Crossville's Flock camera contract runs out in February 2027. Ask the City Council to let it end and remove the cameras." />
+  <meta property="og:image" content="https://crossvilleprivacy.org/assets/hero-main-street.jpg" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Petition: Let the Flock contract end" />
+  <meta name="twitter:description" content="Crossville's Flock camera contract runs out in February 2027. Ask the City Council to let it end and remove the cameras." />
+  <meta name="twitter:image" content="https://crossvilleprivacy.org/assets/hero-main-street.jpg" />
+  <link rel="stylesheet" href="styles.css?v=20261214-petition" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#c0392b" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/brand-mark.png" width="28" height="28" alt="" />Crossville<span>Privacy</span></a>
+      <nav id="site-nav" class="nav" data-site-nav aria-label="Primary">
+        <a href="index.html">Crossville</a>
+        <a href="cumberland.html">Cumberland</a>
+        <a href="tennessee.html">Tennessee</a>
+        <a href="national.html">National</a>
+        <a href="why.html">Why it matters</a>
+        <a href="index.html#map">Camera Map</a>
+        <a href="officials.html">Officials</a>
+        <a href="index.html#recent-news">News</a>
+        <a href="records.html">Records</a>
+        <a href="council.html">City Council</a>
+        <a href="petition.html" aria-current="page">Petition</a>
+        <a href="election.html">Election</a>
+        <a href="flock.html">Flock dossier</a>
+        <a href="printables.html">Print</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Dark mode">
+          <svg class="theme-icon theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+          <svg class="theme-icon theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.3A8.5 8.5 0 1 1 9.7 3 7 7 0 0 0 21 14.3z" /></svg>
+        </button>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+
+  <style>
+    .petition-text { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    .petition-text ol { margin: 0.5rem 0 0.25rem 1.25rem; }
+    .petition-text li { margin: 0.35rem 0; }
+    .petition-hands-off { margin: 0.75rem 0 0; font-size: 0.95rem; }
+    .petition-warning { border: 2px solid var(--accent); background: var(--surface); padding: 0.9rem 1.1rem; margin: 1.25rem 0; max-width: 46rem; }
+    .petition-warning p { margin: 0.35rem 0; }
+    .petition-warning p:first-child strong { color: var(--accent-dark); font-size: 1.05rem; }
+    .petition-form { display: grid; gap: 1rem; max-width: 34rem; }
+    .petition-form label { display: block; font-weight: 650; margin-bottom: 0.3rem; }
+    .petition-form input:not([type="checkbox"]):not([type="radio"]) { width: 100%; box-sizing: border-box; }
+    .petition-form fieldset { border: 0; padding: 0; margin: 0; }
+    .petition-form legend { font-weight: 650; margin-bottom: 0.3rem; }
+    .petition-form .choice { display: flex; gap: 0.5rem; align-items: flex-start; font-weight: 400; margin: 0.25rem 0; }
+    .petition-form .choice { padding: 0.35rem 0; cursor: pointer; }
+    .petition-form .choice input { margin-top: 0.15rem; width: 1.3rem; height: 1.3rem; flex: none; accent-color: var(--accent); }
+    #petition-turnstile { min-height: 65px; max-width: 100%; }
+    @media (max-width: 520px) {
+      .petition-form button[type="submit"] { width: 100%; }
+      .petition-text { padding: 0.85rem 0.9rem; }
+      .petition-text ol { margin-left: 1rem; }
+    }
+    .petition-form .hint { display: block; font-weight: 400; font-size: 0.9rem; color: var(--muted); }
+    .petition-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+    .petition-status { min-height: 1.5rem; font-weight: 650; max-width: 34rem; }
+    .petition-status.is-error { color: var(--accent-dark); }
+    .petition-status.is-ok { color: var(--ink); background: var(--accent-soft); padding: 1rem; border: 1.5px solid var(--accent-border); }
+  </style>
+
+  <main id="top">
+    <section aria-labelledby="petition">
+      <div class="wrap">
+        <span class="section-label">Petition</span>
+        <h1 id="petition">Let the Flock contract end</h1>
+        <p class="lede">Crossville’s Flock Safety camera contract runs out in February 2027. City staff told council at the <a href="council.html">October 6 work session</a> that invoices would not be paid past that point without a council decision. Sign to ask the Crossville City Council to let it end.</p>
+
+
+        <div class="petition-text">
+          <p><strong>To the Crossville City Council:</strong></p>
+          <p>We, the undersigned residents of Crossville and Cumberland County, ask the Council to:</p>
+          <ol>
+            <li><strong>Send Flock Safety written notice that Crossville will not renew</strong>, at least 30 days before the contract term ends. Without that notice, the <a href="records.html#signed-contract">signed contract</a> renews on its own for two more years.</li>
+            <li><strong>Let the contract end in February 2027</strong> and not sign a new one.</li>
+            <li><strong>On the day the contract ends, have city staff shut every Flock camera down:</strong> cut the power wherever the city supplies it, and cover each camera so it cannot read a plate, the way <a href="national.html#knox-county-cancel">Knox County</a> crews and the <a href="national.html#st-charles-cancel">St. Charles County</a> police did. Keep them covered until Flock takes them down, and have the Police Department report to Council that every camera is covered. Cities have had to do this. In <a href="national.html#littleton-cancel">Littleton, Massachusetts</a>, Flock turned cameras back on after the town powered them down. In <a href="national.html#dayton-mn-pause">Dayton, Minnesota</a>, Flock put two cameras back into service without the city’s approval. At <a href="national.html#elgin-cc-cancel">Elgin Community College</a>, workers repeatedly removed the covers staff had put on.</li>
+            <li><strong>Give Flock 30 days after the contract ends to remove its cameras</strong>, the same deadline <a href="national.html#knox-county-cancel">Knox County</a> set. If any are still up after that, have city staff take them down and hold them for Flock to pick up. In <a href="national.html#white-county-cancel">White County</a>, the cameras stayed up after the vote to end the contract, and the commission chair said they were likely still collecting data.</li>
+            <li><strong>State on the record what happens to the plate data</strong> Flock has already collected in Crossville.</li>
+            <li><strong>Hold a public hearing and a recorded vote</strong> before the city buys, renews, or expands any license-plate reader or similar surveillance system.</li>
+          </ol>
+          <p class="petition-hands-off"><strong>Covering and removing the cameras is a job for the City of Crossville or Flock Safety only.</strong> This petition asks the city to do it. It does not ask residents to do anything to a camera.</p>
+        </div>
+
+        <div class="petition-warning" role="note">
+          <p><strong>Do not touch the cameras.</strong> Do not cover, bag, block, move, damage, or climb to any Flock camera or pole. The cameras are Flock’s property, and only city staff or Flock should handle them. Tampering with them can be a crime, and it would hurt this effort. CrossvillePrivacy.org does not support or encourage anyone other than the City of Crossville or Flock Safety touching these cameras.</p>
+          <p>The lawful way to get them covered and removed is to sign, speak at council meetings, and contact your council members.</p>
+        </div>
+
+        <h2>Sign</h2>
+        <form id="petition-form" class="petition-form" novalidate
+              data-endpoint="https://crossville-petition.crossvilleprivacy.workers.dev"
+              data-sitekey="0x4AAAAAAGvOC9ylZ6wYTEP8">
+          <div>
+            <label for="p-name">Full name</label>
+            <input id="p-name" name="name" type="text" autocomplete="name" required minlength="3" maxlength="100" />
+          </div>
+          <div>
+            <label for="p-address">Street address <span class="hint">Council gives more weight to signers it can tell are local.</span></label>
+            <input id="p-address" name="address" type="text" autocomplete="street-address" required minlength="5" maxlength="200" />
+          </div>
+          <div>
+            <label for="p-zip">ZIP code</label>
+            <input id="p-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" required pattern="\d{5}" maxlength="5" />
+          </div>
+          <fieldset>
+            <legend>Where do you live?</legend>
+            <label class="choice"><input type="radio" name="area" value="city" required /> Inside Crossville city limits</label>
+            <label class="choice"><input type="radio" name="area" value="county" /> Cumberland County, outside the city</label>
+            <label class="choice"><input type="radio" name="area" value="other" /> Somewhere else</label>
+          </fieldset>
+          <div class="petition-trap" aria-hidden="true">
+            <label for="p-website">Leave this empty</label>
+            <input id="p-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <label class="choice"><input type="checkbox" name="consent" required /> I understand my name and address will be given to the Crossville City Council with this petition.</label>
+          <div id="petition-turnstile"></div>
+          <div><button type="submit" class="btn btn-primary">Sign the petition</button></div>
+        </form>
+        <p id="petition-status" class="petition-status" role="status" aria-live="polite" tabindex="-1"></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="petition-privacy">
+      <div class="wrap">
+        <h2 id="petition-privacy">What happens to your information</h2>
+        <ul>
+          <li>Your name, street address, ZIP, and where you live go to the Crossville City Council with the petition. Once the city has it, it can become a public record.</li>
+          <li>No names are posted on this site.</li>
+          <li>Nothing is sold or shared with anyone else.</li>
+          <li>No IP address or browser information is saved with your signature. Cloudflare runs the spam check and stores the signatures.</li>
+          <li>The signature list is deleted within 30 days after the petition is delivered.</li>
+        </ul>
+        <p>Questions or want your signature removed? Email <a href="mailto:info@crossvilleprivacy.org">info@crossvilleprivacy.org</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-about"><strong>CrossvillePrivacy.org</strong> is independent, resident-run research. It is not affiliated with the City of Crossville, Cumberland County, the State of Tennessee, or Flock Safety. Nothing on this site is legal advice.</p>
+      <p class="footer-about"><strong>No illegal activity.</strong> This site and its maintainers do not condone, encourage, or support vandalism, property damage, trespassing, or any other illegal activity. Such actions are counterproductive, undermine legitimate civic engagement, and hurt the cause of privacy advocacy. The goal is informed public debate and lawful participation in local government — nothing more.</p>
+      <p class="footer-contact">Contact: <a href="mailto:info@crossvilleprivacy.org">info@crossvilleprivacy.org</a> · Corrections welcome</p>
+    </div>
+  </footer>
+
+  <script src="assets/campaign-ux.js?v=20261005-election-banner" defer></script>
+  <script src="assets/site-search.js?v=20260910-resources"></script>
+  <script src="assets/petition.js?v=20261214e" defer></script>
+</body>
+</html>
