@@ -652,5 +652,31 @@
     "Lawsuit_Filed": "Y",
     "Primary_Source_URL": "https://www.hallandlampros.com/blog/class-action-lawsuit-against-flock-safety-and-coweta-county/",
     "Public_KPI_Exclude": false
+  },
+  {
+    "ID": 49,
+    "Incident_Date": "2026-07-29",
+    "Incident_Year": 2026,
+    "City": "Richmond",
+    "State": "VA",
+    "Technology_Category": "ALPR",
+    "Technology": "Flock Vehicle Fingerprint (make/model/color search)",
+    "Vendor": "Flock Safety",
+    "Lawsuit_Filed": "N",
+    "Primary_Source_URL": "https://www.atlantanewsfirst.com/2026/12/07/weve-just-gotta-go-by-what-it-says-flock-says-alerts-are-just-leads-police-keep-treating-them-fact/",
+    "Public_KPI_Exclude": false
+  },
+  {
+    "ID": 50,
+    "Incident_Date": "2026-09-27",
+    "Incident_Year": 2026,
+    "City": "Gunnison",
+    "State": "CO",
+    "Technology_Category": "ALPR",
+    "Technology": "Flock stolen-vehicle hotlist alert (misread plate)",
+    "Vendor": "Flock Safety",
+    "Lawsuit_Filed": "N",
+    "Primary_Source_URL": "https://www.valleynewslive.com/2026/12/07/mom-2-teens-their-way-home-pulled-over-gunpoint-after-false-flock-alert/",
+    "Public_KPI_Exclude": false
   }
 ]

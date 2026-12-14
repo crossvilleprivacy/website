@@ -1,7 +1,7 @@
 {
   "title": "Flock municipal cancellations & non-renewals catalog",
   "subtitle": "Cities and agencies that terminated, did not renew, let expire, suspended, or rescinded Flock Safety ALPR contracts",
-  "compiled": "2026-12-07",
+  "compiled": "2026-12-14",
   "scope_note": "Index of catalogued municipal/agency actions for the on-site lookup table. Full writeups live on national.html. Not a complete national census. Older aggregator tallies (for example a May 2026 82-contract count) can be smaller than this list.",
   "records": [
     {
@@ -440,7 +440,7 @@
       "Primary_Source_URL": "https://www.businessinsider.com/flock-safety-cameras-police-departments-lapd-2026-7",
       "Secondary_Source_URL": "https://www.cnet.com/news/privacy/los-angeles-lapd-flock-safety-surveillance-cameras-privacy/",
       "Verification_Status": "Verified major press",
-      "Incomplete_Exit_Notes": "May renegotiate; not necessarily a permanent ban."
+      "Incomplete_Exit_Notes": "City Council voted 14-0 Dec. 9, 2026 (CF 26-0803) for no new Flock contracts and an LAPD removal plan; no removal date set."
     },
     {
       "Case_ID": "CAN-2026-017",
@@ -4629,7 +4629,7 @@
       "State": "WI",
       "Action_Type": "Terminated",
       "Action_Date": "2026-10-23",
-      "Camera_Count": null,
+      "Camera_Count": 8,
       "Spotlight": "Y",
       "Public_Backlash_Cited": "Y",
       "Primary_Reasons": "Network accountability; other agencies lack comparable oversight policies",
@@ -4637,7 +4637,7 @@
       "Primary_Source_URL": "https://www.weau.com/2026/10/23/la-crosse-police-department-ending-flock-safety-camera-contract/",
       "Secondary_Source_URL": "https://www.wxow.com/news/top-stories/la-crosse-committee-advances-resolution-to-terminate-flock-safety-contract/article_feaa6fd9-110a-40b0-9ffa-96423a6e5ce2.html",
       "Verification_Status": "Verified local TV",
-      "Incomplete_Exit_Notes": "PD announced ending the contract Oct. 23, 2026. WXOW reported the Finance and Personnel Committee voted unanimously Dec. 3 to advance a resolution ending the contract and removing the cameras within 30 days; full council vote pending."
+      "Incomplete_Exit_Notes": "Full Common Council voted unanimously Dec. 10, 2026 to end the contract; cameras to be removed or covered within 30 days (WEAU)."
     },
     {
       "Case_ID": "CAN-2026-315",
@@ -5098,7 +5098,8 @@
       "Summary": "GV Wire reported Nov. 6, 2026 that Fresno will drop Flock when its contract ends in February 2027. Police Chief Mindy Casto said a city audit found a Flock software update had let other agencies search Fresno data, including for immigration-related reasons, and Flock acknowledged unintended sharing. The 2024 deal covered 80 plate readers and 58 video cameras. Council is weighing an Axon replacement. California Fresno.",
       "Primary_Source_URL": "https://gvwire.com/2026/11/06/fresno-will-drop-flock-contract-over-data-sharing-privacy-concerns/",
       "Verification_Status": "Verified local press",
-      "Incomplete_Exit_Notes": "Flock runs until February 2027. City is weighing a new plate-reader vendor."
+      "Incomplete_Exit_Notes": "Council approved an Axon contract with 88 ALPRs Dec. 3, 2026 to replace Flock; Flock cameras come down February 2027 (GV Wire).",
+      "Secondary_Source_URL": "https://gvwire.com/2026/12/04/fresno-council-greenlights-28-million-axon-contract-including-alprs/"
     },
     {
       "Case_ID": "CAN-2026-345",
@@ -5127,6 +5128,36 @@
       "Primary_Source_URL": "https://panolawatchman.com/2026/12/04/panola-county-commissioners-vote-unanimously-to-cancel-flock-camera-agreement/",
       "Verification_Status": "Verified local press",
       "Incomplete_Exit_Notes": "30-day notice authorized; removal date and camera count not reported."
+    },
+    {
+      "Case_ID": "CAN-2026-347",
+      "Jurisdiction": "Brunswick County",
+      "State": "NC",
+      "Action_Type": "Terminated",
+      "Action_Date": "2026-12-07",
+      "Camera_Count": 15,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Misuse concerns, including a former deputy charged with ALPR misuse",
+      "Summary": "Port City Daily reported that on Dec. 7, 2026, the Brunswick County Board of Commissioners voted 3-2 to cancel the county Flock contract ($25,000 for eight readers; 15 in place countywide). The county will notify Flock to begin removal. Staff to report on the separate Axon contract in January.",
+      "Primary_Source_URL": "https://portcitydaily.com/local-news/2026/12/07/flock-contract-canceled-in-brunswick-county/",
+      "Verification_Status": "Verified local press",
+      "Incomplete_Exit_Notes": "No removal date announced."
+    },
+    {
+      "Case_ID": "CAN-2026-348",
+      "Jurisdiction": "Beaufort",
+      "State": "SC",
+      "Action_Type": "Suspended",
+      "Action_Date": "2026-12-08",
+      "Camera_Count": null,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Contract signed by police chief without council approval; council review",
+      "Summary": "South Carolina Public Radio reported that on Dec. 8, 2026, Beaufort City Council voted 3-2 to suspend Flock operations for four months (data collection, database access, outside sharing) while it reviews how the contract was approved. A motion to end the contract and delete data failed.",
+      "Primary_Source_URL": "https://www.southcarolinapublicradio.org/sc-news/2026-12-11/beaufort-suspends-flock-cameras-as-council-questions-how-the-contract-was-approved",
+      "Verification_Status": "Verified public media",
+      "Incomplete_Exit_Notes": "Four-month suspension; contract stays in place; council to revisit."
     }
   ]
 }

@@ -1,9 +1,24 @@
 {
-  "as_of": "2026-12-07",
-  "as_of_long": "December 7, 2026",
-  "as_of_short": "Dec. 7, 2026",
-  "record_count": 22,
+  "as_of": "2026-12-14",
+  "as_of_long": "December 14, 2026",
+  "as_of_short": "Dec. 14, 2026",
+  "record_count": 23,
   "records": [
+    {
+      "Kind": "watch",
+      "Kind_Label": "Watch",
+      "Place": "Blount County",
+      "State": "TN",
+      "What": "Commission workshop votes 15–4 to seek a 2028 referendum on county funding for the sheriff’s Flock cameras; formal vote Dec. 17",
+      "Date": "2026-12-10",
+      "Date_Label": "Dec. 10, 2026",
+      "ID": "—",
+      "Writeup": "#blount-flock-referendum",
+      "Source_URL": "https://www.wvlt.tv/2026/12/11/blount-county-voters-could-decide-county-funding-sheriffs-office-use-flock-cameras/",
+      "Source_URLs": [
+        "https://www.wvlt.tv/2026/12/11/blount-county-voters-could-decide-county-funding-sheriffs-office-use-flock-cameras/"
+      ]
+    },
     {
       "Kind": "watch",
       "Kind_Label": "Watch",
