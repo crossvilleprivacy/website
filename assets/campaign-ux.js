@@ -14,15 +14,15 @@
   var OFFICIALS_TO =
     "info@crossvilletn.gov,valerie.hale@crossvilletn.gov,jessie.brooks@crossvilletn.gov";
 
-  /* Broader To: line for the September agenda letter (Fox has no published city email). */
+  /* Broader To: line for the January non-renewal letter (Fox, Wyatt, and Kelsey have no published city email; City Hall forwards). */
   var AGENDA_LETTER_TO =
-    "info@crossvilletn.gov,rj.crawford@crossvilletn.gov,art.gernt@crossvilletn.gov," +
+    "info@crossvilletn.gov,rj.crawford@crossvilletn.gov," +
     "mike.turner@crossvilletn.gov,valerie.hale@crossvilletn.gov,jessie.brooks@crossvilletn.gov";
 
   var SHORT_SUBJECT = "Cancel Crossville Flock cameras";
 
   var AGENDA_SUBJECT =
-    "September agenda: recorded vote on canceling Crossville Flock cameras";
+    "January agenda: send Flock written notice of non-renewal";
 
   var SHORT_BODY =
     "I support public safety and privacy.\n\n" +
@@ -32,25 +32,23 @@
     "(who searched, what, why, hits, sharing), a written search policy, and a public camera map.";
 
   var FULL_LETTER =
-    "Mayor Crawford, Mayor Pro-tem Gernt, Councilmembers Turner and Fox, " +
+    "Mayor Crawford, Mayor Pro-tem Fox, Councilmembers Turner, Wyatt, and Kelsey, " +
     "City Manager Hale, and Chief Brooks:\n\n" +
     "I am a Crossville resident writing about the City's Flock Safety cameras.\n\n" +
-    "I am writing to request that the following item be placed on the next work-session " +
-    "agenda for discussion and the next regular City Council agenda for a recorded " +
-    "yes-or-no vote:\n\n" +
-    "Motion: Direct the City Manager and Police Department to give timely written notice of " +
-    "non-renewal, cancel Crossville's Flock Safety contract at the earliest lawful date, " +
-    "and remove all Flock cameras from City property.\n\n" +
-    "The 2022 vendor quote listed a start date of August 26, 2022. This site has not seen " +
-    "a published live contract or notice-to-cancel deadline. Residents deserve a public, " +
-    "on-the-record decision before any renewal, not an automatic renewal that skips a " +
-    "public vote.\n\n" +
-    "If Council will not cancel, I ask that you still take a recorded vote on whether to " +
-    "renew, with no automatic renewal that skips a public vote.\n\n" +
+    "The City's signed Flock agreement renews on its own for two more years unless the City " +
+    "gives written notice at least 30 days before the current term ends in February 2027. " +
+    "I ask that the following item be placed on the January work-session agenda for " +
+    "discussion and the January regular City Council agenda for a recorded yes-or-no vote:\n\n" +
+    "Motion: Direct the City Manager to give Flock Safety timely written notice of " +
+    "non-renewal, let the contract end at the close of its current term, and have Flock " +
+    "remove all Flock cameras from City property.\n\n" +
+    "Residents deserve a public, on-the-record decision, not an automatic renewal that " +
+    "skips a public vote. If Council will not end the contract, I ask that you still take " +
+    "a recorded vote on whether to renew.\n\n" +
     "Please confirm in writing:\n" +
-    "1. Whether this will be placed on the September agendas; and\n" +
-    "2. The last date by which the City must give notice to prevent automatic renewal.\n\n" +
-    "I will attend the next council meetings and ask for this vote during public comment.\n\n" +
+    "1. Whether this will be placed on the January agendas; and\n" +
+    "2. The exact date by which the City must give notice to prevent automatic renewal.\n\n" +
+    "I will attend the January meetings and ask for this vote during public comment.\n\n" +
     "Thank you for your time and for a clear written response.";
 
   var SPOKEN_LINE =
