@@ -3,6 +3,14 @@
   "records": [
     {
       "Kind": "watch",
+      "Place": "Knox County",
+      "What": "Commission votes Dec. 21 on a 10-year, $21.6M Axon contract for the sheriff (R-26-12-301): car and body cameras, Tasers, plate reading, drones. Advocates ask for a no vote or delay.",
+      "Date": "2026-12-19",
+      "Writeup": "#knox-axon-vote",
+      "Source_URL": "https://axonaxoff.org/"
+    },
+    {
+      "Kind": "watch",
       "Place": "Crossville",
       "What": "Mayor moved to cancel and remove seven cameras. Motion died with no second. Cameras stay. Council sworn in Dec. 8 decides on renewal; the contract renews for two years unless the city sends notice 30 days before it ends in Feb. 2027.",
       "Date": "2026-10-13",
@@ -76,10 +84,10 @@
     {
       "Kind": "watch",
       "Place": "Blount County",
-      "What": "Commission workshop votes 15–4 to seek a 2028 referendum on county funding for the sheriff’s Flock cameras; formal vote Dec. 17",
-      "Date": "2026-12-10",
+      "What": "Commission voted 15-5 on Dec. 17 to ask state lawmakers for an August 2028 referendum on county funding for license-plate readers. Request only; cameras stay on.",
+      "Date": "2026-12-17",
       "Writeup": "#blount-flock-referendum",
-      "Source_URL": "https://www.wvlt.tv/2026/12/11/blount-county-voters-could-decide-county-funding-sheriffs-office-use-flock-cameras/"
+      "Source_URL": "https://www.yahoo.com/news/politics/articles/blount-county-passes-resolution-requesting-015000352.html"
     }
   ]
 }

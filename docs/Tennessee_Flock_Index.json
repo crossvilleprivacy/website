@@ -1,22 +1,37 @@
 {
-  "as_of": "2026-12-14",
-  "as_of_long": "December 14, 2026",
-  "as_of_short": "Dec. 14, 2026",
-  "record_count": 23,
+  "as_of": "2026-12-20",
+  "as_of_long": "December 20, 2026",
+  "as_of_short": "Dec. 20, 2026",
+  "record_count": 24,
   "records": [
+    {
+      "Kind": "watch",
+      "Kind_Label": "Watch",
+      "Place": "Knox County",
+      "State": "TN",
+      "What": "Commission votes Dec. 21 on a 10-year, $21.6M Axon contract for the sheriff (R-26-12-301): car and body cameras, Tasers, plate reading, drones. Advocates ask for a no vote or delay.",
+      "Date": "2026-12-19",
+      "Date_Label": "Dec. 19, 2026",
+      "ID": "—",
+      "Writeup": "#knox-axon-vote",
+      "Source_URL": "https://axonaxoff.org/",
+      "Source_URLs": [
+        "https://axonaxoff.org/"
+      ]
+    },
     {
       "Kind": "watch",
       "Kind_Label": "Watch",
       "Place": "Blount County",
       "State": "TN",
-      "What": "Commission workshop votes 15–4 to seek a 2028 referendum on county funding for the sheriff’s Flock cameras; formal vote Dec. 17",
-      "Date": "2026-12-10",
-      "Date_Label": "Dec. 10, 2026",
+      "What": "Commission voted 15-5 on Dec. 17 to ask state lawmakers for an August 2028 referendum on county funding for license-plate readers. Request only; cameras stay on.",
+      "Date": "2026-12-17",
+      "Date_Label": "Dec. 17, 2026",
       "ID": "—",
       "Writeup": "#blount-flock-referendum",
-      "Source_URL": "https://www.wvlt.tv/2026/12/11/blount-county-voters-could-decide-county-funding-sheriffs-office-use-flock-cameras/",
+      "Source_URL": "https://www.yahoo.com/news/politics/articles/blount-county-passes-resolution-requesting-015000352.html",
       "Source_URLs": [
-        "https://www.wvlt.tv/2026/12/11/blount-county-voters-could-decide-county-funding-sheriffs-office-use-flock-cameras/"
+        "https://www.yahoo.com/news/politics/articles/blount-county-passes-resolution-requesting-015000352.html"
       ]
     },
     {

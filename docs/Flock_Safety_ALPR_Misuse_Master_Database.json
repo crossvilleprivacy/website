@@ -1,6 +1,6 @@
 {
   "title": "Flock Safety & ALPR Misuse catalog",
-  "compiled": "2026-12-14",
+  "compiled": "2026-12-20",
   "scope_note": "Index of catalogued incidents for the on-site lookup table and tallies. Full writeups live on national.html. Not a complete national census.",
   "meta": {
     "generated_on": "2026-12-07"
@@ -2632,6 +2632,76 @@
       "Year_Note": "WQRF reported Nov. 12, 2026 that a former Whiteside County sergeant resigned before a planned firing after an internal finding of personal license-plate reader use; referred to Illinois State Police. No charges reported. Sergeant not named on this site.",
       "Outcome_Bucket": "1 Resigned",
       "Personnel_Resigned": 1
+    },
+    {
+      "Case_ID": "FLK-2026-174",
+      "Year": 2026,
+      "State": "GA",
+      "Agency_Jurisdiction": "Atlanta Police Department",
+      "Subject_Officer_Involved": "officers and department staff",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Policy Violation (details not published)",
+      "Documented_Search_Count_Frequency": "Audit of 115,578 searches; misuse counts not published",
+      "Source_URL": "https://www.fox5atlanta.com/news/atlanta-police-flock-camera-audit-5-officers-fired-10-suspended",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2026,
+      "Resolution_Year": 2026,
+      "Year_Note": "FOX 5 Atlanta reported Dec. 14, 2026 that Atlanta PD fired five officers and suspended 10 without pay after a Flock audit; three more resigned under investigation. DA and GBI to decide on charges; none reported. Names not on this site.",
+      "Outcome_Bucket": "5 Terminated, 3 Resigned; 10 Suspended",
+      "Personnel_Terminated": 5,
+      "Personnel_Resigned": 3
+    },
+    {
+      "Case_ID": "FLK-2026-175",
+      "Year": 2026,
+      "State": "GA",
+      "Agency_Jurisdiction": "Tyrone Police Department",
+      "Subject_Officer_Involved": "officer",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Policy Violation (details not published)",
+      "Documented_Search_Count_Frequency": "Not published",
+      "Source_URL": "https://thecitizen.com/2026/12/14/tyrone-police-officer-fired-over-flock-camera-system-misuse/",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2025,
+      "Resolution_Year": 2026,
+      "Year_Note": "The Citizen reported Dec. 14, 2026 that a Tyrone officer was fired after an internal investigation into a Nov. 19, 2026 complaint of unauthorized Flock use in 2025; GBI asked to review. No charges reported.",
+      "Outcome_Bucket": "1 Terminated",
+      "Personnel_Terminated": 1
+    },
+    {
+      "Case_ID": "FLK-2026-176",
+      "Year": 2026,
+      "State": "GA",
+      "Agency_Jurisdiction": "Jones County Sheriff's Office",
+      "Subject_Officer_Involved": "lieutenant",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Policy Violation (details not published)",
+      "Documented_Search_Count_Frequency": "Not published",
+      "Source_URL": "https://www.wsbtv.com/news/local/lieutenant-fired-arrested-over-flock-safety-misuse-sheriffs-office-says/BAFT4PU3JFH6ZIF63HO2NODRCI/",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2026,
+      "Resolution_Year": 2026,
+      "Year_Note": "WSB-TV reported Dec. 17, 2026 that a Jones County sheriff's lieutenant was fired and arrested for allegedly violating Georgia law on ALPR oversight and use after an audit flagged searches; referred to the district attorney.",
+      "Outcome_Bucket": "1 Terminated and Criminally Charged",
+      "Personnel_Terminated": 1,
+      "Personnel_Charged": 1
+    },
+    {
+      "Case_ID": "FLK-2026-177",
+      "Year": 2026,
+      "State": "GA",
+      "Agency_Jurisdiction": "Marietta Police Department (GA)",
+      "Subject_Officer_Involved": "officers",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
+      "Documented_Search_Count_Frequency": "Not published (two policy violations found in an audit review)",
+      "Source_URL": "https://www.wsbtv.com/news/local/cobb-county/metro-officer-fired-over-using-flock-camera-find-car-buy/ZEO2PDIZONB4TLREDL6PJ77ZZE/",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2026,
+      "Resolution_Year": 2026,
+      "Year_Note": "WSB-TV reported Dec. 18, 2026 that Marietta (GA) PD fired one officer and suspended another four days after Flock's audit tool flagged 149 searches; department said neither involved tracking anyone. No charges reported.",
+      "Outcome_Bucket": "1 Terminated; 1 Suspended",
+      "Personnel_Terminated": 1
     }
   ]
 }

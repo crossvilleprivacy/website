@@ -1,7 +1,7 @@
 {
   "title": "Flock municipal cancellations & non-renewals catalog",
   "subtitle": "Cities and agencies that terminated, did not renew, let expire, suspended, or rescinded Flock Safety ALPR contracts",
-  "compiled": "2026-12-14",
+  "compiled": "2026-12-20",
   "scope_note": "Index of catalogued municipal/agency actions for the on-site lookup table. Full writeups live on national.html. Not a complete national census. Older aggregator tallies (for example a May 2026 82-contract count) can be smaller than this list.",
   "records": [
     {
@@ -5158,6 +5158,97 @@
       "Primary_Source_URL": "https://www.southcarolinapublicradio.org/sc-news/2026-12-11/beaufort-suspends-flock-cameras-as-council-questions-how-the-contract-was-approved",
       "Verification_Status": "Verified public media",
       "Incomplete_Exit_Notes": "Four-month suspension; contract stays in place; council to revisit."
+    },
+    {
+      "Case_ID": "CAN-2026-349",
+      "Jurisdiction": "Worthington",
+      "State": "OH",
+      "Action_Type": "Terminated",
+      "Action_Date": "2026-12-14",
+      "Camera_Count": 14,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Privacy, data security, federal access concerns",
+      "Summary": "10TV reported Worthington City Council voted 7-0 on Dec. 14, 2026 to cancel its Flock contract immediately. The city has 14 cameras; the contract was worth about $42,000 and removal costs about $7,000.",
+      "Primary_Source_URL": "https://www.yahoo.com/news/politics/articles/worthington-end-flock-contract-upper-022114856.html",
+      "Verification_Status": "Verified local TV (via Yahoo)"
+    },
+    {
+      "Case_ID": "CAN-2026-350",
+      "Jurisdiction": "Upper Arlington",
+      "State": "OH",
+      "Action_Type": "Paused",
+      "Action_Date": "2026-12-14",
+      "Camera_Count": null,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Council removed Flock funding from 2027 budget",
+      "Summary": "10TV reported Upper Arlington City Council voted 6-1 on Dec. 14, 2026 to end funding for its Flock cameras. The city said the 2027 budget removes funding for the contract's last two years and pauses its ALPR program; it plans another look at ALPRs in 2027.",
+      "Primary_Source_URL": "https://www.yahoo.com/news/politics/articles/worthington-end-flock-contract-upper-022114856.html",
+      "Secondary_Source_URL": "https://www.upperarlingtonoh.gov/m/newsflash/home/detail/443",
+      "Verification_Status": "Verified local TV (via Yahoo) + city release",
+      "Incomplete_Exit_Notes": "Pause by defunding; city plans to revisit ALPRs in 2027. Camera removal not announced."
+    },
+    {
+      "Case_ID": "CAN-2026-351",
+      "Jurisdiction": "Sunnyside",
+      "State": "WA",
+      "Action_Type": "Non-renewal",
+      "Action_Date": "2026-12-09",
+      "Camera_Count": 39,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Cost ($102,000 renewal), immigration enforcement and profiling concerns",
+      "Summary": "Apple Valley News Now reported Sunnyside City Council voted 5-2 on Dec. 9, 2026 to end its Flock contract before a Dec. 13 renewal deadline. Renewal would have cost $102,000 for 39 cameras.",
+      "Primary_Source_URL": "https://www.applevalleynewsnow.com/news/sunnyside-votes-to-end-flock-camera-contract/article_823d91e5-9773-4c0b-801b-be3548fe4ca3.html",
+      "Verification_Status": "Verified local TV",
+      "Incomplete_Exit_Notes": "Council said it may revisit; camera removal timing not reported."
+    },
+    {
+      "Case_ID": "CAN-2026-352",
+      "Jurisdiction": "Sand City",
+      "State": "CA",
+      "Action_Type": "Council vote",
+      "Action_Date": "2026-12-15",
+      "Camera_Count": 10,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "N",
+      "Primary_Reasons": "Mass surveillance, privacy, public trust",
+      "Summary": "Monterey County NOW reported Sand City City Council on Dec. 15, 2026 directed staff to return with a plan to end the Flock contract ($32,500 a year since 2023, 10 cameras), possibly after a short extension while the city seeks another ALPR vendor.",
+      "Primary_Source_URL": "https://www.montereycountynow.com/blogs/news_blog/sand-city-city-council-poised-to-eliminate-flock-cameras-due-to-privacy-concerns/article_b80dcdd1-91a9-4ff5-a73f-d1c4824baca5.html",
+      "Verification_Status": "Verified local news",
+      "Incomplete_Exit_Notes": "Direction to staff only; possible six-month extension; city still wants ALPRs from another vendor. Cameras stay for now."
+    },
+    {
+      "Case_ID": "CAN-2026-353",
+      "Jurisdiction": "Colfax",
+      "State": "CA",
+      "Action_Type": "Removal ordered",
+      "Action_Date": "2026-12-09",
+      "Camera_Count": 3,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Privacy and data control",
+      "Summary": "ABC10 and CBS Sacramento reported Colfax City Council voted unanimously Dec. 9, 2026 to have Flock cameras removed from the city. The Placer County Sheriff's Office, which uses them, disagreed but agreed to take them down.",
+      "Primary_Source_URL": "https://www.cbsnews.com/sacramento/news/colfax-first-placer-city-flock-cameras-removal/",
+      "Secondary_Source_URL": "https://www.yahoo.com/news/us/articles/colfax-votes-unanimously-remove-flock-061304835.html",
+      "Verification_Status": "Verified local TV",
+      "Incomplete_Exit_Notes": "Camera count from De-Flock mapping cited by CBS (three in city, one just outside). Removal expected within days of Dec. 17."
+    },
+    {
+      "Case_ID": "CAN-2026-354",
+      "Jurisdiction": "Belle Isle",
+      "State": "FL",
+      "Action_Type": "Suspended",
+      "Action_Date": "2026-12",
+      "Camera_Count": 17,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Privacy, lack of state rules",
+      "Summary": "News 6 reported Dec. 16, 2026 that Belle Isle City Council voted against reactivating its Flock cameras, which had been off for months on the police chief's recommendation. Program paid through June 2027.",
+      "Primary_Source_URL": "https://www.clickorlando.com/news/local/2026/12/16/belle-isle-council-votes-against-reactivating-flock-cameras-amid-privacy-concerns/",
+      "Verification_Status": "Verified local TV",
+      "Incomplete_Exit_Notes": "Cameras stay off; contract continues; council to revisit."
     }
   ]
 }

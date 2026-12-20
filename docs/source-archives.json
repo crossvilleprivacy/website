@@ -1,8 +1,8 @@
 {
   "title": "Archive snapshots of cited sources (Wayback Machine and archive.today)",
-  "as_of": "2026-12-14",
-  "count": 1545,
-  "source_count": 1545,
+  "as_of": "2026-12-20",
+  "count": 1564,
+  "source_count": 1564,
   "archives": {
     "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823": {
       "url": "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823",
@@ -256,6 +256,13 @@
       "captured": "2024-11-22T14:59:37Z",
       "method": "existing"
     },
+    "https://aclu.org/press-releases/aclu-slams-flocks-new-policy-auto-deleting-audit-logs-after-two-years": {
+      "url": "https://aclu.org/press-releases/aclu-slams-flocks-new-policy-auto-deleting-audit-logs-after-two-years",
+      "wayback": "https://web.archive.org/web/20261219154324/https://www.aclu.org/press-releases/aclu-slams-flocks-new-policy-auto-deleting-audit-logs-after-two-years",
+      "timestamp": "20261219154324",
+      "captured": "2026-12-19T15:43:24Z",
+      "method": "existing"
+    },
     "https://alprwatch.org/": {
       "url": "https://alprwatch.org/",
       "wayback": "https://web.archive.org/web/20260907134015/https://alprwatch.org/",
@@ -402,6 +409,13 @@
       "timestamp": "20260801000618",
       "captured": "2026-08-01T00:06:18Z",
       "method": "existing"
+    },
+    "https://axonaxoff.org/": {
+      "url": "https://axonaxoff.org/",
+      "wayback": "https://web.archive.org/web/20261220152921/https://axonaxoff.org/",
+      "timestamp": "20261220152921",
+      "captured": "2026-12-20T15:29:21Z",
+      "method": "save"
     },
     "https://axoncommunityconnect.com/about-communities": {
       "url": "https://axoncommunityconnect.com/about-communities/",
@@ -695,6 +709,13 @@
       "timestamp": "20261007132001",
       "captured": "2026-10-07T13:20:01Z",
       "method": "existing"
+    },
+    "https://commission.knoxcountytn.gov/wp-content/uploads/CommissionAgendaDecember2026.pdf": {
+      "url": "https://commission.knoxcountytn.gov/wp-content/uploads/CommissionAgendaDecember2026.pdf",
+      "wayback": "https://web.archive.org/web/20261220153017/https://commission.knoxcountytn.gov/wp-content/uploads/CommissionAgendaDecember2026.pdf",
+      "timestamp": "20261220153017",
+      "captured": "2026-12-20T15:30:17Z",
+      "method": "save"
     },
     "https://commons.wikimedia.org/wiki/File:Blank_US_Map_(states_only).svg": {
       "url": "https://commons.wikimedia.org/wiki/File:Blank_US_Map_(states_only).svg",
@@ -3187,6 +3208,13 @@
       "captured": "2026-09-11T11:45:31Z",
       "method": "save"
     },
+    "https://thecitizen.com/2026/12/14/tyrone-police-officer-fired-over-flock-camera-system-misuse": {
+      "url": "https://thecitizen.com/2026/12/14/tyrone-police-officer-fired-over-flock-camera-system-misuse/",
+      "wayback": "https://web.archive.org/web/20261217164515/https://thecitizen.com/2026/12/14/tyrone-police-officer-fired-over-flock-camera-system-misuse/",
+      "timestamp": "20261217164515",
+      "captured": "2026-12-17T16:45:15Z",
+      "method": "existing"
+    },
     "https://thedeepdive.ca/leonardo-signaltrace-alpr-device-tracking": {
       "url": "https://thedeepdive.ca/leonardo-signaltrace-alpr-device-tracking/",
       "wayback": "https://web.archive.org/web/20260616225627/https://thedeepdive.ca/leonardo-signaltrace-alpr-device-tracking/",
@@ -4349,6 +4377,13 @@
       "captured": "2026-08-25T12:23:35Z",
       "method": "existing"
     },
+    "https://www.applevalleynewsnow.com/news/sunnyside-votes-to-end-flock-camera-contract/article_823d91e5-9773-4c0b-801b-be3548fe4ca3.html": {
+      "url": "https://www.applevalleynewsnow.com/news/sunnyside-votes-to-end-flock-camera-contract/article_823d91e5-9773-4c0b-801b-be3548fe4ca3.html",
+      "wayback": "https://web.archive.org/web/20261217083925/https://www.applevalleynewsnow.com/news/sunnyside-votes-to-end-flock-camera-contract/article_823d91e5-9773-4c0b-801b-be3548fe4ca3.html",
+      "timestamp": "20261217083925",
+      "captured": "2026-12-17T08:39:25Z",
+      "method": "existing"
+    },
     "https://www.arkansasonline.com/news/2026/aug/07/cabot-halts-use-of-flock-license-plate-readers": {
       "url": "https://www.arkansasonline.com/news/2026/aug/07/cabot-halts-use-of-flock-license-plate-readers/",
       "wayback": "https://web.archive.org/web/20260813143642/https://www.arkansasonline.com/news/2026/aug/07/cabot-halts-use-of-flock-license-plate-readers/",
@@ -4502,6 +4537,13 @@
       "timestamp": "20261209030644",
       "captured": "2026-12-09T03:06:44Z",
       "method": "existing"
+    },
+    "https://www.atlantanewsfirst.com/2026/12/18/audit-finds-2-marietta-police-officers-misused-flock-system": {
+      "url": "https://www.atlantanewsfirst.com/2026/12/18/audit-finds-2-marietta-police-officers-misused-flock-system/",
+      "wayback": "https://web.archive.org/web/20261220152546/https://www.atlantanewsfirst.com/2026/12/18/audit-finds-2-marietta-police-officers-misused-flock-system/",
+      "timestamp": "20261220152546",
+      "captured": "2026-12-20T15:25:46Z",
+      "method": "save"
     },
     "https://www.atlasofsurveillance.org/a/TN0180100ALPR": {
       "url": "https://www.atlasofsurveillance.org/a/TN0180100ALPR",
@@ -5186,6 +5228,13 @@
       "captured": "2026-08-07T09:23:58Z",
       "method": "existing"
     },
+    "https://www.cbsnews.com/sacramento/news/colfax-first-placer-city-flock-cameras-removal": {
+      "url": "https://www.cbsnews.com/sacramento/news/colfax-first-placer-city-flock-cameras-removal/",
+      "wayback": "https://web.archive.org/web/20261218081732/https://www.cbsnews.com/sacramento/news/colfax-first-placer-city-flock-cameras-removal/",
+      "timestamp": "20261218081732",
+      "captured": "2026-12-18T08:17:32Z",
+      "method": "existing"
+    },
     "https://www.cbsnews.com/sacramento/news/grass-valley-police-indefinitely-suspend-flock-license-plate-cameras": {
       "url": "https://www.cbsnews.com/sacramento/news/grass-valley-police-indefinitely-suspend-flock-license-plate-cameras/",
       "wayback": "https://web.archive.org/web/20260814012803/https://www.cbsnews.com/sacramento/news/grass-valley-police-indefinitely-suspend-flock-license-plate-cameras/",
@@ -5401,6 +5450,13 @@
       "wayback": "https://web.archive.org/web/20260808025229/https://www.clickorlando.com/news/local/2026/07/24/central-florida-sheriff-suspends-flock-cameras-after-scandal-involving-detective/",
       "timestamp": "20260808025229",
       "captured": "2026-08-08T02:52:29Z",
+      "method": "existing"
+    },
+    "https://www.clickorlando.com/news/local/2026/12/16/belle-isle-council-votes-against-reactivating-flock-cameras-amid-privacy-concerns": {
+      "url": "https://www.clickorlando.com/news/local/2026/12/16/belle-isle-council-votes-against-reactivating-flock-cameras-amid-privacy-concerns/",
+      "wayback": "https://web.archive.org/web/20261218104834/https://www.clickorlando.com/news/local/2026/12/16/belle-isle-council-votes-against-reactivating-flock-cameras-amid-privacy-concerns/",
+      "timestamp": "20261218104834",
+      "captured": "2026-12-18T10:48:34Z",
       "method": "existing"
     },
     "https://www.clickorlando.com/traffic/2026/06/10/woman-wrongly-jailed-in-i-4-deadly-crash-files-lawsuit-against-florida-highway-patrol": {
@@ -6178,6 +6234,13 @@
       "wayback": "https://web.archive.org/web/20260813171723/https://www.fox5atlanta.com/news/atlanta-police-auditing-use-flock-license-plate-reader-system",
       "timestamp": "20260813171723",
       "captured": "2026-08-13T17:17:23Z",
+      "method": "existing"
+    },
+    "https://www.fox5atlanta.com/news/atlanta-police-flock-camera-audit-5-officers-fired-10-suspended": {
+      "url": "https://www.fox5atlanta.com/news/atlanta-police-flock-camera-audit-5-officers-fired-10-suspended",
+      "wayback": "https://web.archive.org/web/20261219101307/https://www.fox5atlanta.com/news/atlanta-police-flock-camera-audit-5-officers-fired-10-suspended",
+      "timestamp": "20261219101307",
+      "captured": "2026-12-19T10:13:07Z",
       "method": "existing"
     },
     "https://www.fox5atlanta.com/news/braselton-officer-ousted-after-internal-audit-uncovers-flock-camera-misuse": {
@@ -7492,6 +7555,13 @@
       "captured": "2026-07-06T13:50:23Z",
       "method": "existing"
     },
+    "https://www.local3news.com/local-news/local-3-investigates/local-3-investigates-800-miles-away-houston-police-is-the-top-searcher-of-walker-county/article_735ef12d-bf27-4de3-ac17-7ca3d69c3dad.html": {
+      "url": "https://www.local3news.com/local-news/local-3-investigates/local-3-investigates-800-miles-away-houston-police-is-the-top-searcher-of-walker-county/article_735ef12d-bf27-4de3-ac17-7ca3d69c3dad.html",
+      "wayback": "https://web.archive.org/web/20261219044038/https://www.local3news.com/local-news/local-3-investigates/local-3-investigates-800-miles-away-houston-police-is-the-top-searcher-of-walker-county/article_735ef12d-bf27-4de3-ac17-7ca3d69c3dad.html",
+      "timestamp": "20261219044038",
+      "captured": "2026-12-19T04:40:38Z",
+      "method": "existing"
+    },
     "https://www.lowellsun.com/2026/07/31/littleton-claims-flock-reactivated-its-cameras-without-notifying-the-town": {
       "url": "https://www.lowellsun.com/2026/07/31/littleton-claims-flock-reactivated-its-cameras-without-notifying-the-town/",
       "wayback": "https://web.archive.org/web/20260812180728/https://www.lowellsun.com/2026/07/31/littleton-claims-flock-reactivated-its-cameras-without-notifying-the-town/",
@@ -7637,6 +7707,13 @@
       "wayback": "https://web.archive.org/web/20260924154459/https://www.montereycountynow.com/blogs/news_blog/county-supervisors-vote-to-take-down-all-sheriffs-flock-cameras/article_b7cfff00-8f45-4fdb-bd98-c8e86f0d02c9.html",
       "timestamp": "20260924154459",
       "captured": "2026-09-24T15:44:59Z",
+      "method": "existing"
+    },
+    "https://www.montereycountynow.com/blogs/news_blog/sand-city-city-council-poised-to-eliminate-flock-cameras-due-to-privacy-concerns/article_b80dcdd1-91a9-4ff5-a73f-d1c4824baca5.html": {
+      "url": "https://www.montereycountynow.com/blogs/news_blog/sand-city-city-council-poised-to-eliminate-flock-cameras-due-to-privacy-concerns/article_b80dcdd1-91a9-4ff5-a73f-d1c4824baca5.html",
+      "wayback": "https://web.archive.org/web/20261219130747/https://www.montereycountynow.com/blogs/news_blog/sand-city-city-council-poised-to-eliminate-flock-cameras-due-to-privacy-concerns/article_b80dcdd1-91a9-4ff5-a73f-d1c4824baca5.html",
+      "timestamp": "20261219130747",
+      "captured": "2026-12-19T13:07:47Z",
       "method": "existing"
     },
     "https://www.montrosepress.com/news/gunnison-pulls-the-plug-on-flock-cameras-citing-dissatisfaction-sunday-traffic-stop/article_0480a99f-4d75-4eae-b53a-3073bff3558c.html": {
@@ -9003,6 +9080,20 @@
       "captured": "2026-06-07T05:39:43Z",
       "method": "existing"
     },
+    "https://www.upperarlingtonoh.gov/m/newsflash/home/detail/443": {
+      "url": "https://www.upperarlingtonoh.gov/m/newsflash/home/detail/443",
+      "wayback": "https://web.archive.org/web/20261220152753/https://www.upperarlingtonoh.gov/m/newsflash/home/detail/443",
+      "timestamp": "20261220152753",
+      "captured": "2026-12-20T15:27:53Z",
+      "method": "save"
+    },
+    "https://www.usatoday.com/story/news/investigations/2026/12/18/off-duty-officers-flock-misuse/93263239007": {
+      "url": "https://www.usatoday.com/story/news/investigations/2026/12/18/off-duty-officers-flock-misuse/93263239007/",
+      "wayback": "https://web.archive.org/web/20261218155259/https://www.usatoday.com/story/news/investigations/2026/12/18/off-duty-officers-flock-misuse/93263239007/",
+      "timestamp": "20261218155259",
+      "captured": "2026-12-18T15:52:59Z",
+      "method": "existing"
+    },
     "https://www.usatoday.com/story/news/nation/2026/08/13/flock-cameras-update-after-police-abuse-scandals/91272776007": {
       "url": "https://www.usatoday.com/story/news/nation/2026/08/13/flock-cameras-update-after-police-abuse-scandals/91272776007/",
       "wayback": "https://web.archive.org/web/20260814223319/https://www.usatoday.com/story/news/nation/2026/08/13/flock-cameras-update-after-police-abuse-scandals/91272776007/",
@@ -9988,6 +10079,13 @@
       "captured": "2026-10-09T14:32:15Z",
       "method": "wayback-save"
     },
+    "https://www.wsbtv.com/news/local/cobb-county/metro-officer-fired-over-using-flock-camera-find-car-buy/ZEO2PDIZONB4TLREDL6PJ77ZZE": {
+      "url": "https://www.wsbtv.com/news/local/cobb-county/metro-officer-fired-over-using-flock-camera-find-car-buy/ZEO2PDIZONB4TLREDL6PJ77ZZE/",
+      "wayback": "https://web.archive.org/web/20261220154202/https://www.wsbtv.com/news/local/cobb-county/metro-officer-fired-over-using-flock-camera-find-car-buy/ZEO2PDIZONB4TLREDL6PJ77ZZE/",
+      "timestamp": "20261220154202",
+      "captured": "2026-12-20T15:42:02Z",
+      "method": "save"
+    },
     "https://www.wsbtv.com/news/local/coweta-county/3-former-sheriffs-office-employees-accused-misusing-flock-safety-system-after-audit/SJDDJ7KLBRE7BMVSXA2JU2HPGM": {
       "url": "https://www.wsbtv.com/news/local/coweta-county/3-former-sheriffs-office-employees-accused-misusing-flock-safety-system-after-audit/SJDDJ7KLBRE7BMVSXA2JU2HPGM/",
       "wayback": "https://web.archive.org/web/20260805113820/https://www.wsbtv.com/news/local/coweta-county/3-former-sheriffs-office-employees-accused-misusing-flock-safety-system-after-audit/SJDDJ7KLBRE7BMVSXA2JU2HPGM/",
@@ -10021,6 +10119,13 @@
       "wayback": "https://web.archive.org/web/20260801054923/https://www.wsbtv.com/news/local/gwinnett-residents-demand-county-cancel-flock-cameras-contract/KQAYREBIIRBRVP2HVQFJMN5GWA/",
       "timestamp": "20260801054923",
       "captured": "2026-08-01T05:49:23Z",
+      "method": "existing"
+    },
+    "https://www.wsbtv.com/news/local/lieutenant-fired-arrested-over-flock-safety-misuse-sheriffs-office-says/BAFT4PU3JFH6ZIF63HO2NODRCI": {
+      "url": "https://www.wsbtv.com/news/local/lieutenant-fired-arrested-over-flock-safety-misuse-sheriffs-office-says/BAFT4PU3JFH6ZIF63HO2NODRCI/",
+      "wayback": "https://web.archive.org/web/20261217221138/https://www.wsbtv.com/news/local/lieutenant-fired-arrested-over-flock-safety-misuse-sheriffs-office-says/BAFT4PU3JFH6ZIF63HO2NODRCI/",
+      "timestamp": "20261217221138",
+      "captured": "2026-12-17T22:11:38Z",
       "method": "existing"
     },
     "https://www.wsbtv.com/news/local/paulding-county/ex-911-director-arrested-misusing-flock-camera/SK2OPFQWFJAQBFH3SEUIZJ63FE": {
@@ -10485,6 +10590,13 @@
       "captured": "2026-08-16T17:52:45Z",
       "method": "save"
     },
+    "https://www.yahoo.com/news/politics/articles/blount-county-passes-resolution-requesting-015000352.html": {
+      "url": "https://www.yahoo.com/news/politics/articles/blount-county-passes-resolution-requesting-015000352.html",
+      "wayback": "https://web.archive.org/web/20261220152832/https://www.yahoo.com/news/politics/articles/blount-county-passes-resolution-requesting-015000352.html",
+      "timestamp": "20261220152832",
+      "captured": "2026-12-20T15:28:32Z",
+      "method": "save"
+    },
     "https://www.yahoo.com/news/politics/articles/boots-subarus-local-officials-backlash-180000118.html": {
       "url": "https://www.yahoo.com/news/politics/articles/boots-subarus-local-officials-backlash-180000118.html",
       "wayback": "https://web.archive.org/web/20260811124256/https://www.yahoo.com/news/politics/articles/boots-subarus-local-officials-backlash-180000118.html",
@@ -10511,6 +10623,27 @@
       "wayback": "https://web.archive.org/web/20260821115155/https://www.yahoo.com/news/politics/articles/sullivan-county-commission-votes-not-030722045.html",
       "timestamp": "20260821115155",
       "captured": "2026-08-21T11:51:55Z",
+      "method": "save"
+    },
+    "https://www.yahoo.com/news/politics/articles/worthington-end-flock-contract-upper-022114856.html": {
+      "url": "https://www.yahoo.com/news/politics/articles/worthington-end-flock-contract-upper-022114856.html",
+      "wayback": "https://web.archive.org/web/20261220154509/https://www.yahoo.com/news/politics/articles/worthington-end-flock-contract-upper-022114856.html",
+      "timestamp": "20261220154509",
+      "captured": "2026-12-20T15:45:09Z",
+      "method": "save"
+    },
+    "https://www.yahoo.com/news/us/articles/colfax-votes-unanimously-remove-flock-061304835.html": {
+      "url": "https://www.yahoo.com/news/us/articles/colfax-votes-unanimously-remove-flock-061304835.html",
+      "wayback": "https://web.archive.org/web/20261220154311/https://www.yahoo.com/news/us/articles/colfax-votes-unanimously-remove-flock-061304835.html",
+      "timestamp": "20261220154311",
+      "captured": "2026-12-20T15:43:11Z",
+      "method": "save"
+    },
+    "https://www.yahoo.com/news/us/articles/flock-plans-delete-search-data-001125038.html": {
+      "url": "https://www.yahoo.com/news/us/articles/flock-plans-delete-search-data-001125038.html",
+      "wayback": "https://web.archive.org/web/20261220152641/https://www.yahoo.com/news/us/articles/flock-plans-delete-search-data-001125038.html",
+      "timestamp": "20261220152641",
+      "captured": "2026-12-20T15:26:41Z",
       "method": "save"
     },
     "https://www.yahoo.com/news/us/articles/florida-cop-charged-flock-misuse-191228771.html": {
