@@ -2,7 +2,7 @@
   "as_of": "2026-12-22",
   "as_of_long": "December 22, 2026",
   "as_of_short": "Dec. 22, 2026",
-  "record_count": 24,
+  "record_count": 25,
   "records": [
     {
       "Kind": "watch",
@@ -287,6 +287,22 @@
       "Source_URLs": [
         "https://theucnow.com/2026/07/20/white-county-reverses-course-on-ai-surveillance-cameras/",
         "https://theucnow.com/2026/06/15/white-county-commissioners-reject-camera-funding/"
+      ]
+    },
+    {
+      "Kind": "misuse",
+      "Kind_Label": "Misuse",
+      "Place": "Harriman Police Department (TN)",
+      "State": "TN",
+      "What": "1 employee investigated by the department (case closed)",
+      "Date": "2026",
+      "Date_Label": "2026",
+      "ID": "FLK-2026-179",
+      "Case_ID": "FLK-2026-179",
+      "Writeup": "",
+      "Source_URL": "https://www.themountainpress.com/roane/news/whitson-joins-class-action-lawsuit-against-flock/article_ee7dc23f-2987-5361-8b9a-909ee9affd06.html",
+      "Source_URLs": [
+        "https://www.themountainpress.com/roane/news/whitson-joins-class-action-lawsuit-against-flock/article_ee7dc23f-2987-5361-8b9a-909ee9affd06.html"
       ]
     },
     {

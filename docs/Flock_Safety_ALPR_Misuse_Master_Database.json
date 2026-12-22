@@ -2341,9 +2341,10 @@
       "Verification_Status": "Verified",
       "Incident_Year": 2026,
       "Resolution_Year": 2026,
-      "Year_Note": "Illinois State Police reported Dec. 3, 2026 that the Saline County State's Attorney charged a former Saline County deputy on Nov. 30, 2026 with 22 counts of official misconduct and 22 counts of computer tampering. The sheriff's office asked ISP to investigate on Oct. 19 after an internal audit. Deputy not named on this site. A charge is not a finding of guilt.",
+      "Year_Note": "Illinois State Police reported Dec. 3, 2026 that the Saline County State's Attorney charged a former Saline County deputy on Nov. 30, 2026 with 22 counts of official misconduct and 22 counts of computer tampering. The sheriff's office asked ISP to investigate on Oct. 19 after an internal audit. Deputy not named on this site. A charge is not a finding of guilt. Capitol News Illinois reported the former deputy made a first court appearance Dec. 15, 2026 on the 44-count indictment and was granted pretrial release with conditions; the sheriff's office suspended Flock use after the indictment.",
       "Outcome_Bucket": "1 Criminally Charged",
-      "Personnel_Charged": 1
+      "Personnel_Charged": 1,
+      "Secondary_Source_URL": "https://capitolnewsillinois.com/news/former-saline-county-deputy-charged-with-alleged-flock-misuse-appears-before-judge/"
     },
     {
       "Case_ID": "FLK-2026-157",
@@ -2721,6 +2722,23 @@
       "Outcome_Bucket": "1 Criminally Charged",
       "Personnel_Charged": 1,
       "Personal_Lookup_Count": 1000
+    },
+    {
+      "Case_ID": "FLK-2026-179",
+      "Year": 2024,
+      "State": "TN",
+      "Agency_Jurisdiction": "Harriman Police Department (TN)",
+      "Subject_Officer_Involved": "unnamed employee",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
+      "Documented_Search_Count_Frequency": "Not published (one plate, 2024)",
+      "Source_URL": "https://www.themountainpress.com/roane/news/whitson-joins-class-action-lawsuit-against-flock/article_ee7dc23f-2987-5361-8b9a-909ee9affd06.html",
+      "Secondary_Source_URL": "https://www.yahoo.com/news/us/articles/tennessee-officer-sues-flock-safety-171303352.html",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2024,
+      "Resolution_Year": 2026,
+      "Year_Note": "The Mountain Press reported Nov. 19, 2026 that records show someone at the Harriman (TN) Police Department ran a Wartburg police officer's personal plate through Flock in 2024. Harriman PD said it concluded its investigation and closed the matter; no outcome was published. The officer joined a proposed class action against Flock (N.D. Ga., filed Sept. 11, 2026), which the court consolidated with Schulte v. Flock Group on Oct. 29. Harriman PD is not a defendant. No one named on this site.",
+      "Outcome_Bucket": "1 investigated by the department (case closed)"
     }
   ]
 }
