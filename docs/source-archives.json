@@ -1,8 +1,8 @@
 {
   "title": "Archive snapshots of cited sources (Wayback Machine and archive.today)",
-  "as_of": "2026-12-20",
-  "count": 1564,
-  "source_count": 1564,
+  "as_of": "2026-12-22",
+  "count": 1598,
+  "source_count": 1598,
   "archives": {
     "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823": {
       "url": "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823",
@@ -976,12 +976,26 @@
       "captured": "2026-08-14T18:42:01Z",
       "method": "existing"
     },
+    "https://crossvilletn.gov/wp-content/uploads/2026/12/Danny-Wyatt-819x1024.jpg": {
+      "url": "https://crossvilletn.gov/wp-content/uploads/2026/12/Danny-Wyatt-819x1024.jpg",
+      "wayback": "https://web.archive.org/web/20261220220739/https://crossvilletn.gov/wp-content/uploads/2026/12/Danny-Wyatt-819x1024.jpg",
+      "timestamp": "20261220220739",
+      "captured": "2026-12-20T22:07:39Z",
+      "method": "existing"
+    },
     "https://crossvilletn.gov/wp-content/uploads/2026/12/Danny-Wyatt-scaled.jpg": {
       "url": "https://crossvilletn.gov/wp-content/uploads/2026/12/Danny-Wyatt-scaled.jpg",
       "wayback": "https://web.archive.org/web/20261214170438/https://crossvilletn.gov/wp-content/uploads/2026/12/Danny-Wyatt-scaled.jpg",
       "timestamp": "20261214170438",
       "captured": "2026-12-14T17:04:38Z",
       "method": "save"
+    },
+    "https://crossvilletn.gov/wp-content/uploads/2026/12/Melinda-Kelsey-815x1024.jpg": {
+      "url": "https://crossvilletn.gov/wp-content/uploads/2026/12/Melinda-Kelsey-815x1024.jpg",
+      "wayback": "https://web.archive.org/web/20261220220739/https://crossvilletn.gov/wp-content/uploads/2026/12/Melinda-Kelsey-815x1024.jpg",
+      "timestamp": "20261220220739",
+      "captured": "2026-12-20T22:07:39Z",
+      "method": "existing"
     },
     "https://crossvilletn.gov/wp-content/uploads/2026/12/Melinda-Kelsey-scaled.jpg": {
       "url": "https://crossvilletn.gov/wp-content/uploads/2026/12/Melinda-Kelsey-scaled.jpg",
@@ -1263,6 +1277,13 @@
       "captured": "2026-08-16T17:11:11Z",
       "method": "existing"
     },
+    "https://dailyiowan.com/2026/10/28/north-liberty-city-council-votes-to-terminate-two-year-contract-with-flock-safety": {
+      "url": "https://dailyiowan.com/2026/10/28/north-liberty-city-council-votes-to-terminate-two-year-contract-with-flock-safety/",
+      "wayback": "https://web.archive.org/web/20261109155046/https://dailyiowan.com/2026/10/28/north-liberty-city-council-votes-to-terminate-two-year-contract-with-flock-safety/",
+      "timestamp": "20261109155046",
+      "captured": "2026-11-09T15:50:46Z",
+      "method": "existing"
+    },
     "https://dailytitan.com/news/fullerton-city-council-approves-six-month-suspension-of-flock-safety-cameras/article_8dd85f60-aa0b-46e8-80e2-221775a585d5.html": {
       "url": "https://dailytitan.com/news/fullerton-city-council-approves-six-month-suspension-of-flock-safety-cameras/article_8dd85f60-aa0b-46e8-80e2-221775a585d5.html",
       "wayback": "https://web.archive.org/web/20261009144622/https://dailytitan.com/news/fullerton-city-council-approves-six-month-suspension-of-flock-safety-cameras/article_8dd85f60-aa0b-46e8-80e2-221775a585d5.html",
@@ -1331,6 +1352,13 @@
       "wayback": "https://web.archive.org/web/20260816171156/https://deflocksign.com/collections/all",
       "timestamp": "20260816171156",
       "captured": "2026-08-16T17:11:56Z",
+      "method": "existing"
+    },
+    "https://deflocktaos.beehiiv.com/p/town-officially-cancels-flock-contract-asks-for-camera-removal": {
+      "url": "https://deflocktaos.beehiiv.com/p/town-officially-cancels-flock-contract-asks-for-camera-removal",
+      "wayback": "https://web.archive.org/web/20261104135944/https://deflocktaos.beehiiv.com/p/town-officially-cancels-flock-contract-asks-for-camera-removal",
+      "timestamp": "20261104135944",
+      "captured": "2026-11-04T13:59:44Z",
       "method": "existing"
     },
     "https://denverite.com/2025/10/27/bow-mar-flock-cameras-accusation": {
@@ -2039,6 +2067,13 @@
       "timestamp": "20260827140131",
       "captured": "2026-08-27T14:01:31Z"
     },
+    "https://jamesfletes.substack.com/p/flock-safety-is-not-a-license-plate": {
+      "url": "https://jamesfletes.substack.com/p/flock-safety-is-not-a-license-plate",
+      "wayback": "https://web.archive.org/web/20260903181619/https://jamesfletes.substack.com/p/flock-safety-is-not-a-license-plate",
+      "timestamp": "20260903181619",
+      "captured": "2026-09-03T18:16:19Z",
+      "method": "existing"
+    },
     "https://jaxtoday.org/2026/08/26/council-member-push-rules-flock-cameras": {
       "url": "https://jaxtoday.org/2026/08/26/council-member-push-rules-flock-cameras/",
       "wayback": "https://web.archive.org/web/20260921003447/https://jaxtoday.org/2026/08/26/council-member-push-rules-flock-cameras/",
@@ -2172,6 +2207,13 @@
       "captured": "2026-10-01T15:51:29Z",
       "method": "existing"
     },
+    "https://krdo.com/news/2026/10/07/custer-county-sheriffs-office-ends-license-plate-reader-program": {
+      "url": "https://krdo.com/news/2026/10/07/custer-county-sheriffs-office-ends-license-plate-reader-program/",
+      "wayback": "https://web.archive.org/web/20261208043922/https://krdo.com/news/2026/10/07/custer-county-sheriffs-office-ends-license-plate-reader-program/",
+      "timestamp": "20261208043922",
+      "captured": "2026-12-08T04:39:22Z",
+      "method": "existing"
+    },
     "https://kstp.com/kstp-news/local-news/sherburne-county-ends-flock-camera-program-over-public-concerns": {
       "url": "https://kstp.com/kstp-news/local-news/sherburne-county-ends-flock-camera-program-over-public-concerns/",
       "wayback": "https://web.archive.org/web/20260816171602/https://kstp.com/kstp-news/local-news/sherburne-county-ends-flock-camera-program-over-public-concerns/",
@@ -2226,6 +2268,13 @@
       "wayback": "https://web.archive.org/web/20261013171143/https://ktar.com/arizona-news/scottsdale-preparing-to-cut-ties-with-flock-safety-as-it-develops-new-alpr-regulations",
       "timestamp": "20261013171143",
       "captured": "2026-10-13T17:11:43Z",
+      "method": "existing"
+    },
+    "https://ktar.com/arizona-news/tempe-becomes-1st-arizona-city-to-enact-strict-ban-on-automated-license-plate-readers": {
+      "url": "https://ktar.com/arizona-news/tempe-becomes-1st-arizona-city-to-enact-strict-ban-on-automated-license-plate-readers",
+      "wayback": "https://web.archive.org/web/20261031103823/https://ktar.com/arizona-news/tempe-becomes-1st-arizona-city-to-enact-strict-ban-on-automated-license-plate-readers",
+      "timestamp": "20261031103823",
+      "captured": "2026-10-31T10:38:23Z",
       "method": "existing"
     },
     "https://ktul.com/news/local/coweta-police-announce-removal-of-citys-2-flock-cameras-cites-citizens-privacy-concerns-08-11-2026": {
@@ -2324,6 +2373,13 @@
       "wayback": "https://web.archive.org/web/20260816171848/https://legistar.granicus.com/Crossville/meetings/2022/6/2050_M_City_Council_22-06-14_Minutes.pdf",
       "timestamp": "20260816171848",
       "captured": "2026-08-16T17:18:48Z",
+      "method": "existing"
+    },
+    "https://legistar.granicus.com/Crossville/meetings/2026/10/2496_A_City_Council_26-10-13_Meeting_Agenda.pdf": {
+      "url": "https://legistar.granicus.com/Crossville/meetings/2026/10/2496_A_City_Council_26-10-13_Meeting_Agenda.pdf",
+      "wayback": "https://web.archive.org/web/20261119220417/https://legistar.granicus.com/Crossville/meetings/2026/10/2496_A_City_Council_26-10-13_Meeting_Agenda.pdf",
+      "timestamp": "20261119220417",
+      "captured": "2026-11-19T22:04:17Z",
       "method": "existing"
     },
     "https://library.kansas.watch/": {
@@ -2445,11 +2501,32 @@
       "captured": "2026-05-12T14:59:51Z",
       "method": "existing"
     },
+    "https://midbaynews.com/post/okaloosa-county-to-remove-all-flock-cameras-after-fdot-memo": {
+      "url": "https://midbaynews.com/post/okaloosa-county-to-remove-all-flock-cameras-after-fdot-memo",
+      "wayback": "https://web.archive.org/web/20261220224355/https://midbaynews.com/post/okaloosa-county-to-remove-all-flock-cameras-after-fdot-memo",
+      "timestamp": "20261220224355",
+      "captured": "2026-12-20T22:43:55Z",
+      "method": "existing"
+    },
     "https://midbaynews.com/post/walton-commission-says-flock-you-to-controversial-cameras-in-rapid-vote": {
       "url": "https://midbaynews.com/post/walton-commission-says-flock-you-to-controversial-cameras-in-rapid-vote",
       "wayback": "https://web.archive.org/web/20260903164430/https://midbaynews.com/post/walton-commission-says-flock-you-to-controversial-cameras-in-rapid-vote",
       "timestamp": "20260903164430",
       "captured": "2026-09-03T16:44:30Z",
+      "method": "existing"
+    },
+    "https://midhudsonnews.com/2026/10/30/mayor-vetoes-councils-canceling-of-flock-contracts": {
+      "url": "https://midhudsonnews.com/2026/10/30/mayor-vetoes-councils-canceling-of-flock-contracts/",
+      "wayback": "https://web.archive.org/web/20261106213943/https://midhudsonnews.com/2026/10/30/mayor-vetoes-councils-canceling-of-flock-contracts/",
+      "timestamp": "20261106213943",
+      "captured": "2026-11-06T21:39:43Z",
+      "method": "existing"
+    },
+    "https://miscellanynews.org/2026/10/29/news/mayor-to-veto-councils-resolution-removing-flock-cameras": {
+      "url": "https://miscellanynews.org/2026/10/29/news/mayor-to-veto-councils-resolution-removing-flock-cameras/",
+      "wayback": "https://web.archive.org/web/20261208105837/https://miscellanynews.org/2026/10/29/news/mayor-to-veto-councils-resolution-removing-flock-cameras/",
+      "timestamp": "20261208105837",
+      "captured": "2026-12-08T10:58:37Z",
       "method": "existing"
     },
     "https://mix993.com/2026/08/12/residents-speak-out-on-flock-cameras-at-crossville-city-council": {
@@ -2464,6 +2541,13 @@
       "wayback": "https://web.archive.org/web/20261007181823/https://murphymonitor.com/2026/10/06/murphy-to-discontinue-flock-cameras/",
       "timestamp": "20261007181823",
       "captured": "2026-10-07T18:18:23Z",
+      "method": "existing"
+    },
+    "https://mybellinghamnow.com/news/297792-sedro-woolley-joins-mount-vernon-in-ending-use-of-flock-cameras": {
+      "url": "https://mybellinghamnow.com/news/297792-sedro-woolley-joins-mount-vernon-in-ending-use-of-flock-cameras/",
+      "wayback": "https://web.archive.org/web/20260927033008/https://mybellinghamnow.com/news/297792-sedro-woolley-joins-mount-vernon-in-ending-use-of-flock-cameras/",
+      "timestamp": "20260927033008",
+      "captured": "2026-09-27T03:30:08Z",
       "method": "existing"
     },
     "https://mycouriernews.com/articles/2026/11/11752/commission-votes-9-6-to-keep-flock-cameras": {
@@ -2541,6 +2625,13 @@
       "wayback": "https://web.archive.org/web/20260905151002/https://newbedfordlight.org/police-chief-recommends-termination-of-2-officers-found-to-use-flock-to-track-romantic-partners/",
       "timestamp": "20260905151002",
       "captured": "2026-09-05T15:10:02Z",
+      "method": "existing"
+    },
+    "https://newmediadetroit.com/south-lyon-votes-5-2-to-shut-down-flock-cameras-contract-will-not-be-renewed": {
+      "url": "https://newmediadetroit.com/south-lyon-votes-5-2-to-shut-down-flock-cameras-contract-will-not-be-renewed/",
+      "wayback": "https://web.archive.org/web/20261220224401/https://newmediadetroit.com/south-lyon-votes-5-2-to-shut-down-flock-cameras-contract-will-not-be-renewed/",
+      "timestamp": "20261220224401",
+      "captured": "2026-12-20T22:44:01Z",
       "method": "existing"
     },
     "https://newmediadetroit.com/south-lyon-votes-5-2-to-shut-down-flock-cameras-contract-will-not-be-renewed/": {
@@ -2655,6 +2746,13 @@
       "captured": "2026-10-04T04:45:29Z",
       "method": "existing"
     },
+    "https://ocdistrictattorney.gov/press/newport-beach-police-officer-charged-with-six-felonies-for-using-automated-license-plate-reader-technology-to-track-ex-wife-daughter-almost-every-day-for-two-years": {
+      "url": "https://ocdistrictattorney.gov/press/newport-beach-police-officer-charged-with-six-felonies-for-using-automated-license-plate-reader-technology-to-track-ex-wife-daughter-almost-every-day-for-two-years/",
+      "wayback": "https://web.archive.org/web/20261220080901/https://ocdistrictattorney.gov/press/newport-beach-police-officer-charged-with-six-felonies-for-using-automated-license-plate-reader-technology-to-track-ex-wife-daughter-almost-every-day-for-two-years/",
+      "timestamp": "20261220080901",
+      "captured": "2026-12-20T08:09:01Z",
+      "method": "existing"
+    },
     "https://ovd.news/": {
       "url": "https://ovd.news/",
       "archive_today": "https://archive.today/20240324200955/http://ovd.news/",
@@ -2746,11 +2844,32 @@
       "captured": "2026-10-02T20:31:57Z",
       "method": "existing"
     },
+    "https://provincetownindependent.org/news/2026/10/28/flock-is-banned": {
+      "url": "https://provincetownindependent.org/news/2026/10/28/flock-is-banned/",
+      "archive_today": "https://archive.today/20261215025138/https://provincetownindependent.org/news/2026/10/28/flock-is-banned/",
+      "timestamp": "20261215025138",
+      "captured": "2026-12-15T02:51:38Z",
+      "method": "archive.today"
+    },
+    "https://provincetownindependent.org/top-stories/2026/10/28/wellfleet-voters-approve-dredging-and-alpr-ban": {
+      "url": "https://provincetownindependent.org/top-stories/2026/10/28/wellfleet-voters-approve-dredging-and-alpr-ban/",
+      "wayback": "https://web.archive.org/web/20261106062111/https://provincetownindependent.org/top-stories/2026/10/28/wellfleet-voters-approve-dredging-and-alpr-ban/",
+      "timestamp": "20261106062111",
+      "captured": "2026-11-06T06:21:11Z",
+      "method": "existing"
+    },
     "https://quadrangle.michigan.law.umich.edu/issues/winter-2024-2025/flawed-facial-recognition-technology-leads-wrongful-arrest-and-historic": {
       "url": "https://quadrangle.michigan.law.umich.edu/issues/winter-2024-2025/flawed-facial-recognition-technology-leads-wrongful-arrest-and-historic",
       "wayback": "https://web.archive.org/web/20260815130049/https://quadrangle.michigan.law.umich.edu/issues/winter-2024-2025/flawed-facial-recognition-technology-leads-wrongful-arrest-and-historic",
       "timestamp": "20260815130049",
       "captured": "2026-08-15T13:00:49Z",
+      "method": "existing"
+    },
+    "https://racinecountyeye.com/2026/09/28/caledonia-shooting-six-arrested-flock-camera": {
+      "url": "https://racinecountyeye.com/2026/09/28/caledonia-shooting-six-arrested-flock-camera/",
+      "wayback": "https://web.archive.org/web/20260928204657/https://racinecountyeye.com/2026/09/28/caledonia-shooting-six-arrested-flock-camera/",
+      "timestamp": "20260928204657",
+      "captured": "2026-09-28T20:46:57Z",
       "method": "existing"
     },
     "https://reason.com/2026/04/16/san-joses-creepy-and-deeply-intrusive-alpr-camera-system-is-unconstitutional-a-new-lawsuit-says": {
@@ -2814,6 +2933,13 @@
       "wayback": "https://web.archive.org/web/20260825133311/https://rhodeislandcurrent.com/2026/08/18/as-municipalities-across-rhode-island-resist-flock-cameras-mckee-orders-review/",
       "timestamp": "20260825133311",
       "captured": "2026-08-25T13:33:11Z",
+      "method": "existing"
+    },
+    "https://rocktownnow.com/news/218812-bridgewater-town-council-votes-to-remove-flock-cameras": {
+      "url": "https://rocktownnow.com/news/218812-bridgewater-town-council-votes-to-remove-flock-cameras/",
+      "wayback": "https://web.archive.org/web/20260916210010/https://rocktownnow.com/news/218812-bridgewater-town-council-votes-to-remove-flock-cameras/",
+      "timestamp": "20260916210010",
+      "captured": "2026-09-16T21:00:10Z",
       "method": "existing"
     },
     "https://rumble.com/v7cso1y-whistleblower-reveals-the-largest-mass-surveillance-operation-in-history-an.html": {
@@ -3033,6 +3159,13 @@
       "captured": "2026-09-06T04:17:20Z",
       "method": "existing"
     },
+    "https://spectrumnews1.com/wi/milwaukee/news/2026/10/07/caledonia-flock-cameras-racine-county": {
+      "url": "https://spectrumnews1.com/wi/milwaukee/news/2026/10/07/caledonia-flock-cameras-racine-county",
+      "wayback": "https://web.archive.org/web/20261220224413/https://spectrumnews1.com/wi/milwaukee/news/2026/10/07/caledonia-flock-cameras-racine-county",
+      "timestamp": "20261220224413",
+      "captured": "2026-12-20T22:44:13Z",
+      "method": "existing"
+    },
     "https://spotontennessee.com/upper-cumberland/1332619/new-flock-camera-system-to-provide-police.html": {
       "url": "https://spotontennessee.com/upper-cumberland/1332619/new-flock-camera-system-to-provide-police.html",
       "wayback": "https://web.archive.org/web/20260816172311/https://spotontennessee.com/upper-cumberland/1332619/new-flock-camera-system-to-provide-police.html",
@@ -3250,6 +3383,13 @@
       "captured": "2026-09-17T14:15:27Z",
       "method": "existing"
     },
+    "https://thelocalinsidernews.com/cumberland-council-votes-to-end-surveillance-camera-contract": {
+      "url": "https://thelocalinsidernews.com/cumberland-council-votes-to-end-surveillance-camera-contract/",
+      "wayback": "https://web.archive.org/web/20261008222611/https://thelocalinsidernews.com/cumberland-council-votes-to-end-surveillance-camera-contract/",
+      "timestamp": "20261008222611",
+      "captured": "2026-10-08T22:26:11Z",
+      "method": "existing"
+    },
     "https://themarijuanaherald.com/2026/08/wisconsin-police-used-flock-cameras-to-track-mans-trips-to-michigan-where-marijuana-is-legal-before-searching-his-car-for-marijuana": {
       "url": "https://themarijuanaherald.com/2026/08/wisconsin-police-used-flock-cameras-to-track-mans-trips-to-michigan-where-marijuana-is-legal-before-searching-his-car-for-marijuana/",
       "wayback": "https://web.archive.org/web/20260816192222/https://themarijuanaherald.com/2026/08/wisconsin-police-used-flock-cameras-to-track-mans-trips-to-michigan-where-marijuana-is-legal-before-searching-his-car-for-marijuana/",
@@ -3306,6 +3446,20 @@
       "captured": "2026-08-21T03:02:46Z",
       "method": "save"
     },
+    "https://theucnow.com/2026/09/17/cookeville-city-council-approves-surveillance-amid-outcry": {
+      "url": "https://theucnow.com/2026/09/17/cookeville-city-council-approves-surveillance-amid-outcry/",
+      "wayback": "https://web.archive.org/web/20260918112806/https://theucnow.com/2026/09/17/cookeville-city-council-approves-surveillance-amid-outcry/",
+      "timestamp": "20260918112806",
+      "captured": "2026-09-18T11:28:06Z",
+      "method": "existing"
+    },
+    "https://theucnow.com/2026/10/14/crossville-keeps-flock-cameras-despite-removal-attempt": {
+      "url": "https://theucnow.com/2026/10/14/crossville-keeps-flock-cameras-despite-removal-attempt/",
+      "wayback": "https://web.archive.org/web/20261018044739/https://theucnow.com/2026/10/14/crossville-keeps-flock-cameras-despite-removal-attempt/",
+      "timestamp": "20261018044739",
+      "captured": "2026-10-18T04:47:39Z",
+      "method": "existing"
+    },
     "https://theucnow.com/2026/11/03/turner-wyatt-and-kelsey-victorious-in-crossville-races": {
       "url": "https://theucnow.com/2026/11/03/turner-wyatt-and-kelsey-victorious-in-crossville-races/",
       "wayback": "https://web.archive.org/web/20261104140718/https://theucnow.com/2026/11/03/turner-wyatt-and-kelsey-victorious-in-crossville-races/",
@@ -3325,6 +3479,13 @@
       "wayback": "https://web.archive.org/web/20260812025307/https://timesofsandiego.com/crime/2026/06/07/a-flock-license-plate-reader-linked-a-san-diego-man-to-a-violent-crime-he-was-five-miles-away/",
       "timestamp": "20260812025307",
       "captured": "2026-08-12T02:53:07Z",
+      "method": "existing"
+    },
+    "https://tlaib.house.gov/posts/rep-tlaib-introduces-bill-to-remove-and-prohibit-flock-cameras-mass-surveillance-technologies": {
+      "url": "https://tlaib.house.gov/posts/rep-tlaib-introduces-bill-to-remove-and-prohibit-flock-cameras-mass-surveillance-technologies",
+      "wayback": "https://web.archive.org/web/20261117211033/https://tlaib.house.gov/posts/rep-tlaib-introduces-bill-to-remove-and-prohibit-flock-cameras-mass-surveillance-technologies",
+      "timestamp": "20261117211033",
+      "captured": "2026-11-17T21:10:33Z",
       "method": "existing"
     },
     "https://tncot.cc/tndistrict": {
@@ -3691,6 +3852,20 @@
       "captured": "2026-09-03T17:41:03Z",
       "method": "existing"
     },
+    "https://wtaw.com/college-station-city-council-meeting-recap-09-24-2026": {
+      "url": "https://wtaw.com/college-station-city-council-meeting-recap-09-24-2026/",
+      "wayback": "https://web.archive.org/web/20260926161444/https://wtaw.com/college-station-city-council-meeting-recap-09-24-2026/",
+      "timestamp": "20260926161444",
+      "captured": "2026-09-26T16:14:44Z",
+      "method": "existing"
+    },
+    "https://wtaw.com/college-station-city-council-votes-4-2-to-renew-contract-with-flock-safety": {
+      "url": "https://wtaw.com/college-station-city-council-votes-4-2-to-renew-contract-with-flock-safety/",
+      "wayback": "https://web.archive.org/web/20261111002558/https://wtaw.com/college-station-city-council-votes-4-2-to-renew-contract-with-flock-safety/",
+      "timestamp": "20261111002558",
+      "captured": "2026-11-11T00:25:58Z",
+      "method": "existing"
+    },
     "https://wtaw.com/college-station-city-council-will-decide-fate-of-citys-flock-safety-cameras": {
       "url": "https://wtaw.com/college-station-city-council-will-decide-fate-of-citys-flock-safety-cameras/",
       "wayback": "https://web.archive.org/web/20260924154726/https://wtaw.com/college-station-city-council-will-decide-fate-of-citys-flock-safety-cameras/",
@@ -3775,6 +3950,13 @@
       "captured": "2026-08-08T06:50:34Z",
       "method": "existing"
     },
+    "https://www.12onyourside.com/2026/10/15/amelia-sheriffs-office-ditches-flock-effective-immediately": {
+      "url": "https://www.12onyourside.com/2026/10/15/amelia-sheriffs-office-ditches-flock-effective-immediately/",
+      "wayback": "https://web.archive.org/web/20261106191455/https://www.12onyourside.com/2026/10/15/amelia-sheriffs-office-ditches-flock-effective-immediately/",
+      "timestamp": "20261106191455",
+      "captured": "2026-11-06T19:14:55Z",
+      "method": "existing"
+    },
     "https://www.13abc.com/2026/08/17/lucas-county-commissioner-calls-pause-flock-camera-use-sheriff-argues-move-could-jeopardize-safety": {
       "url": "https://www.13abc.com/2026/08/17/lucas-county-commissioner-calls-pause-flock-camera-use-sheriff-argues-move-could-jeopardize-safety/",
       "wayback": "https://web.archive.org/web/20260819231823/https://www.13abc.com/2026/08/17/lucas-county-commissioner-calls-pause-flock-camera-use-sheriff-argues-move-could-jeopardize-safety/",
@@ -3787,6 +3969,13 @@
       "wayback": "https://web.archive.org/web/20261023123753/https://www.13abc.com/2026/10/21/vote-fails-toledo-council-delays-decision-push-end-flock-use/",
       "timestamp": "20261023123753",
       "captured": "2026-10-23T12:37:53Z",
+      "method": "existing"
+    },
+    "https://www.21alivenews.com/2026/09/10/noble-county-sheriff-asks-flock-remove-cameras-says-he-still-backs-system": {
+      "url": "https://www.21alivenews.com/2026/09/10/noble-county-sheriff-asks-flock-remove-cameras-says-he-still-backs-system/",
+      "wayback": "https://web.archive.org/web/20260911065349/https://www.21alivenews.com/2026/09/10/noble-county-sheriff-asks-flock-remove-cameras-says-he-still-backs-system/",
+      "timestamp": "20260911065349",
+      "captured": "2026-09-11T06:53:49Z",
       "method": "existing"
     },
     "https://www.21alivenews.com/2026/12/01/indiana-state-police-trooper-charged-with-felony-over-license-plate-camera-searches": {
@@ -4062,11 +4251,25 @@
       "captured": "2026-08-27T12:13:43Z",
       "method": "existing"
     },
+    "https://www.abc15.com/news/region-southeast-valley/tempe/tempe-becomes-first-arizona-city-to-ban-police-use-of-license-plate-readers": {
+      "url": "https://www.abc15.com/news/region-southeast-valley/tempe/tempe-becomes-first-arizona-city-to-ban-police-use-of-license-plate-readers",
+      "wayback": "https://web.archive.org/web/20261027061737/https://www.abc15.com/news/region-southeast-valley/tempe/tempe-becomes-first-arizona-city-to-ban-police-use-of-license-plate-readers",
+      "timestamp": "20261027061737",
+      "captured": "2026-10-27T06:17:37Z",
+      "method": "existing"
+    },
     "https://www.abc15.com/news/region-southeast-valley/tempe/tempe-ends-automatic-flock-camera-data-sharing-and-launches-transparency-portal-amid-surveillance-concerns": {
       "url": "https://www.abc15.com/news/region-southeast-valley/tempe/tempe-ends-automatic-flock-camera-data-sharing-and-launches-transparency-portal-amid-surveillance-concerns",
       "wayback": "https://web.archive.org/web/20260815012208/https://www.abc15.com//news/region-southeast-valley/tempe/tempe-ends-automatic-flock-camera-data-sharing-and-launches-transparency-portal-amid-surveillance-concerns",
       "timestamp": "20260815012208",
       "captured": "2026-08-15T01:22:08Z",
+      "method": "existing"
+    },
+    "https://www.abc57.com/news/kosciusko-county-commissioners-vote-to-void-flock-contract": {
+      "url": "https://www.abc57.com/news/kosciusko-county-commissioners-vote-to-void-flock-contract",
+      "wayback": "https://web.archive.org/web/20260924154538/https://www.abc57.com/news/kosciusko-county-commissioners-vote-to-void-flock-contract",
+      "timestamp": "20260924154538",
+      "captured": "2026-09-24T15:45:38Z",
       "method": "existing"
     },
     "https://www.abc57.com/news/marshall-county-commissioner-jesse-bohannon-plans-to-cover-flock-cameras-amid-legal-disputes": {
@@ -5849,6 +6052,13 @@
       "wayback": "https://web.archive.org/web/20260914175125/https://www.eff.org/deeplinks/2026/09/high-crime-lmao-how-cops-are-treating-mass-surveillance-joke",
       "timestamp": "20260914175125",
       "captured": "2026-09-14T17:51:25Z",
+      "method": "existing"
+    },
+    "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because": {
+      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "wayback": "https://web.archive.org/web/20261222093205/https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "timestamp": "20261222093205",
+      "captured": "2026-12-22T09:32:05Z",
       "method": "existing"
     },
     "https://www.eff.org/pages/automated-license-plate-reader-dataset": {
@@ -10548,6 +10758,13 @@
       "captured": "2026-09-17T02:03:52Z",
       "method": "existing"
     },
+    "https://www.yahoo.com/news/articles/city-midland-provides-contract-termination-150520839.html": {
+      "url": "https://www.yahoo.com/news/articles/city-midland-provides-contract-termination-150520839.html",
+      "wayback": "https://web.archive.org/web/20261222165354/https://www.yahoo.com/news/articles/city-midland-provides-contract-termination-150520839.html",
+      "timestamp": "20261222165354",
+      "captured": "2026-12-22T16:53:54Z",
+      "method": "save"
+    },
     "https://www.yahoo.com/news/articles/county-commissioners-approve-1-flock-045900904.html": {
       "url": "https://www.yahoo.com/news/articles/county-commissioners-approve-1-flock-045900904.html",
       "wayback": "https://web.archive.org/web/20260817113149/https://www.yahoo.com/news/articles/county-commissioners-approve-1-flock-045900904.html",
@@ -10604,6 +10821,20 @@
       "captured": "2026-08-11T12:42:56Z",
       "method": "existing"
     },
+    "https://www.yahoo.com/news/politics/articles/franklin-votes-end-flock-camera-094655066.html": {
+      "url": "https://www.yahoo.com/news/politics/articles/franklin-votes-end-flock-camera-094655066.html",
+      "wayback": "https://web.archive.org/web/20261222165224/https://www.yahoo.com/news/politics/articles/franklin-votes-end-flock-camera-094655066.html",
+      "timestamp": "20261222165224",
+      "captured": "2026-12-22T16:52:24Z",
+      "method": "save"
+    },
+    "https://www.yahoo.com/news/politics/articles/knox-county-delays-approval-22-042932946.html": {
+      "url": "https://www.yahoo.com/news/politics/articles/knox-county-delays-approval-22-042932946.html",
+      "wayback": "https://web.archive.org/web/20261222165608/https://www.yahoo.com/news/politics/articles/knox-county-delays-approval-22-042932946.html",
+      "timestamp": "20261222165608",
+      "captured": "2026-12-22T16:56:08Z",
+      "method": "existing"
+    },
     "https://www.yahoo.com/news/politics/articles/ohios-biggest-city-dropping-flock-193011843.html": {
       "url": "https://www.yahoo.com/news/politics/articles/ohios-biggest-city-dropping-flock-193011843.html",
       "wayback": "https://web.archive.org/web/20261203231010/https://www.yahoo.com/news/politics/articles/ohios-biggest-city-dropping-flock-193011843.html",
@@ -10652,6 +10883,13 @@
       "timestamp": "20261203231331",
       "captured": "2026-12-03T23:13:31Z",
       "method": "existing"
+    },
+    "https://www.yahoo.com/news/us/articles/former-sharonville-police-lieutenant-admits-191214561.html": {
+      "url": "https://www.yahoo.com/news/us/articles/former-sharonville-police-lieutenant-admits-191214561.html",
+      "wayback": "https://web.archive.org/web/20261222165309/https://www.yahoo.com/news/us/articles/former-sharonville-police-lieutenant-admits-191214561.html",
+      "timestamp": "20261222165309",
+      "captured": "2026-12-22T16:53:09Z",
+      "method": "save"
     },
     "https://www.yahoo.com/news/us/articles/pinellas-deputy-misused-databases-spy-232553497.html": {
       "url": "https://www.yahoo.com/news/us/articles/pinellas-deputy-misused-databases-spy-232553497.html",

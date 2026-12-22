@@ -1,7 +1,7 @@
 {
   "title": "Flock municipal cancellations & non-renewals catalog",
   "subtitle": "Cities and agencies that terminated, did not renew, let expire, suspended, or rescinded Flock Safety ALPR contracts",
-  "compiled": "2026-12-20",
+  "compiled": "2026-12-22",
   "scope_note": "Index of catalogued municipal/agency actions for the on-site lookup table. Full writeups live on national.html. Not a complete national census. Older aggregator tallies (for example a May 2026 82-contract count) can be smaller than this list.",
   "records": [
     {
@@ -4355,7 +4355,8 @@
       "Summary": "NewsWest 9 reported that on October 13, 2026, Midland City Council voted unanimously to send Flock a 60-day termination notice for about 71 cameras. The city said ending early saves about $225,500 on a second-year subscription and that Flock removes hardware with no early-termination fee.",
       "Primary_Source_URL": "https://www.newswest9.com/article/news/local/midland-council-vote-terminate-flock-contract-license-plate-cameras/513-79f69cb9-708b-4fbc-a19f-437d1607e238",
       "Verification_Status": "Verified local TV",
-      "Incomplete_Exit_Notes": "60-day notice authorized Oct. 13, 2026. Hardware removal follows notice period. Texas Midland."
+      "Incomplete_Exit_Notes": "60-day notice authorized Oct. 13, 2026. NewsWest 9 reported Dec. 21, 2026 that the contract officially ended Dec. 18 and Flock is removing all 71 city cameras over the next two weeks. Private and business Flock cameras in Midland stay. Texas Midland.",
+      "Secondary_Source_URL": "https://www.yahoo.com/news/articles/city-midland-provides-contract-termination-150520839.html"
     },
     {
       "Case_ID": "CAN-2026-297",
@@ -5249,6 +5250,21 @@
       "Primary_Source_URL": "https://www.clickorlando.com/news/local/2026/12/16/belle-isle-council-votes-against-reactivating-flock-cameras-amid-privacy-concerns/",
       "Verification_Status": "Verified local TV",
       "Incomplete_Exit_Notes": "Cameras stay off; contract continues; council to revisit."
+    },
+    {
+      "Case_ID": "CAN-2026-355",
+      "Jurisdiction": "Franklin",
+      "State": "MA",
+      "Action_Type": "Terminated",
+      "Action_Date": "2026-12-16",
+      "Camera_Count": 2,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Privacy, mass surveillance, data sharing",
+      "Summary": "The Milford Daily News reported Franklin Town Council voted 6-3 on Dec. 16, 2026 to have the town administrator end the Flock contract as soon as legally practical. The town has two cameras, installed in 2023. The police chief turned off officer access.",
+      "Primary_Source_URL": "https://www.yahoo.com/news/politics/articles/franklin-votes-end-flock-camera-094655066.html",
+      "Verification_Status": "Verified local press (via Yahoo)",
+      "Incomplete_Exit_Notes": "Contract runs through March 29, 2027; end date depends on what is legally practical. Officer access turned off. Franklin, Massachusetts."
     }
   ]
 }

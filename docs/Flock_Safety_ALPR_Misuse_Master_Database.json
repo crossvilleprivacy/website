@@ -1,6 +1,6 @@
 {
   "title": "Flock Safety & ALPR Misuse catalog",
-  "compiled": "2026-12-20",
+  "compiled": "2026-12-22",
   "scope_note": "Index of catalogued incidents for the on-site lookup table and tallies. Full writeups live on national.html. Not a complete national census.",
   "meta": {
     "generated_on": "2026-12-07"
@@ -2012,15 +2012,16 @@
       "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
       "Documented_Search_Count_Frequency": "29 searches (Dec. 19, 2024–April 20, 2026)",
       "Source_URL": "https://www.wvxu.org/local-news/2026-10-13/sharonville-police-officer-charged-felony-misusing-flock-safety-license-plate-reader",
-      "Secondary_Source_URL": "https://www.fox19.com/2026/10/16/sharonville-police-lieutenant-resigns-after-being-charged-illegal-flock-usage/",
+      "Secondary_Source_URL": "https://www.yahoo.com/news/us/articles/former-sharonville-police-lieutenant-admits-191214561.html",
       "Verification_Status": "Verified",
       "Incident_Year": 2026,
       "Resolution_Year": 2026,
-      "Year_Note": "WVXU reported Oct. 13, 2026 that a Sharonville Police lieutenant was indicted on a felony unauthorized-use charge after allegedly using Flock 29 times for personal reasons. FOX19 reported Oct. 16 that the lieutenant resigned Oct. 15 after the charge. Prosecutors said the searches were self-reported during a department audit. Lieutenant not named on this site. A charge is not a finding of guilt.",
-      "Outcome_Bucket": "1 Resigned and Criminally Charged",
+      "Year_Note": "WVXU reported Oct. 13, 2026 that a Sharonville Police lieutenant was indicted on a felony unauthorized-use charge after allegedly using Flock 29 times for personal reasons. FOX19 reported Oct. 16 that the lieutenant resigned Oct. 15 after the charge. Prosecutors said the searches were self-reported during a department audit. Lieutenant not named on this site. A charge is not a finding of guilt. The Cincinnati Enquirer reported Dec. 18, 2026 that the former lieutenant pleaded guilty in Hamilton County Common Pleas Court to a misdemeanor unauthorized-use charge and was sentenced to six months of probation.",
+      "Outcome_Bucket": "1 Resigned, Criminally Charged, and Sentenced",
       "Personnel_Resigned": 1,
       "Personnel_Charged": 1,
-      "Personal_Lookup_Count": 29
+      "Personal_Lookup_Count": 29,
+      "Personnel_Convicted": 1
     },
     {
       "Case_ID": "FLK-2026-139",
@@ -2702,6 +2703,24 @@
       "Year_Note": "WSB-TV reported Dec. 18, 2026 that Marietta (GA) PD fired one officer and suspended another four days after Flock's audit tool flagged 149 searches; department said neither involved tracking anyone. No charges reported.",
       "Outcome_Bucket": "1 Terminated; 1 Suspended",
       "Personnel_Terminated": 1
+    },
+    {
+      "Case_ID": "FLK-2026-178",
+      "Year": 2026,
+      "State": "CA",
+      "Agency_Jurisdiction": "Newport Beach Police Department (CA)",
+      "Subject_Officer_Involved": "officer",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
+      "Documented_Search_Count_Frequency": "1,000+ searches of four plates (June 2024–June 2026)",
+      "Source_URL": "https://ocdistrictattorney.gov/press/newport-beach-police-officer-charged-with-six-felonies-for-using-automated-license-plate-reader-technology-to-track-ex-wife-daughter-almost-every-day-for-two-years/",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2026,
+      "Resolution_Year": 2026,
+      "Year_Note": "The Orange County District Attorney reported Dec. 18, 2026 that a Newport Beach police officer was charged with six felony counts of computer access and fraud over more than 1,000 Flock searches of four plates tied to family members between June 2024 and June 2026, with unrelated report numbers or crimes entered as the search reasons. Also accused of misusing CLETS. Officer not named on this site. A charge is not a finding of guilt.",
+      "Outcome_Bucket": "1 Criminally Charged",
+      "Personnel_Charged": 1,
+      "Personal_Lookup_Count": 1000
     }
   ]
 }
