@@ -1,7 +1,7 @@
 {
   "title": "Flock municipal cancellations & non-renewals catalog",
   "subtitle": "Cities and agencies that terminated, did not renew, let expire, suspended, or rescinded Flock Safety ALPR contracts",
-  "compiled": "2026-12-22",
+  "compiled": "2026-12-23",
   "scope_note": "Index of catalogued municipal/agency actions for the on-site lookup table. Full writeups live on national.html. Not a complete national census. Older aggregator tallies (for example a May 2026 82-contract count) can be smaller than this list.",
   "records": [
     {
@@ -5265,6 +5265,49 @@
       "Primary_Source_URL": "https://www.yahoo.com/news/politics/articles/franklin-votes-end-flock-camera-094655066.html",
       "Verification_Status": "Verified local press (via Yahoo)",
       "Incomplete_Exit_Notes": "Contract runs through March 29, 2027; end date depends on what is legally practical. Officer access turned off. Franklin, Massachusetts."
+    },
+    {
+      "Case_ID": "CAN-2026-356",
+      "Jurisdiction": "Grottoes",
+      "State": "VA",
+      "Action_Type": "Terminated",
+      "Action_Date": "2026-12-14",
+      "Camera_Count": 7,
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "N",
+      "Primary_Reasons": "Cost versus benefit; Flock controversy; uncertain state grant",
+      "Summary": "WHSV reported the Grottoes Town Council voted 6-0 on Dec. 14, 2026 to end its Flock contract. All seven cameras were out of service the next morning. The town paid about $18,500 a year, partly offset by a state police grant.",
+      "Primary_Source_URL": "https://www.whsv.com/2026/12/16/grottoes-town-council-votes-end-flock-safety-camera-contract/",
+      "Verification_Status": "Verified local TV",
+      "Incomplete_Exit_Notes": "Cameras out of service Dec. 15; Flock to collect the hardware."
+    },
+    {
+      "Case_ID": "CAN-2026-357",
+      "Jurisdiction": "Apex",
+      "State": "NC",
+      "Action_Type": "Non-renewal",
+      "Action_Date": "2026-12-17",
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Privacy; Flock security practices; public trust",
+      "Summary": "ABC11 reported the Apex Town Council voted 4-1 on Dec. 17, 2026 to let its Flock contract expire at the end of January and remove the cameras. Mayor Jacques Gilbert said Flock could not be trusted anymore. Police will look at other plate-reader vendors.",
+      "Primary_Source_URL": "https://abc11.com/post/apex-town-leaders-figuring-steps-voting-remove-flock-cameras/20177161/",
+      "Verification_Status": "Verified local TV",
+      "Incomplete_Exit_Notes": "Contract expires end of January 2027; removal timing not set. Town may pick another ALPR vendor."
+    },
+    {
+      "Case_ID": "CAN-2026-358",
+      "Jurisdiction": "Orange",
+      "State": "CT",
+      "Action_Type": "Non-renewal",
+      "Action_Date": "2026-11-04",
+      "Spotlight": "N",
+      "Public_Backlash_Cited": "Y",
+      "Primary_Reasons": "Privacy; Fourth Amendment concerns",
+      "Summary": "The Milford-Orange Times reported the Orange Board of Selectmen voted unanimously Nov. 4, 2026 not to renew its Flock contract, after pausing the cameras in August.",
+      "Primary_Source_URL": "https://theorangetimes.com/orange-terminates-flock-contract/",
+      "Verification_Status": "Verified local press",
+      "Incomplete_Exit_Notes": "Cameras paused since August 2026; contract ran through December. Orange, Connecticut."
     }
   ]
 }

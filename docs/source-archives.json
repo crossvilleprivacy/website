@@ -1,8 +1,8 @@
 {
   "title": "Archive snapshots of cited sources (Wayback Machine and archive.today)",
-  "as_of": "2026-12-22",
-  "count": 1602,
-  "source_count": 1602,
+  "as_of": "2026-12-23",
+  "count": 1609,
+  "source_count": 1609,
   "archives": {
     "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823": {
       "url": "http://cityofpascagoula.com/AgendaCenter/ViewFile/Item/8812?fileID=11823",
@@ -136,6 +136,13 @@
       "timestamp": "20260827144630",
       "captured": "2026-08-27T14:46:30Z",
       "method": "save"
+    },
+    "https://abc11.com/post/apex-town-leaders-figuring-steps-voting-remove-flock-cameras/20177161": {
+      "url": "https://abc11.com/post/apex-town-leaders-figuring-steps-voting-remove-flock-cameras/20177161/",
+      "wayback": "https://web.archive.org/web/20261219042326/https://abc11.com/post/apex-town-leaders-figuring-steps-voting-remove-flock-cameras/20177161/",
+      "timestamp": "20261219042326",
+      "captured": "2026-12-19T04:23:26Z",
+      "method": "existing"
     },
     "https://abc11.com/story/flock-cameras-alleged-misuse-leads-nc-deputy-being-fired-suspension-system-franklin-county/19870977": {
       "url": "https://abc11.com/story/flock-cameras-alleged-misuse-leads-nc-deputy-being-fired-suspension-system-franklin-county/19870977/",
@@ -1493,6 +1500,13 @@
       "timestamp": "20260724194822",
       "captured": "2026-07-24T19:48:22Z",
       "method": "existing"
+    },
+    "https://finance.yahoo.com/economy/policy/articles/ncla-lawsuit-dearborn-police-flock-200000381.html": {
+      "url": "https://finance.yahoo.com/economy/policy/articles/ncla-lawsuit-dearborn-police-flock-200000381.html",
+      "wayback": "https://web.archive.org/web/20261223142414/https://finance.yahoo.com/economy/policy/articles/ncla-lawsuit-dearborn-police-flock-200000381.html",
+      "timestamp": "20261223142414",
+      "captured": "2026-12-23T14:24:14Z",
+      "method": "save"
     },
     "https://finance.yahoo.com/sectors/technology/articles/six-abducted-children-recovered-five-130000510.html": {
       "url": "https://finance.yahoo.com/sectors/technology/articles/six-abducted-children-recovered-five-130000510.html",
@@ -3418,6 +3432,13 @@
       "captured": "2026-10-10T05:05:53Z",
       "method": "existing"
     },
+    "https://theorangetimes.com/orange-terminates-flock-contract": {
+      "url": "https://theorangetimes.com/orange-terminates-flock-contract/",
+      "wayback": "https://web.archive.org/web/20261223142645/https://theorangetimes.com/orange-terminates-flock-contract/",
+      "timestamp": "20261223142645",
+      "captured": "2026-12-23T14:26:45Z",
+      "method": "save"
+    },
     "https://thestarnewsnetwork.com/2026/08/01/flock-safety-says-bill-by-congressman-tim-burchett-would-effectively-ban-controversial-cameras-calls-for-federal-safeguards": {
       "url": "https://thestarnewsnetwork.com/2026/08/01/flock-safety-says-bill-by-congressman-tim-burchett-would-effectively-ban-controversial-cameras-calls-for-federal-safeguards/",
       "wayback": "https://web.archive.org/web/20260802011707/https://thestarnewsnetwork.com/2026/08/01/flock-safety-says-bill-by-congressman-tim-burchett-would-effectively-ban-controversial-cameras-calls-for-federal-safeguards/",
@@ -3822,6 +3843,13 @@
       "wayback": "https://web.archive.org/web/20260826125123/https://wowo.com/fort-wayne-city-council-votes-down-flock-camera-contract-renewal/",
       "timestamp": "20260826125123",
       "captured": "2026-08-26T12:51:23Z",
+      "method": "save"
+    },
+    "https://wpde.com/news/local/records-ex-horry-county-sergeant-searched-two-plates-86-and-62-times-in-flock-system": {
+      "url": "https://wpde.com/news/local/records-ex-horry-county-sergeant-searched-two-plates-86-and-62-times-in-flock-system",
+      "wayback": "https://web.archive.org/web/20261223142717/https://wpde.com/news/local/records-ex-horry-county-sergeant-searched-two-plates-86-and-62-times-in-flock-system",
+      "timestamp": "20261223142717",
+      "captured": "2026-12-23T14:27:17Z",
       "method": "save"
     },
     "https://wpln.org/post/nashville-has-added-surveillance-cameras-but-that-may-slow-with-council-oversight": {
@@ -5387,6 +5415,13 @@
       "wayback": "https://web.archive.org/web/20260918164500/https://www.cbsnews.com/detroit/news/easpointe-flock-cameras-contract-termination-misuse/",
       "timestamp": "20260918164500",
       "captured": "2026-09-18T16:45:00Z",
+      "method": "existing"
+    },
+    "https://www.cbsnews.com/detroit/news/retired-dearborn-police-officer-sues-city-officials-flock-cameras": {
+      "url": "https://www.cbsnews.com/detroit/news/retired-dearborn-police-officer-sues-city-officials-flock-cameras",
+      "wayback": "https://web.archive.org/web/20261223142516/https://www.cbsnews.com/detroit/news/retired-dearborn-police-officer-sues-city-officials-flock-cameras",
+      "timestamp": "20261223142516",
+      "captured": "2026-12-23T14:25:16Z",
       "method": "existing"
     },
     "https://www.cbsnews.com/miami/news/florida-lpr-camera-permits-halted-removal-order-desantis": {
@@ -9932,6 +9967,13 @@
       "captured": "2026-08-14T22:51:12Z",
       "method": "existing"
     },
+    "https://www.whsv.com/2026/12/16/grottoes-town-council-votes-end-flock-safety-camera-contract": {
+      "url": "https://www.whsv.com/2026/12/16/grottoes-town-council-votes-end-flock-safety-camera-contract/",
+      "wayback": "https://web.archive.org/web/20261216103943/https://www.whsv.com/2026/12/16/grottoes-town-council-votes-end-flock-safety-camera-contract/",
+      "timestamp": "20261216103943",
+      "captured": "2026-12-16T10:39:43Z",
+      "method": "existing"
+    },
     "https://www.williamsonscene.com/news/franklin-to-install-30-license-plate-readers-funded-by-state-grant/article_239915ea-040d-11ef-b928-af7dc1a907cc.html": {
       "url": "https://www.williamsonscene.com/news/franklin-to-install-30-license-plate-readers-funded-by-state-grant/article_239915ea-040d-11ef-b928-af7dc1a907cc.html",
       "wayback": "https://web.archive.org/web/20260816174715/https://www.williamsonscene.com/news/franklin-to-install-30-license-plate-readers-funded-by-state-grant/article_239915ea-040d-11ef-b928-af7dc1a907cc.html",
@@ -11169,6 +11211,13 @@
       "wayback": "https://web.archive.org/web/20260903000355/https://www.zerohedge.com/political/dallas-police-shut-down-hundreds-flock-cameras",
       "timestamp": "20260903000355",
       "captured": "2026-09-03T00:03:55Z",
+      "method": "existing"
+    },
+    "https://www.zerohedge.com/technology/96486-cameras-61-seconds-dearborn-police-accused-flocking-critic-and-his-wife": {
+      "url": "https://www.zerohedge.com/technology/96486-cameras-61-seconds-dearborn-police-accused-flocking-critic-and-his-wife",
+      "wayback": "https://web.archive.org/web/20261223000039/https://www.zerohedge.com/technology/96486-cameras-61-seconds-dearborn-police-accused-flocking-critic-and-his-wife",
+      "timestamp": "20261223000039",
+      "captured": "2026-12-23T00:00:39Z",
       "method": "existing"
     },
     "https://www.zoomeye.ai/": {

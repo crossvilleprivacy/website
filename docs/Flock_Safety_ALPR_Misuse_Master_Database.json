@@ -1,6 +1,6 @@
 {
   "title": "Flock Safety & ALPR Misuse catalog",
-  "compiled": "2026-12-22",
+  "compiled": "2026-12-23",
   "scope_note": "Index of catalogued incidents for the on-site lookup table and tallies. Full writeups live on national.html. Not a complete national census.",
   "meta": {
     "generated_on": "2026-12-07"
@@ -2526,14 +2526,17 @@
       "Agency_Jurisdiction": "Horry County Police Department",
       "Subject_Officer_Involved": "sergeant",
       "System_Vendor": "Flock Safety",
-      "Misuse_Abuse_Category": "Policy Violation (details not published)",
-      "Documented_Search_Count_Frequency": "Not published",
+      "Misuse_Abuse_Category": "Unauthorized Personal Lookup",
+      "Documented_Search_Count_Frequency": "148 searches of two plates (86 and 62)",
       "Source_URL": "https://www.wmbfnews.com/2026/12/07/horry-county-sgt-let-go-after-policy-violation/",
       "Verification_Status": "Verified",
       "Incident_Year": 2026,
       "Resolution_Year": 2026,
-      "Year_Note": "WMBF reported Dec. 7, 2026 that an Horry County PD sergeant was no longer employed as of Dec. 1, 2026 after violating the ALPR camera policy; reported to the SC Criminal Justice Academy and SLED. No charges reported. Sergeant not named on this site.",
-      "Outcome_Bucket": "1 Terminated / Resigned"
+      "Year_Note": "WMBF reported Dec. 7, 2026 that an Horry County PD sergeant was no longer employed as of Dec. 1, 2026 after violating the ALPR camera policy; reported to the SC Criminal Justice Academy and SLED. No charges reported. Sergeant not named on this site. WPDE reported Dec. 21, 2026 that department records say the sergeant was fired Dec. 1 after an internal finding of personal-interest Flock use: 148 searches of two plates (86 and 62), plus findings of untruthfulness, conduct unbecoming, and misuse of official position. SLED is investigating.",
+      "Outcome_Bucket": "1 Terminated",
+      "Personal_Lookup_Count": 148,
+      "Personnel_Terminated": 1,
+      "Secondary_Source_URL": "https://wpde.com/news/local/records-ex-horry-county-sergeant-searched-two-plates-86-and-62-times-in-flock-system"
     },
     {
       "Case_ID": "FLK-2026-168",
@@ -2739,6 +2742,24 @@
       "Resolution_Year": 2026,
       "Year_Note": "The Mountain Press reported Nov. 19, 2026 that records show someone at the Harriman (TN) Police Department ran a Wartburg police officer's personal plate through Flock in 2024. Harriman PD said it concluded its investigation and closed the matter; no outcome was published. The officer joined a proposed class action against Flock (N.D. Ga., filed Sept. 11, 2026), which the court consolidated with Schulte v. Flock Group on Oct. 29. Harriman PD is not a defendant. No one named on this site.",
       "Outcome_Bucket": "1 investigated by the department (case closed)"
+    },
+    {
+      "Case_ID": "FLK-2026-180",
+      "Year": 2025,
+      "State": "MI",
+      "Agency_Jurisdiction": "Dearborn Police Department (MI)",
+      "Subject_Officer_Involved": "police chief and a commander",
+      "System_Vendor": "Flock Safety",
+      "Misuse_Abuse_Category": "Alleged Retaliatory Lookup",
+      "Documented_Search_Count_Frequency": "5 searches, each 30 days of history (Nov. 2025), per the complaint",
+      "Source_URL": "https://finance.yahoo.com/economy/policy/articles/ncla-lawsuit-dearborn-police-flock-200000381.html",
+      "Secondary_Source_URL": "https://www.cbsnews.com/detroit/news/retired-dearborn-police-officer-sues-city-officials-flock-cameras",
+      "Verification_Status": "Verified",
+      "Incident_Year": 2025,
+      "Resolution_Year": 2026,
+      "Year_Note": "NCLA said Dec. 21, 2026 it filed a federal suit (E.D. Mich.) for a retired Dearborn police lieutenant and his wife. The complaint alleges the police chief and a commander ran five 30-day Flock searches of the couple's vehicles in Nov. 2025 after the retired lieutenant posted videos criticizing the department; the first three searches reached 96,486 cameras. Claims under the First and Fourth Amendments. The city called the two decorated officers and said it does not comment on pending litigation. No discipline reported. Allegations, not findings. No one named on this site.",
+      "Outcome_Bucket": "Civil lawsuit filed (no discipline reported)",
+      "Personal_Lookup_Count": 5
     }
   ]
 }
