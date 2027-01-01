@@ -515,13 +515,12 @@
       var mBox = $("[data-months]", lg), oBox = $("[data-officers]", lg);
       if (mBox) {
       mBox.innerHTML = mk.map(function (m) {
-        return '<button type="button" data-m="' + m + '" aria-label="' + mLabel(m) + ": " + months[m] + ' lookups" data-tip="' + mLabel(m) + ": " + fmt(months[m]) + '"><i style="height:' + (months[m] / top * 100).toFixed(1) + '%"></i>' + (m.slice(5) === "01" || m === mk[0] ? "<span>" + m.slice(0, 4) + "</span>" : "") + "</button>";
+        return '<button type="button" style="--m:' + Number(m.slice(5)) + '" data-m="' + m + '" aria-label="' + mLabel(m) + ": " + months[m] + ' lookups" data-tip="' + mLabel(m) + ": " + fmt(months[m]) + '"><i style="height:' + (months[m] / top * 100).toFixed(1) + '%"></i>' + (m.slice(5) === "01" || m === mk[0] ? "<span>" + m.slice(0, 4) + "</span>" : "") + "</button>";
       }).join("");
       oBox.innerHTML = ok.slice(0, 8).map(function (o) {
         return '<button type="button" data-o="' + o + '"><span>Officer-' + o + '</span><i style="--w:' + (offs[o] / offs[ok[0]] * 100).toFixed(1) + '%"></i><b>' + fmt(offs[o]) + "</b></button>";
       }).join("");
       mBox.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { var f = form.elements.month; f.value = f.value === b.dataset.m ? "" : b.dataset.m; draw(); shareLog(); } });
-      mBox.scrollLeft = mBox.scrollWidth;
       oBox.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { var f = form.elements.officer; f.value = f.value === b.dataset.o ? "" : b.dataset.o; draw(); shareLog(); } });
       }
 

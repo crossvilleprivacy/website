@@ -98,8 +98,8 @@ main > .wrap { padding-top: 1.75rem; padding-bottom: 1rem; }
 .head h1 { margin-bottom: .4rem; }
 .split, .master { display: grid; gap: 1.75rem; }
 .split > *, .master > *, .doc > *, .story > * { min-width: 0; }
-.jump { display: flex; gap: .5rem; overflow-x: auto; margin-inline: -1rem; padding: .2rem 1rem .6rem; scrollbar-width: thin; }
-.jump a { flex: none; padding: .45rem .85rem; border: 1.5px solid var(--line); border-radius: 99px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; }
+.jump { display: flex; flex-wrap: wrap; gap: .5rem; padding: .2rem 0 1.25rem; }
+.jump a { padding: .45rem .85rem; border: 1.5px solid var(--line); border-radius: 99px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; }
 .jump a:hover { border-color: var(--ink); }
 
 /* ------------------------------------------------------------------- home */
@@ -248,8 +248,8 @@ figcaption { font-size: .9rem; color: var(--muted); margin-top: .5rem; line-heig
 .network-map-tip { position: fixed; z-index: 40; display: grid; padding: .55rem .75rem; background: #15202c; color: #fff; font-size: .9rem; line-height: 1.4; border-radius: 6px; pointer-events: none; }
 
 /* ------------------------------------------------------------------ cases */
-.tabs { display: flex; gap: .4rem; overflow-x: auto; margin: 0 -1rem .9rem; padding: 0 1rem .2rem; }
-.tabs button { flex: none; font: 600 1rem var(--font); min-height: 2.75rem; padding: .4rem .9rem; border: 1.5px solid var(--control); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; }
+.tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .9rem; }
+.tabs button { font: 600 1rem var(--font); min-height: 2.75rem; padding: .4rem .9rem; border: 1.5px solid var(--control); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; }
 .tabs button b { font-weight: 400; margin-left: .25rem; }
 .tabs [aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
 html[data-theme="dark"] .tabs [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--page); }
@@ -549,10 +549,12 @@ pre, .letter-pre, .speech-preview { white-space: pre-wrap; font: 400 1rem/1.6 va
 .prose h2.sub { font-size: 1.1rem; margin: 1.2rem 0 .5rem; }
 .case-developments h2.sub { margin-top: 0; }
 
-/* Phones: wide enough bars to tap, scrolled to the newest month. */
+/* Phones: nothing scrolls sideways. The month chart is one row per year, January to December. */
 @media (max-width: 43.99rem) {
-  .columns { overflow-x: auto; }
-  .columns button { flex: 0 0 1.75rem; }
+  .columns { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.5rem 3px; height: auto; }
+  .columns button { grid-column: var(--m); height: 4.5rem; border-bottom: 1px solid var(--line); }
+  .table-wrap, .audit-log-table-wrap { overflow-wrap: anywhere; }
+  .table-wrap table { min-width: 0; }
   .columns button::after { content: none !important; }
   .hbars button { min-height: 2.5rem; }
 }

@@ -47,6 +47,7 @@ The public pages are generated. `node scripts/site/build.js` reads the source pa
 - The build never deletes files. It lists leftovers. Look at them before removing any.
 - Some facts are typed into `scripts/site/pages.js`, `scripts/site/shell.js`, and `site.js` and do not update themselves: the amount paid to Flock, camera counts, the date range of the search log, meeting times, and the contract deadline. Search for the old value there whenever one changes.
 - County commission dates are in `assets/campaign-ux.js` and `content/cumberland.html`. Add each year’s dates when the County Clerk posts the notice. Do not guess them.
+- Nothing may scroll sideways on a phone: not the page, and not a row of buttons, a chart, or a table inside it. Wrap or stack it instead. Check at 320 and 412 pixels wide.
 - Preview over `http://localhost`, not `file://`. The pages fetch their data.
 
 ### Where things appear
