@@ -467,7 +467,7 @@ pre, .letter-pre, .speech-preview { white-space: pre-wrap; font: 400 1rem/1.6 va
   [data-table="states"] .filters .hint { flex: 1 1 auto; align-self: center; }
   .filters .short, [data-table="agencies"] .filters .short { flex: 0 0 5.5rem; }
   [data-table="agencies"] .filters .check { flex: 1 1 auto; }
-  .points.across { grid-template-columns: repeat(5, 1fr); }
+  .points.across { grid-template-columns: repeat(4, 1fr); }
   .points.across li { border-top: 3px solid var(--accent); padding: .7rem 0 0; font-size: .98rem; }
   .points.across b { display: block; font-size: 1.7rem; line-height: 1.15; }
   .filters .check { flex: 1 1 auto; align-self: center; }
@@ -566,3 +566,15 @@ pre, .letter-pre, .speech-preview { white-space: pre-wrap; font: 400 1rem/1.6 va
 }
 .lede a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .lede a:hover { color: var(--ink); text-decoration-thickness: 2px; }
+
+/* Home page: agencies with a misuse case that searched our cameras. */
+.trouble { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 3px solid var(--accent); }
+.trouble > h3 { font-size: 1.4rem; line-height: 1.25; }
+.trouble > p { max-width: 46rem; }
+.troublelist { list-style: none; margin: 0 0 1rem; padding: 0; }
+.troublelist li { padding: .7rem 0; border-top: 1px solid var(--line); }
+.troublelist li:first-child { border-top: 0; }
+.troublelist p { margin: 0; }
+.troublelist .who { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; }
+.troublelist .who span { color: var(--muted); }
+.troublelist .what { font-size: .95rem; }

@@ -2,7 +2,7 @@
 const { shell, MAP_URL, campaign } = require("./shell.js");
 
 module.exports = function (ctx) {
-  const { OLD, L, take, T, cases, stories, news, newsCard, newsOut, LOG, officers, latest, NET, agencies, agencyStates, states, storyOf } = ctx;
+  const { OLD, L, take, T, cases, stories, news, newsCard, newsOut, LOG, officers, latest, NET, misuseRows, agencies, agencyStates, states, storyOf } = ctx;
   const { esc, num, text, sectionOf, byMarker, inner, all, dateLabel } = L;
   const out = {};
 
@@ -21,6 +21,12 @@ module.exports = function (ctx) {
     .replace(/<li><a href="[^"]*#toc-full">[\s\S]*?<\/li>/, "").replace(new RegExp('href="old:' + page + "#", "g"), 'href="#');
 
   /* Reading layout: contents on the left on a desktop, folded up on a phone. */
+  /* Agencies with a misuse case, for the home page. Same rows, sources, and stories as the Records table. */
+  const isTn = (r) => /\bTN\b/.test(r.name);
+  const agencyName = (n) => n.replace(/^(.+) ([A-Z]{2}) (PD|SO)$/, (m, place, st, kind) => place + ", " + st + (kind === "PD" ? " police" : " sheriff’s office"));
+  const troubleList = (rows) => `<ul class="troublelist">${rows.map((r) => `<li><p class="who"><b>${esc(agencyName(r.name))}</b><span>${num(r.n)} searches</span></p>${r.cases.map((c) =>
+    `<p class="what">${take("records", c.replace(/\s*<span class="network-misuse-id">[\s\S]*?<\/span>/, "").replace(/(<a class="source-archive"[^>]*>)[\s\S]*?<\/a>/g, "$1archived</a>").replace(">writeup</a>", ">full story</a>"))}</p>`).join("")}</li>`).join("")}</ul>`;
+
   const doc = (o) => {
     out[o.name] = { title: o.title, html: shell({ ...o, body: `<div class="wrap"><header class="head"><h1>${o.h1 || esc(o.title)}</h1>${o.lede ? `<p class="lede">${o.lede}</p>` : ""}</header></div>
 <div class="wrap doc">
@@ -98,6 +104,16 @@ module.exports = function (ctx) {
     </figure>
     ${agencyTable(10)}
   </div>
+  <div class="trouble">
+    <h3 id="misuse-agencies">${NET.flagged} of these agencies have had a plate-reader misuse case</h3>
+    <p>At each one, an employee resigned or was fired, charged, disciplined, or investigated. Together these agencies ran <b>${num(NET.flaggedSearches)}</b> searches that included Crossville’s cameras, about 1 in ${Math.round(NET.total / NET.flaggedSearches)}.</p>
+    <p class="note">Search counts cover the whole agency, not the employee in the case. Nothing in the records shows that any of these cases involved Crossville’s cameras. A charge or investigation is not a finding of guilt.</p>
+    <div class="split even">
+      <div><h4 class="colhead">Most searches</h4>${troubleList(misuseRows.filter((r) => !isTn(r)).slice(0, 5))}</div>
+      <div><h4 class="colhead">In Tennessee</h4>${troubleList(misuseRows.filter(isTn))}</div>
+    </div>
+    <p><a class="go" href="@/records.html#network-misuse">See all ${NET.flagged} agencies</a></p>
+  </div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -105,7 +121,6 @@ module.exports = function (ctx) {
   <ul class="points across">
       <li><b>${LOG.noCasePct}%</b> of Crossville police lookups list no case number. <a href="@/records.html#search-log">The log</a></li>
       <li><b>5 of ${LOG.officers}</b> officers ran half of them. High volume is not, by itself, misuse.</li>
-      <li><b>${NET.flagged}</b> agencies that searched our cameras had an employee fired, charged, or investigated over plate-reader use. <a href="@/records.html#network-misuse">See which</a></li>
       <li><b>$78,500</b> paid to Flock so far, in three checks. <a href="@/cameras.html#cost">The invoices</a></li>
       <li><b>Forever</b> is how long the signed contract lets Flock use Crossville’s data in aggregated form. <a href="@/records.html#signed-contract">Read it</a></li>
     </ul>

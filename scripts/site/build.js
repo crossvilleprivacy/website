@@ -295,6 +295,10 @@ const states = L.csv(read("docs/Crossville_Network_Searches_by_State.csv")).slic
 const misuseTable = L.byMarker(OLD.records, 'class="data-table network-misuse-table"', "table");
 const flagged = new Set([...misuseTable.matchAll(/<th scope="row">([^<]+)/g)].map((m) => text(m[1])));
 const NET = { total: agencies.reduce((s, a) => s + a[1], 0), agencies: agencies.length, flagged: flagged.size };
+const misuseRows = [...misuseTable.matchAll(/<th scope="row">([^<]+)[\s\S]*?class="num">([\d,]+)[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/g)]
+  .map((m) => ({ name: text(m[1]), n: Number(m[2].replace(/,/g, "")), cases: L.all(m[3], "li").map((x) => L.inner(x)) }));
+if (misuseRows.length !== flagged.size) warnings.push("home page misuse list: read " + misuseRows.length + " of " + flagged.size + " agencies");
+NET.flaggedSearches = misuseRows.reduce((s, r) => s + r.n, 0);
 const plainName = (n) => n.replace(" (no longer active)", "").trim();
 for (const f of flagged) if (!agencies.some((a) => plainName(a[0]) === f)) warnings.push("flagged agency not in CSV: " + f);
 
@@ -314,7 +318,7 @@ for (const s of states) {
   if (t[0] !== s[1] || t[1] !== s[2]) warnings.push("state totals differ from the state CSV: " + s.join(", ") + " here " + t.join(", "));
 }
 const agencyStates = states.map((s) => [Object.keys(STATE).find((c) => STATE[c] === s[0]), s[0], s[1]]).filter((s) => s[0] && s[2]).sort((a, b) => a[1].localeCompare(b[1]));
-const ctx = { agencyStates, OLD, L, take, T, TN, ROOT, cases, stories, news, newsCard, newsOut, LOG, officers, latest, NET, agencies, states, flagged,
+const ctx = { agencyStates, OLD, L, take, T, TN, ROOT, cases, stories, news, newsCard, newsOut, LOG, officers, latest, NET, misuseRows, agencies, states, flagged,
   secTnAbuse, secTnRegional, secNatMisuse, secNatExit, storyOf, byCase, srcs, warnings };
 const pages = require("./pages.js")(ctx);
 
