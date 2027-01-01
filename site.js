@@ -663,6 +663,11 @@
         show(c, a.parentNode);
       });
       $$("[data-type]", app).forEach(function (b) { b.addEventListener("click", function () { setType(b.dataset.type); draw(); }); });
+      /* The groups named in the page intro open their own list. */
+      $$(".lede [data-go]").forEach(function (a) { a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+        e.preventDefault(); form.reset(); setType(a.dataset.go); draw(); app.scrollIntoView();
+      }); });
       setType(type);
       draw(true);
       watchForm(form, function () { draw(); });

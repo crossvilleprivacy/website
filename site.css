@@ -564,3 +564,5 @@ pre, .letter-pre, .speech-preview { white-space: pre-wrap; font: 400 1rem/1.6 va
   .lead .wrap > :first-child p { margin-inline: auto; }
   .lead h1 { margin-inline: auto; text-wrap: balance; }
 }
+.lede a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.lede a:hover { color: var(--ink); text-decoration-thickness: 2px; }

@@ -253,7 +253,7 @@ module.exports = function (ctx) {
   const stateOpts = [...new Set(cases.map((c) => c.s).filter(Boolean))].map((s) => [stateName(s) || s, s]).sort()
     .map(([n, s]) => `<option value="${s}">${n}</option>`).join("");
   const count = (k, st) => cases.filter((c) => c.k === k && (!st || c.s === st)).length;
-  const caseApp = (st) => `<div class="cases" data-cases${st ? ` data-state="${st}"` : ""}>
+  const caseApp = (st) => `<div class="cases" id="case-list" data-cases${st ? ` data-state="${st}"` : ""}>
   <div class="tabs" role="group" aria-label="Kind of case">
     <button type="button" data-type="misuse" aria-pressed="true">Police misuse <b>${count("misuse", st)}</b></button>
     <button type="button" data-type="exit" aria-pressed="false">Left or paused Flock <b>${count("exit", st)}</b></button>
@@ -280,7 +280,7 @@ module.exports = function (ctx) {
   wide({
     name: "cases.html", title: "Cases across the country",
     desc: `${T.misuse_count} police misuse cases, ${T.wrongful_count} wrong stops, and ${T.cancel_count} cities and agencies that left or paused Flock. Search by city or state.`,
-    body: `<div class="wrap"><header class="head"><h1>Cases across the country</h1><p class="lede">Officers who were fired or charged, drivers stopped by mistake, and places that quit Flock. A charge or arrest is not a finding of guilt.</p></header>
+    body: `<div class="wrap"><header class="head"><h1>Cases across the country</h1><p class="lede"><a href="@/cases.html?type=misuse#case-list" data-go="misuse">Officers who were fired or charged</a>, <a href="@/cases.html?type=wrongful#case-list" data-go="wrongful">drivers stopped by mistake</a>, and <a href="@/cases.html?type=exit#case-list" data-go="exit">places that quit Flock</a>. A charge or arrest is not a finding of guilt.</p></header>
 ${caseApp("")}
 </div>
 <section class="band"><div class="wrap prose wideprose" id="how-counted">
@@ -305,7 +305,7 @@ ${caseApp("")}
   wide({
     name: "tennessee.html", title: "Tennessee",
     desc: "Flock in Tennessee: misuse cases, wrong stops, and which cities and counties kept it, paused it, or ended it.",
-    body: `<div class="wrap"><header class="head"><h1>Tennessee</h1><p class="lede">${T.tn_clear_exits} Tennessee cities and counties have ended Flock. Others, Crossville included, still have it. Here is what happened in each place.</p></header>
+    body: `<div class="wrap"><header class="head"><h1>Tennessee</h1><p class="lede"><a href="@/tennessee.html?type=exit#case-list" data-go="exit">${T.tn_clear_exits} Tennessee cities and counties have ended Flock</a>. <a href="@/tennessee.html?type=watch#case-list" data-go="watch">Others, Crossville included, still have it</a>. Here is what happened in each place.</p></header>
 <nav class="jump" aria-label="On this page"><a href="#tn-cases">Cases</a><a href="#regional">East Tennessee</a><a href="#abuse">Misuse and wrong stops</a><a href="#politicians">Officials</a><a href="#state-alpr">State laws compared</a><a href="#camera-spread">Camera map, then and now</a></nav>
 <h2 id="tn-cases" class="sr">Tennessee cases</h2>
 ${caseApp("TN")}
@@ -320,7 +320,7 @@ ${caseApp("TN")}
 <section class="band"><div class="wrap prose wideprose">${sec("tennessee", "camera-spread")}</div></section>` });
 
   /* ============================================================= cameras */
-  doc({ name: "cameras.html", title: "Crossville’s cameras", lede: "How the city got Flock, where the cameras are, what they cost, and what the city has not published.",
+  doc({ name: "cameras.html", title: "Crossville’s cameras", lede: '<a href="#overview">How the city got Flock</a>, <a href="#city-locations">where the cameras are</a>, <a href="#cost">what they cost</a>, and <a href="#not-published">what the city has not published</a>.',
     desc: "How Crossville got Flock license plate cameras, where they are, what the city pays, and answers to common questions.",
     toc: toc([["overview", "How Crossville got Flock"], ["map", "Camera map"], ["city-locations", "The 10 planned sites"], ["cost", "What it costs"], ["officials", "Who is in charge"], ["claims", "Claims and records"],
       ["solve-crime", "Does it solve crime?"], ["oversight", "Missing oversight"], ["portal", "Transparency page"], ["audit-logs", "Changed audit logs"], ["hibf", "Have I Been Flocked"], ["who-is-flock", "Who is Flock?"], ["media", "Videos"], ["faq", "Questions and answers"]]),
@@ -328,7 +328,7 @@ ${caseApp("TN")}
       + ["overview", "map", "cost", "officials", "claims", "solve-crime", "oversight", "portal", "audit-logs", "hibf", "who-is-flock", "media", "faq"].map((id) => sec("index", id)).join("\n") });
 
   /* ================================================================= law */
-  doc({ name: "law.html", title: "The law and the liability", lede: "What the Fourth Amendment has to do with a plate reader, and who pays when a stop goes wrong.",
+  doc({ name: "law.html", title: "The law and the liability", lede: '<a href="#fourth">What the Fourth Amendment has to do with a plate reader</a>, and <a href="#liability">who pays when a stop goes wrong</a>.',
     desc: "How the Fourth Amendment applies to plate readers, and why Crossville taxpayers carry the risk.",
     toc: toc([["fourth", "The Fourth Amendment"], ["liability", "Who pays when it goes wrong"], ["not-just-flock", "If the city switches vendors"]]),
     content: ["fourth", "liability"].map((id) => sec("index", id)).join("\n") + sec("index", "not-just-flock") + `<p><a class="go" href="old:tennessee#state-alpr">How Tennessee’s law compares with other states</a></p>` });
@@ -380,7 +380,7 @@ ${caseApp("TN")}
   const ref = (o) => doc({ ...o, toc: o.toc || oldToc(o.page), name: o.page + ".html", content: mainOf(o.page, o.drop) });
   const run = (file, call) => `<script src="root:assets/${file}"></script>\n<script>${call}</script>`;
 
-  ref({ page: "council", section: "act.html", title: "City Council", lede: "Who sits on council, when they meet, what they have said about Flock, and a speech you can read.",
+  ref({ page: "council", section: "act.html", title: "City Council", lede: '<a href="#members">Who sits on council</a>, <a href="#council-show-up">when they meet</a>, <a href="#oct13-council">what they have said about Flock</a>, and <a href="#speech-picker">a speech you can read</a>.',
     desc: "Crossville City Council members, meeting times, what they have said about Flock, and three-minute speeches.",
     toc: toc([["council-show-up", "Meeting times"], ["members-heading", "Council members"], ["oct13-council-heading", "October: the motion to cancel"], ["nov-ballot-heading", "Who won in November"], ["speech-picker", "Three-minute speeches"], ["ask-before-renewal", "Questions to ask"]]),
     scripts: [campaign(["initSpeechPicker", "fillCouncilMeetingNext"])] });
