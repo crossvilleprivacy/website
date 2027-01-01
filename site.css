@@ -556,3 +556,9 @@ pre, .letter-pre, .speech-preview { white-space: pre-wrap; font: 400 1rem/1.6 va
   .columns button::after { content: none !important; }
   .hbars button { min-height: 2.5rem; }
 }
+/* One column: the home page opener is centered, the to-do list stays left. */
+@media (max-width: 61.99rem) {
+  .lead .wrap > :first-child { text-align: center; }
+  .lead .wrap > :first-child p { margin-inline: auto; }
+  .lead h1 { margin-inline: auto; text-wrap: balance; }
+}

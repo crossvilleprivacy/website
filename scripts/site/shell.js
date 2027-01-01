@@ -2,7 +2,7 @@
 const { esc } = require("./lib.js");
 
 /* Bump when site.css or site.js changes, so browsers fetch the new copy. */
-const V = "22";
+const V = "23";
 
 const MAP_URL = "https://www.google.com/maps/dir/?api=1&amp;destination=Crossville+City+Hall,+392+North+Main+Street,+Crossville,+TN+38555";
 
